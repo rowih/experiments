@@ -1,0 +1,1346 @@
+{
+ "messages": 2582,
+ "counted": 2563,
+ "skipped": {
+  "original draws d.lexer.unknown-word": 5,
+  "no moves": 14
+ },
+ "all": {
+  "bits_writer": {
+   "n": 2563,
+   "min": 4.585,
+   "q1": 7.508,
+   "median": 7.508,
+   "q3": 7.516,
+   "max": 7.877
+  },
+  "bits_writer per thousand words": {
+   "n": 2563,
+   "min": 60.329,
+   "q1": 214.509,
+   "median": 278.067,
+   "q3": 341.264,
+   "max": 715.491
+  },
+  "bits_writer per thousand bytes": {
+   "n": 2563,
+   "min": 6.195,
+   "q1": 38.305,
+   "median": 50.169,
+   "q3": 61.039,
+   "max": 122.975
+  },
+  "bits_orders": {
+   "n": 2563,
+   "min": 5.907,
+   "q1": 25.755,
+   "median": 29.34,
+   "q3": 40.224,
+   "max": 101.075
+  },
+  "bits_orders per thousand words": {
+   "n": 2563,
+   "min": 262.8,
+   "q1": 1010.408,
+   "median": 1155.237,
+   "q3": 1294.514,
+   "max": 2961.139
+  },
+  "bits_orders per thousand bytes": {
+   "n": 2563,
+   "min": 31.214,
+   "q1": 181.683,
+   "median": 207.284,
+   "q3": 235.208,
+   "max": 517.481
+  },
+  "bits_orders_names": {
+   "n": 2563,
+   "min": 5.907,
+   "q1": 25.755,
+   "median": 29.34,
+   "q3": 40.224,
+   "max": 101.075
+  },
+  "bits_orders_names per thousand words": {
+   "n": 2563,
+   "min": 262.8,
+   "q1": 1014.554,
+   "median": 1158.34,
+   "q3": 1299.7,
+   "max": 2961.139
+  },
+  "bits_orders_names per thousand bytes": {
+   "n": 2563,
+   "min": 31.214,
+   "q1": 184.35,
+   "median": 207.929,
+   "q3": 236.676,
+   "max": 517.481
+  },
+  "bits_strict_orders_names": {
+   "n": 2563,
+   "min": 5.907,
+   "q1": 25.755,
+   "median": 29.34,
+   "q3": 40.224,
+   "max": 101.075
+  },
+  "bits_strict_orders_names per thousand words": {
+   "n": 2563,
+   "min": 262.8,
+   "q1": 1010.952,
+   "median": 1158.34,
+   "q3": 1298.271,
+   "max": 2961.139
+  },
+  "bits_strict_orders_names per thousand bytes": {
+   "n": 2563,
+   "min": 31.214,
+   "q1": 182.162,
+   "median": 207.704,
+   "q3": 235.653,
+   "max": 517.481
+  },
+  "bits_orders_names_original": {
+   "n": 2563,
+   "min": 0.0,
+   "q1": 4.585,
+   "median": 6.585,
+   "q3": 9.17,
+   "max": 40.938
+  },
+  "bits_orders_names_original per thousand words": {
+   "n": 2563,
+   "min": 0.0,
+   "q1": 176.346,
+   "median": 254.722,
+   "q3": 302.589,
+   "max": 889.963
+  },
+  "bits_orders_names_original per thousand bytes": {
+   "n": 2563,
+   "min": 0.0,
+   "q1": 32.009,
+   "median": 45.642,
+   "q3": 54.732,
+   "max": 167.78
+  },
+  "bits_english_original": {
+   "n": 2563,
+   "min": 0.0,
+   "q1": 11.828,
+   "median": 14.817,
+   "q3": 17.876,
+   "max": 50.169
+  },
+  "bits_english_original per thousand words": {
+   "n": 2563,
+   "min": 0.0,
+   "q1": 475.115,
+   "median": 562.79,
+   "q3": 656.14,
+   "max": 1090.641
+  },
+  "bits_english_original per thousand bytes": {
+   "n": 2563,
+   "min": 0.0,
+   "q1": 85.711,
+   "median": 103.672,
+   "q3": 117.082,
+   "max": 205.613
+  },
+  "bits_layer_4": {
+   "n": 2563,
+   "min": 0.0,
+   "q1": 8.234,
+   "median": 8.647,
+   "q3": 8.969,
+   "max": 25.529
+  },
+  "bits_layer_4 per thousand words": {
+   "n": 2563,
+   "min": 0.0,
+   "q1": 270.234,
+   "median": 309.266,
+   "q3": 375.978,
+   "max": 605.291
+  },
+  "bits_layer_4 per thousand bytes": {
+   "n": 2563,
+   "min": 0.0,
+   "q1": 48.31,
+   "median": 56.395,
+   "q3": 67.035,
+   "max": 104.034
+  }
+ },
+ "conformance": {
+  "bits_writer": {
+   "n": 326,
+   "min": 5.21,
+   "q1": 7.508,
+   "median": 7.516,
+   "q3": 7.516,
+   "max": 7.877
+  },
+  "bits_writer per thousand words": {
+   "n": 326,
+   "min": 88.122,
+   "q1": 174.784,
+   "median": 248.2,
+   "q3": 326.77,
+   "max": 562.171
+  },
+  "bits_writer per thousand bytes": {
+   "n": 326,
+   "min": 6.195,
+   "q1": 31.446,
+   "median": 44.877,
+   "q3": 60.126,
+   "max": 104.939
+  },
+  "bits_orders": {
+   "n": 326,
+   "min": 5.907,
+   "q1": 27.34,
+   "median": 32.001,
+   "q3": 45.171,
+   "max": 101.075
+  },
+  "bits_orders per thousand words": {
+   "n": 326,
+   "min": 262.8,
+   "q1": 895.238,
+   "median": 1136.057,
+   "q3": 1275.63,
+   "max": 1925.988
+  },
+  "bits_orders per thousand bytes": {
+   "n": 326,
+   "min": 31.214,
+   "q1": 162.992,
+   "median": 207.071,
+   "q3": 234.716,
+   "max": 355.567
+  },
+  "bits_orders_names": {
+   "n": 326,
+   "min": 5.907,
+   "q1": 27.34,
+   "median": 32.001,
+   "q3": 45.171,
+   "max": 101.075
+  },
+  "bits_orders_names per thousand words": {
+   "n": 326,
+   "min": 262.8,
+   "q1": 933.548,
+   "median": 1141.314,
+   "q3": 1275.63,
+   "max": 1925.988
+  },
+  "bits_orders_names per thousand bytes": {
+   "n": 326,
+   "min": 31.214,
+   "q1": 172.092,
+   "median": 207.071,
+   "q3": 235.451,
+   "max": 355.567
+  },
+  "bits_strict_orders_names": {
+   "n": 326,
+   "min": 5.907,
+   "q1": 27.34,
+   "median": 32.001,
+   "q3": 45.171,
+   "max": 101.075
+  },
+  "bits_strict_orders_names per thousand words": {
+   "n": 326,
+   "min": 262.8,
+   "q1": 933.548,
+   "median": 1141.314,
+   "q3": 1275.63,
+   "max": 1925.988
+  },
+  "bits_strict_orders_names per thousand bytes": {
+   "n": 326,
+   "min": 31.214,
+   "q1": 172.092,
+   "median": 207.071,
+   "q3": 235.451,
+   "max": 355.567
+  },
+  "bits_orders_names_original": {
+   "n": 326,
+   "min": 0.0,
+   "q1": 4.585,
+   "median": 7.755,
+   "q3": 10.755,
+   "max": 40.938
+  },
+  "bits_orders_names_original per thousand words": {
+   "n": 326,
+   "min": 0.0,
+   "q1": 164.606,
+   "median": 255.016,
+   "q3": 337.17,
+   "max": 889.963
+  },
+  "bits_orders_names_original per thousand bytes": {
+   "n": 326,
+   "min": 0.0,
+   "q1": 30.126,
+   "median": 46.313,
+   "q3": 60.898,
+   "max": 167.78
+  },
+  "bits_english_original": {
+   "n": 326,
+   "min": 0.0,
+   "q1": 12.819,
+   "median": 16.404,
+   "q3": 21.067,
+   "max": 50.169
+  },
+  "bits_english_original per thousand words": {
+   "n": 326,
+   "min": 0.0,
+   "q1": 454.369,
+   "median": 558.687,
+   "q3": 672.024,
+   "max": 1090.641
+  },
+  "bits_english_original per thousand bytes": {
+   "n": 326,
+   "min": 0.0,
+   "q1": 81.522,
+   "median": 101.687,
+   "q3": 122.733,
+   "max": 205.613
+  },
+  "bits_layer_4": {
+   "n": 326,
+   "min": 0.0,
+   "q1": 8.234,
+   "median": 8.647,
+   "q3": 8.969,
+   "max": 25.529
+  },
+  "bits_layer_4 per thousand words": {
+   "n": 326,
+   "min": 0.0,
+   "q1": 229.976,
+   "median": 294.057,
+   "q3": 374.255,
+   "max": 578.974
+  },
+  "bits_layer_4 per thousand bytes": {
+   "n": 326,
+   "min": 0.0,
+   "q1": 41.262,
+   "median": 52.766,
+   "q3": 69.18,
+   "max": 102.434
+  }
+ },
+ "domains": {
+  "bits_writer": {
+   "n": 2237,
+   "min": 4.585,
+   "q1": 7.508,
+   "median": 7.508,
+   "q3": 7.508,
+   "max": 7.877
+  },
+  "bits_writer per thousand words": {
+   "n": 2237,
+   "min": 60.329,
+   "q1": 220.818,
+   "median": 278.067,
+   "q3": 341.264,
+   "max": 715.491
+  },
+  "bits_writer per thousand bytes": {
+   "n": 2237,
+   "min": 10.638,
+   "q1": 40.365,
+   "median": 50.728,
+   "q3": 61.039,
+   "max": 122.975
+  },
+  "bits_orders": {
+   "n": 2237,
+   "min": 7.508,
+   "q1": 25.755,
+   "median": 29.34,
+   "q3": 38.831,
+   "max": 91.69
+  },
+  "bits_orders per thousand words": {
+   "n": 2237,
+   "min": 333.729,
+   "q1": 1021.565,
+   "median": 1160.73,
+   "q3": 1298.271,
+   "max": 2961.139
+  },
+  "bits_orders per thousand bytes": {
+   "n": 2237,
+   "min": 59.42,
+   "q1": 185.03,
+   "median": 207.835,
+   "q3": 235.342,
+   "max": 517.481
+  },
+  "bits_orders_names": {
+   "n": 2237,
+   "min": 7.508,
+   "q1": 25.755,
+   "median": 29.34,
+   "q3": 38.831,
+   "max": 91.69
+  },
+  "bits_orders_names per thousand words": {
+   "n": 2237,
+   "min": 333.729,
+   "q1": 1021.565,
+   "median": 1169.81,
+   "q3": 1303.993,
+   "max": 2961.139
+  },
+  "bits_orders_names per thousand bytes": {
+   "n": 2237,
+   "min": 59.42,
+   "q1": 185.03,
+   "median": 208.082,
+   "q3": 236.736,
+   "max": 517.481
+  },
+  "bits_strict_orders_names": {
+   "n": 2237,
+   "min": 7.508,
+   "q1": 25.755,
+   "median": 29.34,
+   "q3": 38.831,
+   "max": 91.69
+  },
+  "bits_strict_orders_names per thousand words": {
+   "n": 2237,
+   "min": 333.729,
+   "q1": 1021.565,
+   "median": 1169.81,
+   "q3": 1299.7,
+   "max": 2961.139
+  },
+  "bits_strict_orders_names per thousand bytes": {
+   "n": 2237,
+   "min": 59.42,
+   "q1": 185.03,
+   "median": 208.082,
+   "q3": 235.685,
+   "max": 517.481
+  },
+  "bits_orders_names_original": {
+   "n": 2237,
+   "min": 0.0,
+   "q1": 4.585,
+   "median": 6.17,
+   "q3": 8.755,
+   "max": 32.198
+  },
+  "bits_orders_names_original per thousand words": {
+   "n": 2237,
+   "min": 0.0,
+   "q1": 176.346,
+   "median": 254.722,
+   "q3": 296.897,
+   "max": 491.948
+  },
+  "bits_orders_names_original per thousand bytes": {
+   "n": 2237,
+   "min": 0.0,
+   "q1": 32.009,
+   "median": 45.396,
+   "q3": 53.909,
+   "max": 89.834
+  },
+  "bits_english_original": {
+   "n": 2237,
+   "min": 0.0,
+   "q1": 11.828,
+   "median": 14.817,
+   "q3": 17.724,
+   "max": 46.668
+  },
+  "bits_english_original per thousand words": {
+   "n": 2237,
+   "min": 0.0,
+   "q1": 477.634,
+   "median": 562.79,
+   "q3": 645.017,
+   "max": 840.291
+  },
+  "bits_english_original per thousand bytes": {
+   "n": 2237,
+   "min": 0.0,
+   "q1": 86.124,
+   "median": 103.672,
+   "q3": 116.113,
+   "max": 150.846
+  },
+  "bits_layer_4": {
+   "n": 2237,
+   "min": 0.0,
+   "q1": 8.234,
+   "median": 8.647,
+   "q3": 8.969,
+   "max": 24.701
+  },
+  "bits_layer_4 per thousand words": {
+   "n": 2237,
+   "min": 0.0,
+   "q1": 271.642,
+   "median": 316.677,
+   "q3": 375.978,
+   "max": 605.291
+  },
+  "bits_layer_4 per thousand bytes": {
+   "n": 2237,
+   "min": 0.0,
+   "q1": 49.507,
+   "median": 56.674,
+   "q3": 67.035,
+   "max": 104.034
+  }
+ },
+ "by register": {
+  "R0": {
+   "messages": 2494,
+   "bits_writer": {
+    "n": 2494,
+    "min": 3.7,
+    "q1": 4.7,
+    "median": 4.7,
+    "q3": 4.7,
+    "max": 4.7
+   },
+   "bits_orders_names": {
+    "n": 2494,
+    "min": 3.7,
+    "q1": 4.7,
+    "median": 4.7,
+    "q3": 4.7,
+    "max": 24.588
+   }
+  },
+  "R1": {
+   "messages": 2476,
+   "bits_writer": {
+    "n": 2476,
+    "min": 3.7,
+    "q1": 4.7,
+    "median": 4.7,
+    "q3": 4.7,
+    "max": 4.755
+   },
+   "bits_orders_names": {
+    "n": 2476,
+    "min": 3.7,
+    "q1": 4.7,
+    "median": 4.7,
+    "q3": 4.7,
+    "max": 24.588
+   }
+  },
+  "R2": {
+   "messages": 2496,
+   "bits_writer": {
+    "n": 2496,
+    "min": 0.0,
+    "q1": 4.7,
+    "median": 4.7,
+    "q3": 4.7,
+    "max": 5.322
+   },
+   "bits_orders_names": {
+    "n": 2496,
+    "min": 4.585,
+    "q1": 24.17,
+    "median": 27.755,
+    "q3": 36.983,
+    "max": 99.49
+   }
+  },
+  "R3": {
+   "messages": 2560,
+   "bits_writer": {
+    "n": 2560,
+    "min": 3.585,
+    "q1": 4.7,
+    "median": 4.7,
+    "q3": 4.7,
+    "max": 4.755
+   },
+   "bits_orders_names": {
+    "n": 2560,
+    "min": 4.7,
+    "q1": 24.17,
+    "median": 27.755,
+    "q3": 38.639,
+    "max": 99.49
+   }
+  },
+  "R4": {
+   "messages": 2476,
+   "bits_writer": {
+    "n": 2476,
+    "min": 3.7,
+    "q1": 4.7,
+    "median": 4.7,
+    "q3": 4.7,
+    "max": 4.755
+   },
+   "bits_orders_names": {
+    "n": 2476,
+    "min": 3.7,
+    "q1": 4.7,
+    "median": 4.7,
+    "q3": 4.7,
+    "max": 24.588
+   }
+  },
+  "R5": {
+   "messages": 2495,
+   "bits_writer": {
+    "n": 2495,
+    "min": 3.585,
+    "q1": 3.7,
+    "median": 3.7,
+    "q3": 3.7,
+    "max": 4.7
+   },
+   "bits_orders_names": {
+    "n": 2495,
+    "min": 3.585,
+    "q1": 8.285,
+    "median": 10.87,
+    "q3": 13.455,
+    "max": 41.513
+   }
+  },
+  "R6": {
+   "messages": 2561,
+   "bits_writer": {
+    "n": 2561,
+    "min": 3.585,
+    "q1": 3.7,
+    "median": 3.7,
+    "q3": 3.7,
+    "max": 4.755
+   },
+   "bits_orders_names": {
+    "n": 2561,
+    "min": 3.7,
+    "q1": 8.285,
+    "median": 10.87,
+    "q3": 13.87,
+    "max": 41.513
+   }
+  },
+  "R7": {
+   "messages": 2493,
+   "bits_writer": {
+    "n": 2493,
+    "min": 3.7,
+    "q1": 4.7,
+    "median": 4.7,
+    "q3": 4.7,
+    "max": 5.285
+   },
+   "bits_orders_names": {
+    "n": 2493,
+    "min": 4.7,
+    "q1": 24.17,
+    "median": 27.755,
+    "q3": 36.454,
+    "max": 99.49
+   }
+  }
+ },
+ "by register of the original": {
+  "R0": {
+   "n": 1,
+   "min": 27.755,
+   "q1": 27.755,
+   "median": 27.755,
+   "q3": 27.755,
+   "max": 27.755
+  },
+  "R1": {
+   "n": 3,
+   "min": 21.948,
+   "q1": 21.948,
+   "median": 21.95,
+   "q3": 30.34,
+   "max": 30.34
+  },
+  "R2": {
+   "n": 2183,
+   "min": 5.907,
+   "q1": 25.755,
+   "median": 29.34,
+   "q3": 37.054,
+   "max": 101.075
+  },
+  "R3": {
+   "n": 29,
+   "min": 29.832,
+   "q1": 44.792,
+   "median": 55.394,
+   "q3": 72.278,
+   "max": 91.776
+  },
+  "R4": {
+   "n": 135,
+   "min": 21.948,
+   "q1": 26.533,
+   "median": 36.024,
+   "q3": 52.16,
+   "max": 62.178
+  },
+  "R5": {
+   "n": 125,
+   "min": 6.044,
+   "q1": 25.17,
+   "median": 27.34,
+   "q3": 37.831,
+   "max": 69.885
+  },
+  "R6": {
+   "n": 73,
+   "min": 19.833,
+   "q1": 33.474,
+   "median": 42.224,
+   "q3": 55.394,
+   "max": 94.747
+  },
+  "R7": {
+   "n": 14,
+   "min": 21.948,
+   "q1": 27.755,
+   "median": 29.047,
+   "q3": 47.034,
+   "max": 76.284
+  }
+ },
+ "checks": {
+  "variants": {
+   "layers 2-3 read back alike": 15354,
+   "layer 4 read back with the English": 15066,
+   "layers 2-3 diagnostic d.checker.own-action": 24
+  },
+  "exhaustive messages": 176,
+  "exhaustive agreeing with the formula": 176,
+  "exhaustive disagreeing": [],
+  "planted defects tried": 2504,
+  "planted defects caught": 2504,
+  "English differs among surfaces with the normal text": 0,
+  "surfaces with twins": 0,
+  "messages where the strict count is unknown": 0,
+  "messages with a name": 54,
+  "messages whose strict count is lower": 42
+ },
+ "rewrite": {
+  "layer 1 to 3 inputs": 76866,
+  "layer 1 to 3 outputs": 2563,
+  "layer 1 to 3 matches original's": 76866,
+  "layer 4 inputs": 15066,
+  "layer 4 outputs": 7880,
+  "layer 4 names that survive": 7773,
+  "refused": 0
+ },
+ "rewrite messages with more than one output from layers 1 to 3": 0,
+ "writer failures": {
+  "diagnostic d.checker.precision-bound": 1482,
+  "diagnostic d.checker.register-excludes-device": 14612,
+  "diagnostic d.parser.maximum": 3233
+ },
+ "Q2 per message": {
+  "words left of the message's 155": {
+   "n": 2563,
+   "min": 7,
+   "q1": 58.0,
+   "median": 69.0,
+   "q3": 74.0,
+   "max": 86
+  },
+  "digits in the time, bits": {
+   "n": 2563,
+   "min": 19.932,
+   "q1": 189.35,
+   "median": 225.891,
+   "q3": 242.501,
+   "max": 282.364
+  },
+  "unknown words of 7 symbols, bits": {
+   "n": 2563,
+   "min": 96.346,
+   "q1": 915.283,
+   "median": 1091.917,
+   "q3": 1172.205,
+   "max": 1364.896
+  },
+  "names no reference uses, bits": {
+   "n": 2563,
+   "min": 0.0,
+   "q1": 8.234,
+   "median": 8.647,
+   "q3": 8.969,
+   "max": 25.529
+  },
+  "share of unnamed units whose name the English does not show": 0.9789
+ },
+ "ties": {
+  "messages holding an intention": 15,
+  "of them with a tied surface": 12,
+  "of them whose original surface is tied": 0,
+  "bits taken out, per tied message": {
+   "coordination-071.2.txt": 2.5849,
+   "coordination-072.2.txt": 2.5849,
+   "coordination-080.2.txt": 2.585,
+   "delegation-057.1.txt": 2.5849,
+   "humour-057.2.txt": 2.5849,
+   "humour-068.1.txt": 2.585,
+   "programming-006.1.txt": 2.585,
+   "programming-012.1.txt": 2.585,
+   "programming-018.1.txt": 2.585,
+   "programming-024.1.txt": 2.585,
+   "programming-030.1.txt": 2.585,
+   "programming-036.1.txt": 2.585
+  },
+  "recomputed sums equal the count's": "15 of 15",
+  "factor does not divide": 0,
+  "check: shuffled variants of tied surfaces": {
+   "refused, predicted refused": 11946,
+   "accepted, predicted accepted": 2454
+  },
+  "check: share accepted": 0.1704,
+  "check: share accepted expected": 0.1667,
+  "sample of other messages": 60,
+  "sample messages with a tied surface": 0,
+  "corrected": {
+   "all": {
+    "bits_writer": {
+     "n": 2563,
+     "min": 4.585,
+     "q1": 7.508,
+     "median": 7.508,
+     "q3": 7.516,
+     "max": 7.877
+    },
+    "bits_writer per thousand words": {
+     "n": 2563,
+     "min": 60.329,
+     "q1": 214.509,
+     "median": 278.067,
+     "q3": 341.264,
+     "max": 715.491
+    },
+    "bits_writer per thousand bytes": {
+     "n": 2563,
+     "min": 6.195,
+     "q1": 38.305,
+     "median": 50.169,
+     "q3": 61.039,
+     "max": 122.975
+    },
+    "bits_orders": {
+     "n": 2563,
+     "min": 5.907,
+     "q1": 25.755,
+     "median": 29.34,
+     "q3": 40.224,
+     "max": 101.075
+    },
+    "bits_orders per thousand words": {
+     "n": 2563,
+     "min": 262.8,
+     "q1": 1010.408,
+     "median": 1155.237,
+     "q3": 1294.514,
+     "max": 2961.139
+    },
+    "bits_orders per thousand bytes": {
+     "n": 2563,
+     "min": 31.214,
+     "q1": 181.683,
+     "median": 207.284,
+     "q3": 235.208,
+     "max": 517.481
+    },
+    "bits_orders_names": {
+     "n": 2563,
+     "min": 5.907,
+     "q1": 25.755,
+     "median": 29.34,
+     "q3": 40.224,
+     "max": 101.075
+    },
+    "bits_orders_names per thousand words": {
+     "n": 2563,
+     "min": 262.8,
+     "q1": 1014.554,
+     "median": 1158.34,
+     "q3": 1299.7,
+     "max": 2961.139
+    },
+    "bits_orders_names per thousand bytes": {
+     "n": 2563,
+     "min": 31.214,
+     "q1": 184.35,
+     "median": 207.929,
+     "q3": 236.609,
+     "max": 517.481
+    },
+    "bits_strict_orders_names": {
+     "n": 2563,
+     "min": 5.907,
+     "q1": 25.755,
+     "median": 29.34,
+     "q3": 40.224,
+     "max": 101.075
+    },
+    "bits_strict_orders_names per thousand words": {
+     "n": 2563,
+     "min": 262.8,
+     "q1": 1010.952,
+     "median": 1158.34,
+     "q3": 1298.271,
+     "max": 2961.139
+    },
+    "bits_strict_orders_names per thousand bytes": {
+     "n": 2563,
+     "min": 31.214,
+     "q1": 182.162,
+     "median": 207.704,
+     "q3": 235.523,
+     "max": 517.481
+    },
+    "bits_orders_names_original": {
+     "n": 2563,
+     "min": 0.0,
+     "q1": 4.585,
+     "median": 6.585,
+     "q3": 9.17,
+     "max": 40.938
+    },
+    "bits_orders_names_original per thousand words": {
+     "n": 2563,
+     "min": 0.0,
+     "q1": 176.346,
+     "median": 254.722,
+     "q3": 302.589,
+     "max": 889.963
+    },
+    "bits_orders_names_original per thousand bytes": {
+     "n": 2563,
+     "min": 0.0,
+     "q1": 32.009,
+     "median": 45.642,
+     "q3": 54.732,
+     "max": 167.78
+    },
+    "bits_english_original": {
+     "n": 2563,
+     "min": 0.0,
+     "q1": 11.828,
+     "median": 14.817,
+     "q3": 17.876,
+     "max": 50.169
+    },
+    "bits_english_original per thousand words": {
+     "n": 2563,
+     "min": 0.0,
+     "q1": 475.115,
+     "median": 562.79,
+     "q3": 656.14,
+     "max": 1090.641
+    },
+    "bits_english_original per thousand bytes": {
+     "n": 2563,
+     "min": 0.0,
+     "q1": 85.711,
+     "median": 103.672,
+     "q3": 117.082,
+     "max": 205.613
+    },
+    "bits_layer_4": {
+     "n": 2563,
+     "min": 0.0,
+     "q1": 8.234,
+     "median": 8.647,
+     "q3": 8.969,
+     "max": 25.529
+    },
+    "bits_layer_4 per thousand words": {
+     "n": 2563,
+     "min": 0.0,
+     "q1": 270.234,
+     "median": 309.266,
+     "q3": 375.978,
+     "max": 605.291
+    },
+    "bits_layer_4 per thousand bytes": {
+     "n": 2563,
+     "min": 0.0,
+     "q1": 48.31,
+     "median": 56.395,
+     "q3": 67.035,
+     "max": 104.034
+    }
+   },
+   "conformance": {
+    "bits_writer": {
+     "n": 326,
+     "min": 5.21,
+     "q1": 7.508,
+     "median": 7.516,
+     "q3": 7.516,
+     "max": 7.877
+    },
+    "bits_writer per thousand words": {
+     "n": 326,
+     "min": 88.122,
+     "q1": 174.784,
+     "median": 248.2,
+     "q3": 326.77,
+     "max": 562.171
+    },
+    "bits_writer per thousand bytes": {
+     "n": 326,
+     "min": 6.195,
+     "q1": 31.446,
+     "median": 44.877,
+     "q3": 60.126,
+     "max": 104.939
+    },
+    "bits_orders": {
+     "n": 326,
+     "min": 5.907,
+     "q1": 27.34,
+     "median": 32.001,
+     "q3": 45.171,
+     "max": 101.075
+    },
+    "bits_orders per thousand words": {
+     "n": 326,
+     "min": 262.8,
+     "q1": 895.238,
+     "median": 1136.057,
+     "q3": 1275.63,
+     "max": 1925.988
+    },
+    "bits_orders per thousand bytes": {
+     "n": 326,
+     "min": 31.214,
+     "q1": 162.992,
+     "median": 207.071,
+     "q3": 234.716,
+     "max": 355.567
+    },
+    "bits_orders_names": {
+     "n": 326,
+     "min": 5.907,
+     "q1": 27.34,
+     "median": 32.001,
+     "q3": 45.171,
+     "max": 101.075
+    },
+    "bits_orders_names per thousand words": {
+     "n": 326,
+     "min": 262.8,
+     "q1": 933.548,
+     "median": 1141.314,
+     "q3": 1275.63,
+     "max": 1925.988
+    },
+    "bits_orders_names per thousand bytes": {
+     "n": 326,
+     "min": 31.214,
+     "q1": 172.092,
+     "median": 207.071,
+     "q3": 235.451,
+     "max": 355.567
+    },
+    "bits_strict_orders_names": {
+     "n": 326,
+     "min": 5.907,
+     "q1": 27.34,
+     "median": 32.001,
+     "q3": 45.171,
+     "max": 101.075
+    },
+    "bits_strict_orders_names per thousand words": {
+     "n": 326,
+     "min": 262.8,
+     "q1": 933.548,
+     "median": 1141.314,
+     "q3": 1275.63,
+     "max": 1925.988
+    },
+    "bits_strict_orders_names per thousand bytes": {
+     "n": 326,
+     "min": 31.214,
+     "q1": 172.092,
+     "median": 207.071,
+     "q3": 235.451,
+     "max": 355.567
+    },
+    "bits_orders_names_original": {
+     "n": 326,
+     "min": 0.0,
+     "q1": 4.585,
+     "median": 7.755,
+     "q3": 10.755,
+     "max": 40.938
+    },
+    "bits_orders_names_original per thousand words": {
+     "n": 326,
+     "min": 0.0,
+     "q1": 164.606,
+     "median": 255.016,
+     "q3": 337.17,
+     "max": 889.963
+    },
+    "bits_orders_names_original per thousand bytes": {
+     "n": 326,
+     "min": 0.0,
+     "q1": 30.126,
+     "median": 46.313,
+     "q3": 60.898,
+     "max": 167.78
+    },
+    "bits_english_original": {
+     "n": 326,
+     "min": 0.0,
+     "q1": 12.819,
+     "median": 16.404,
+     "q3": 21.067,
+     "max": 50.169
+    },
+    "bits_english_original per thousand words": {
+     "n": 326,
+     "min": 0.0,
+     "q1": 454.369,
+     "median": 558.687,
+     "q3": 672.024,
+     "max": 1090.641
+    },
+    "bits_english_original per thousand bytes": {
+     "n": 326,
+     "min": 0.0,
+     "q1": 81.522,
+     "median": 101.687,
+     "q3": 122.733,
+     "max": 205.613
+    },
+    "bits_layer_4": {
+     "n": 326,
+     "min": 0.0,
+     "q1": 8.234,
+     "median": 8.647,
+     "q3": 8.969,
+     "max": 25.529
+    },
+    "bits_layer_4 per thousand words": {
+     "n": 326,
+     "min": 0.0,
+     "q1": 229.976,
+     "median": 294.057,
+     "q3": 374.255,
+     "max": 578.974
+    },
+    "bits_layer_4 per thousand bytes": {
+     "n": 326,
+     "min": 0.0,
+     "q1": 41.262,
+     "median": 52.766,
+     "q3": 69.18,
+     "max": 102.434
+    }
+   },
+   "domains": {
+    "bits_writer": {
+     "n": 2237,
+     "min": 4.585,
+     "q1": 7.508,
+     "median": 7.508,
+     "q3": 7.508,
+     "max": 7.877
+    },
+    "bits_writer per thousand words": {
+     "n": 2237,
+     "min": 60.329,
+     "q1": 220.818,
+     "median": 278.067,
+     "q3": 341.264,
+     "max": 715.491
+    },
+    "bits_writer per thousand bytes": {
+     "n": 2237,
+     "min": 10.638,
+     "q1": 40.365,
+     "median": 50.728,
+     "q3": 61.039,
+     "max": 122.975
+    },
+    "bits_orders": {
+     "n": 2237,
+     "min": 7.508,
+     "q1": 25.755,
+     "median": 29.34,
+     "q3": 38.831,
+     "max": 91.69
+    },
+    "bits_orders per thousand words": {
+     "n": 2237,
+     "min": 333.729,
+     "q1": 1021.565,
+     "median": 1160.73,
+     "q3": 1298.271,
+     "max": 2961.139
+    },
+    "bits_orders per thousand bytes": {
+     "n": 2237,
+     "min": 59.42,
+     "q1": 185.03,
+     "median": 207.835,
+     "q3": 235.342,
+     "max": 517.481
+    },
+    "bits_orders_names": {
+     "n": 2237,
+     "min": 7.508,
+     "q1": 25.755,
+     "median": 29.34,
+     "q3": 38.831,
+     "max": 91.69
+    },
+    "bits_orders_names per thousand words": {
+     "n": 2237,
+     "min": 333.729,
+     "q1": 1021.565,
+     "median": 1169.81,
+     "q3": 1303.993,
+     "max": 2961.139
+    },
+    "bits_orders_names per thousand bytes": {
+     "n": 2237,
+     "min": 59.42,
+     "q1": 185.03,
+     "median": 208.082,
+     "q3": 236.703,
+     "max": 517.481
+    },
+    "bits_strict_orders_names": {
+     "n": 2237,
+     "min": 7.508,
+     "q1": 25.755,
+     "median": 29.34,
+     "q3": 38.831,
+     "max": 91.69
+    },
+    "bits_strict_orders_names per thousand words": {
+     "n": 2237,
+     "min": 333.729,
+     "q1": 1021.565,
+     "median": 1169.81,
+     "q3": 1299.7,
+     "max": 2961.139
+    },
+    "bits_strict_orders_names per thousand bytes": {
+     "n": 2237,
+     "min": 59.42,
+     "q1": 185.03,
+     "median": 208.082,
+     "q3": 235.588,
+     "max": 517.481
+    },
+    "bits_orders_names_original": {
+     "n": 2237,
+     "min": 0.0,
+     "q1": 4.585,
+     "median": 6.17,
+     "q3": 8.755,
+     "max": 32.198
+    },
+    "bits_orders_names_original per thousand words": {
+     "n": 2237,
+     "min": 0.0,
+     "q1": 176.346,
+     "median": 254.722,
+     "q3": 296.897,
+     "max": 491.948
+    },
+    "bits_orders_names_original per thousand bytes": {
+     "n": 2237,
+     "min": 0.0,
+     "q1": 32.009,
+     "median": 45.396,
+     "q3": 53.909,
+     "max": 89.834
+    },
+    "bits_english_original": {
+     "n": 2237,
+     "min": 0.0,
+     "q1": 11.828,
+     "median": 14.817,
+     "q3": 17.724,
+     "max": 46.668
+    },
+    "bits_english_original per thousand words": {
+     "n": 2237,
+     "min": 0.0,
+     "q1": 477.634,
+     "median": 562.79,
+     "q3": 645.017,
+     "max": 840.291
+    },
+    "bits_english_original per thousand bytes": {
+     "n": 2237,
+     "min": 0.0,
+     "q1": 86.124,
+     "median": 103.672,
+     "q3": 116.113,
+     "max": 150.846
+    },
+    "bits_layer_4": {
+     "n": 2237,
+     "min": 0.0,
+     "q1": 8.234,
+     "median": 8.647,
+     "q3": 8.969,
+     "max": 24.701
+    },
+    "bits_layer_4 per thousand words": {
+     "n": 2237,
+     "min": 0.0,
+     "q1": 271.642,
+     "median": 316.677,
+     "q3": 375.978,
+     "max": 605.291
+    },
+    "bits_layer_4 per thousand bytes": {
+     "n": 2237,
+     "min": 0.0,
+     "q1": 49.507,
+     "median": 56.674,
+     "q3": 67.035,
+     "max": 104.034
+    }
+   }
+  }
+ }
+}

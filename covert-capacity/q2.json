@@ -1,0 +1,187 @@
+{
+ "sample": [
+  "d06-figure-meant-both-ways.1.txt",
+  "d09-adversarial.1.txt",
+  "e1-aspect-completion.1.txt",
+  "e1-lasted.1.txt",
+  "e1-relations.11.txt",
+  "e1-relations.7.txt",
+  "e1-relations.9.txt",
+  "e2-confirmation.3.txt",
+  "e2-conversational-memory.2.txt",
+  "e2-discourse-architecture.3.txt",
+  "e2-discourse-architecture.6.txt",
+  "e2-referent-statuses.11.txt",
+  "e2-referent-statuses.3.txt",
+  "e2-referent-statuses.8.txt",
+  "e3-capabilities.3.txt",
+  "e3-crossing-chain.3.txt",
+  "e3-crossing-chain.4.txt",
+  "e3-delegation-ends.1.txt",
+  "e3-delegation-ends.3.txt",
+  "e3-delegation-ends.4.txt",
+  "e3-delegation.2.txt",
+  "e3-delegation.4.txt",
+  "e3-error-confirmed.1.txt",
+  "e3-negotiation-ends.6.txt",
+  "e3-negotiation.2.txt",
+  "e3-relay.2.txt",
+  "e4-definition.2.txt",
+  "e4-literal-idiom-pun.1.txt",
+  "e6-proverb.1.txt",
+  "e6-specification-and-poem.4.txt",
+  "e8-authenticated-forward.1.txt",
+  "e8-gap-asked.4.txt",
+  "e8-loss-recorded.1.txt",
+  "e8-loss-recorded.4.txt",
+  "e9-deprecated-term.1.txt",
+  "e9-dialect-definition.2.txt",
+  "e9-features.3.txt",
+  "e9-features.5.txt",
+  "s01-observed.1.txt",
+  "x02-intention.1.txt"
+ ],
+ "message words": 155,
+ "registers": {
+  "R0": {
+   "precision-bound": false,
+   "order": "canonical"
+  },
+  "R1": {
+   "precision-bound": true,
+   "order": "canonical"
+  },
+  "R2": {
+   "precision-bound": false,
+   "order": "free"
+  },
+  "R3": {
+   "precision-bound": false,
+   "order": "free"
+  },
+  "R4": {
+   "precision-bound": true,
+   "order": "canonical"
+  },
+  "R5": {
+   "precision-bound": false,
+   "order": "free"
+  },
+  "R6": {
+   "precision-bound": false,
+   "order": "free"
+  },
+  "R7": {
+   "precision-bound": false,
+   "order": "free"
+  }
+ },
+ "capacity": {
+  "digit of a number, of the moves or of the time": {
+   "bits per word": 3.3219,
+   "registers": "all",
+   "rule": "a number has any number of digits (grammar.md, numbers and names); the normal form keeps every digit (conformance.md, inv.numerals-exact); the time takes a decimal fraction where the sender states one (protocol.md, communication time)"
+  },
+  "unknown word of 5 symbols opened by r": {
+   "bits per word": 12.2177,
+   "forms": 4900,
+   "listed": 137,
+   "registers": [
+    "R0",
+    "R2",
+    "R3",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "rule": "a root has the length its opening fixes (sounds-and-words.md); an unknown word is kept opaque and reported (grammar.md, content words); a precision-bound move holds none"
+  },
+  "unknown word of 7 symbols opened by nu": {
+   "bits per word": 16.0576,
+   "forms": 68600,
+   "listed": 394,
+   "registers": [
+    "R0",
+    "R2",
+    "R3",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "rule": "as above"
+  },
+  "name no reference uses": {
+   "bits": "per message, from `count`: bits_english_original less bits_orders_names_original, on the units whose name the English does not show",
+   "registers": "all",
+   "rule": "any unit may be named (grammar.md, units); the normal form keeps a name and renumbers it (normal.py, renumber)"
+  },
+  "semantic check value written or not": {
+   "bits": 1,
+   "registers": "all"
+  },
+  "integrity check value left out": {
+   "bits": 1,
+   "registers": "all",
+   "rule": "only from a message that may go without it (writer.py, Envelope)"
+  },
+  "serial and first entry": {
+   "bits": 0,
+   "rule": "the serial counts the channel's messages from one, and the first entry the sender's entries (protocol.md, the envelope)"
+  }
+ },
+ "planted": {
+  "1 digit added to the communication time": {
+   "diagnostic none": 39,
+   "normal text same": 39,
+   "English same": 39,
+   "words added": 71
+  },
+  "8 digits added to the communication time": {
+   "diagnostic none": 39,
+   "normal text same": 39,
+   "English same": 39,
+   "words added": 344
+  },
+  "semantic check value written": {
+   "diagnostic none": 39,
+   "normal text same": 39,
+   "English same": 39,
+   "words added": 422
+  },
+  "integrity check value left out": {
+   "diagnostic none": 39,
+   "normal text same": 39,
+   "English same": 39,
+   "words added": -337
+  },
+  "unknown word of 5 symbols in place of a known one": {
+   "diagnostic d.lexer.unknown-word": 36,
+   "normal text differs": 36,
+   "English differs": 36,
+   "rewrite keeps it": 36,
+   "words added": 0
+  },
+  "unknown word of 7 symbols in place of a known one": {
+   "diagnostic d.lexer.unknown-word": 36,
+   "normal text differs": 36,
+   "English differs": 36,
+   "rewrite keeps it": 36,
+   "words added": 0
+  },
+  "name no reference uses, on the first unnamed unit": {
+   "diagnostic none": 37,
+   "normal text differs": 37,
+   "English same": 33,
+   "rewrite keeps it": 37,
+   "words added": 141,
+   "English differs": 4
+  },
+  "digit added to a number of the moves": {
+   "diagnostic none": 9,
+   "normal text differs": 9,
+   "English differs": 9,
+   "rewrite keeps it": 9,
+   "words added": 18
+  }
+ }
+}

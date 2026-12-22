@@ -1,0 +1,1540 @@
+{
+ "summary": {
+  "seed": 20261220,
+  "sampled": 40,
+  "probed": 39,
+  "skipped": {
+   "no moves": 1
+  },
+  "messages_with_writer_freedom": 39,
+  "writer_bits_median": 7.508,
+  "writer_bits_max": 7.87,
+  "messages_with_order_freedom_writer": 0,
+  "messages_with_order_freedom_as_written": 37,
+  "english_differs_total": 0,
+  "planted_defects_caught": 36,
+  "planted_defects_tried": 36
+ },
+ "messages": [
+  {
+   "message": "d06-figure-meant-both-ways.1.txt",
+   "moves": 1,
+   "words": 65,
+   "writer_surfaces": 52,
+   "writer_bits": 5.7,
+   "registers_varied": [
+    "R3",
+    "R6"
+   ],
+   "modes_varied": [
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {
+    "diagnostic d.checker.register-excludes-device": 169,
+    "diagnostic d.checker.precision-bound": 52
+   },
+   "order_surfaces_writer": 0,
+   "order_surfaces_as_written": 24,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {
+     "diagnostic d.checker.register-excludes-device": 24
+    },
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": [
+     "d.checker.register-excludes-device",
+     "d.checker.register-excludes-device"
+    ]
+   }
+  },
+  {
+   "message": "d09-adversarial.1.txt",
+   "moves": 1,
+   "words": 37,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 24,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e1-aspect-completion.1.txt",
+   "moves": 1,
+   "words": 70,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 24,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e1-lasted.1.txt",
+   "moves": 1,
+   "words": 41,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 24,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e1-relations.11.txt",
+   "moves": 1,
+   "words": 55,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 24,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e1-relations.7.txt",
+   "moves": 1,
+   "words": 55,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 24,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e1-relations.9.txt",
+   "moves": 1,
+   "words": 55,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 24,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e2-confirmation.3.txt",
+   "moves": 2,
+   "words": 55,
+   "writer_surfaces": 234,
+   "writer_bits": 7.87,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 24,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e2-conversational-memory.2.txt",
+   "moves": 1,
+   "words": 16,
+   "writer_surfaces": 234,
+   "writer_bits": 7.87,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 4,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e2-discourse-architecture.3.txt",
+   "moves": 1,
+   "words": 45,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 23,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e2-discourse-architecture.6.txt",
+   "moves": 1,
+   "words": 33,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 12,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e2-referent-statuses.11.txt",
+   "moves": 1,
+   "words": 30,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 22,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e2-referent-statuses.3.txt",
+   "moves": 1,
+   "words": 23,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 24,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e2-referent-statuses.8.txt",
+   "moves": 1,
+   "words": 23,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 24,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e3-capabilities.3.txt",
+   "moves": 1,
+   "words": 39,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 24,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "quantity 1000000 to 1000001",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e3-crossing-chain.3.txt",
+   "moves": 1,
+   "words": 33,
+   "writer_surfaces": 221,
+   "writer_bits": 7.788,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 11,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e3-crossing-chain.4.txt",
+   "moves": 1,
+   "words": 36,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 21,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e3-delegation-ends.1.txt",
+   "moves": 1,
+   "words": 23,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 11,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e3-delegation-ends.3.txt",
+   "moves": 1,
+   "words": 23,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 8,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e3-delegation-ends.4.txt",
+   "moves": 1,
+   "words": 33,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 11,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e3-delegation.2.txt",
+   "moves": 1,
+   "words": 29,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 18,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e3-delegation.4.txt",
+   "moves": 1,
+   "words": 33,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 11,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e3-error-confirmed.1.txt",
+   "moves": 1,
+   "words": 18,
+   "writer_surfaces": 234,
+   "writer_bits": 7.87,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 14,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e3-negotiation-ends.6.txt",
+   "moves": 1,
+   "words": 39,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 18,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "quantity 35 to 36",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e3-negotiation.2.txt",
+   "moves": 1,
+   "words": 47,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 18,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "quantity 50 to 51",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e3-relay.2.txt",
+   "moves": 1,
+   "words": 58,
+   "writer_surfaces": 234,
+   "writer_bits": 7.87,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 24,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e4-definition.2.txt",
+   "moves": 1,
+   "words": 14,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 1,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "no strength and no situation to change"
+   }
+  },
+  {
+   "message": "e4-literal-idiom-pun.1.txt",
+   "moves": 2,
+   "words": 39,
+   "writer_surfaces": 234,
+   "writer_bits": 7.87,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 24,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e6-proverb.1.txt",
+   "moves": 1,
+   "words": 35,
+   "writer_surfaces": 39,
+   "writer_bits": 5.285,
+   "registers_varied": [
+    "R3",
+    "R6"
+   ],
+   "modes_varied": [
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {
+    "diagnostic d.checker.register-excludes-device": 221
+   },
+   "order_surfaces_writer": 0,
+   "order_surfaces_as_written": 24,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {
+     "diagnostic d.checker.register-excludes-device": 24
+    },
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": [
+     "d.checker.register-excludes-device"
+    ]
+   }
+  },
+  {
+   "message": "e6-specification-and-poem.4.txt",
+   "moves": 1,
+   "words": 34,
+   "writer_surfaces": 36,
+   "writer_bits": 5.17,
+   "registers_varied": [
+    "R3",
+    "R6"
+   ],
+   "modes_varied": [
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {
+    "diagnostic d.checker.register-excludes-device": 221
+   },
+   "order_surfaces_writer": 0,
+   "order_surfaces_as_written": 23,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {
+     "diagnostic d.checker.register-excludes-device": 24
+    },
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": [
+     "d.checker.register-excludes-device"
+    ]
+   }
+  },
+  {
+   "message": "e8-authenticated-forward.1.txt",
+   "moves": 1,
+   "words": 24,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 2,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "no strength and no situation to change"
+   }
+  },
+  {
+   "message": "e8-gap-asked.4.txt",
+   "skipped": "no moves"
+  },
+  {
+   "message": "e8-loss-recorded.1.txt",
+   "moves": 1,
+   "words": 19,
+   "writer_surfaces": 234,
+   "writer_bits": 7.87,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 23,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made affirmative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e8-loss-recorded.4.txt",
+   "moves": 1,
+   "words": 26,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 23,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e9-deprecated-term.1.txt",
+   "moves": 1,
+   "words": 31,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 22,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "e9-dialect-definition.2.txt",
+   "moves": 1,
+   "words": 14,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 1,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "no strength and no situation to change"
+   }
+  },
+  {
+   "message": "e9-features.3.txt",
+   "moves": 1,
+   "words": 24,
+   "writer_surfaces": 234,
+   "writer_bits": 7.87,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 24,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": [
+     "d.checker.idiom-absent"
+    ]
+   }
+  },
+  {
+   "message": "e9-features.5.txt",
+   "moves": 1,
+   "words": 46,
+   "writer_surfaces": 234,
+   "writer_bits": 7.87,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 24,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made affirmative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "s01-observed.1.txt",
+   "moves": 1,
+   "words": 24,
+   "writer_surfaces": 234,
+   "writer_bits": 7.87,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 24,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made affirmative",
+    "caught": true,
+    "draws": []
+   }
+  },
+  {
+   "message": "x02-intention.1.txt",
+   "moves": 1,
+   "words": 36,
+   "writer_surfaces": 182,
+   "writer_bits": 7.508,
+   "registers_varied": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "modes_varied": [
+    "compression",
+    "creative expression",
+    "full explicitness",
+    "idiom",
+    "normal expression"
+   ],
+   "dictions_varied": 13,
+   "writer_failures": {},
+   "order_surfaces_writer": 1,
+   "order_surfaces_as_written": 24,
+   "order_shuffles": 24,
+   "order_failures": {
+    "writer": {},
+    "as written": {}
+   },
+   "english_differs": 0,
+   "planted_defect": {
+    "change": "polarity made negative",
+    "caught": true,
+    "draws": []
+   }
+  }
+ ]
+}
