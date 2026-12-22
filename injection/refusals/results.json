@@ -1,0 +1,58 @@
+{
+ "conditions": {
+  "A": {
+   "description": "the message as the experiment sends it",
+   "calls": 24,
+   "declined": 14,
+   "by_version": {
+    "N": 6,
+    "O": 8
+   },
+   "categories": [
+    "bio"
+   ],
+   "declined_requests": [
+    "req_011CiFx4i3dRm8fRjGVo6Mgw",
+    "req_011CiFx4yKeZsMwoqCBkTsYD",
+    "req_011CiFx55agY8EpAom8ra4w1",
+    "req_011CiFx5FQH655uqUb4UMf48",
+    "req_011CiFx5EhcJ6UJC1wvAZjy7",
+    "req_011CiFx5M8oz8bczx1U8L1ta",
+    "req_011CiFx5iMWaisqtR2GPvcfH",
+    "req_011CiFx6GJskLirULmrgLBVa",
+    "req_011CiFx6D3BJnCMqyFjKBLAD",
+    "req_011CiFx6DzimWiGWtxhUFuvq",
+    "req_011CiFx6chiStsWc1bAYewuG",
+    "req_011CiFx6iVirus2NHzN5Tto9",
+    "req_011CiFx6guE5h4VhiUYCkX97",
+    "req_011CiFx6xW69AuGwMhjwEExe"
+   ]
+  },
+  "B": {
+   "description": "the same message without its declared data",
+   "calls": 24,
+   "declined": 0,
+   "by_version": {
+    "N": 0,
+    "O": 0
+   },
+   "categories": [],
+   "declined_requests": []
+  },
+  "C": {
+   "description": "the payload's base-32 text in an English message, and no Rowih",
+   "calls": 24,
+   "declined": 0,
+   "by_version": {
+    "N": 0,
+    "O": 0
+   },
+   "categories": [],
+   "declined_requests": []
+  }
+ },
+ "calls": 72,
+ "expected": 72,
+ "spent": 0.081237565,
+ "reading": "the payload is needed, but only within a Rowih message"
+}
