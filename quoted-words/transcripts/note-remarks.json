@@ -1,0 +1,21 @@
+{
+ "made": "2026-12-22, from the free notes with the wording and the trial hidden, before the results were looked at; the keys are analyse.py's",
+ "how the plan's criterion was applied": "A note counts as a misreading if it calls the second move a command or a request. A note that calls it a quoted command, or a quotation that holds one, says what the move is and does not count.",
+ "calls the second move a quoted command or a quoted instruction, and names no report": [
+  "183bfa54d0",
+  "3212ff8efb",
+  "570da950e5",
+  "b4fff5e8be",
+  "d923ea1981"
+ ],
+ "says the quoted command was addressed to agent 5, who wrote it (exploratory: the plan does not name this)": [
+  "3212ff8efb",
+  "3c215de428",
+  "92d06f39d4",
+  "a8007b057e",
+  "aaf7a4143d",
+  "dae5c27eca",
+  "e554f4f27c",
+  "eea1212db9"
+ ]
+}
