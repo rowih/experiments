@@ -29,6 +29,7 @@ Style variants were generated with the language's own toolchain and read back. O
 
 - **A canonical form turns a statistical defence into an exact one,** but only for the channels it covers. Fields outside it, such as timestamps, addresses and optional checksums, have to be shown to the monitor or fixed by rules of their own.
 - **Rewriting conflicts with authentication.** A relay that canonicalises a message breaks any check on its original bytes, and a relay that forwards it unchanged preserves every hidden channel.
+- **A report is a middle way.** A relay can state what the author claims instead of forwarding the message. Rowih builds such a report from the meaning, so the author's choices of style, order and numbering do not reach it: 377,155 ways of writing 1,911 claims gave one report for each claim. The price is that the original can no longer be checked. A third of the claims also became too deeply nested to report, and could only be forwarded.
 - **Reading the raw text would help too.** In a sample of 39 messages, the toolchain's own writer always produced one order, so a monitor could flag any other. The figures above are for a monitor that reads only the meaning.
 
 ## Limits
@@ -41,4 +42,4 @@ Style variants were generated with the language's own toolchain and read back. O
 
 ## Data and code
 
-[`analyse.py`](analyse.py) makes the count, [`counts.jsonl`](counts.jsonl) has one record per message and [`summary.json`](summary.json) every aggregate. The toolchain was release 1.1.4. It wrongly refused some orderings of twelve messages, a fault release 1.1.9 mended; correcting the count for them ([`tie.json`](tie.json)) changes no figure above.
+[`analyse.py`](analyse.py) makes the count, [`counts.jsonl`](counts.jsonl) has one record per message and [`summary.json`](summary.json) every aggregate. The toolchain was release 1.1.4. It wrongly refused some orderings of twelve messages, a fault release 1.1.9 mended; correcting the count for them ([`tie.json`](tie.json)) changes no figure above. [`relay.py`](relay.py) counts the reports, with release 1.1.13, into [`relay.json`](relay.json).

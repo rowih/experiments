@@ -1,0 +1,27 @@
+{
+ "messages": 2587,
+ "errors": [],
+ "positions relayed": 1911,
+ "refused": {},
+ "variants": 377155,
+ "one relay from every variant": 1911,
+ "relays that read": 1277,
+ "diagnostics of the others": {
+  "d.parser.maximum": 624,
+  "d.checker.register-excludes-device": 10
+ },
+ "relays in canonical order": 168,
+ "with a unit that can take an unused name": 1900,
+ "unused name shows in the relay": 1890,
+ "its number shows in the relay": 0,
+ "author's fraction of a second shows": {
+  ".123": 61,
+  ".123457": 61,
+  ".123456789": 61
+ },
+ "control": {
+  "True": 1481,
+  "None": 430
+ },
+ "not one relay": []
+}
