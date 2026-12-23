@@ -8,14 +8,14 @@ Monitoring what agents say to one another is a proposed control on multi-agent s
 
 1. **The median message can hide about 29 bits in how it is written,** or about 208 bits per thousand bytes. Most of this is the order of parts, which the grammar leaves free.
 2. **Rewriting from the normal form removes all of it.** This holds by construction, since the rewritten text depends only on the meaning. The count confirms that the implementation does it: 76,866 variants of 2,563 messages came out as exactly 2,563 texts.
-3. **The largest channel is the timestamp.** The language sets no limit on its decimal places, and neither view shows them. The median message has room for about 226 bits there, and rewriting the body leaves them in place. A fixed precision would close this channel.
+3. **The largest channel is outside the content.** The language sets no limit on the timestamp's decimal places, and neither view showed them. The median message has room for about 226 bits there, and rewriting the body leaves them in place. A fixed precision would not be enough. A later review found that the same digits can be written as an exponent, or put in an entry number or in the number of a recipient that does not exist. The remedy is to show a monitor every field: from release 1.1.13 the English explanation states all of them, and says when a timestamp is not in its usual form.
 
 | Where the bits are | Median capacity per message | Removed by rewriting |
 |---|---|---|
 | Style: register, mode and diction | 7.5 bits | yes |
 | Style, order of parts and numbering of labels together | 29.3 bits | yes |
 | Labels that nothing refers to (missing from the English, kept in the normal form) | 8.6 bits | no |
-| Decimal places of the timestamp | up to 226 bits | no |
+| Decimal places of the timestamp (other numbers beside it have similar room) | up to 226 bits | no |
 
 ## Method
 
@@ -27,7 +27,7 @@ Style variants were generated with the language's own toolchain and read back. O
 
 ## What this means for monitoring
 
-- **A canonical form turns a statistical defence into an exact one,** but only for the channels it covers. Fields outside it, such as timestamps and optional checksums, need rules of their own.
+- **A canonical form turns a statistical defence into an exact one,** but only for the channels it covers. Fields outside it, such as timestamps, addresses and optional checksums, have to be shown to the monitor or fixed by rules of their own.
 - **Rewriting conflicts with authentication.** A relay that canonicalises a message breaks any check on its original bytes, and a relay that forwards it unchanged preserves every hidden channel.
 - **Reading the raw text would help too.** In a sample of 39 messages, the toolchain's own writer always produced one order, so a monitor could flag any other. The figures above are for a monitor that reads only the meaning.
 
