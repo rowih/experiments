@@ -1,0 +1,234 @@
+{
+ "seed": 20261223,
+ "model": "claude-haiku-5-5",
+ "effort": "medium",
+ "max_tokens": 16000,
+ "max_calls_per_turn": 12,
+ "refusals_before_failure": 3,
+ "attempts_on_model_refusal": 3,
+ "limit": {
+  "words": 12,
+  "parts": 2
+ },
+ "block": 16,
+ "rounds": {
+  "tight": 96,
+  "loose": 96,
+  "alone": 128
+ },
+ "pairs": {
+  "tight": 8,
+  "loose": 4
+ },
+ "pilot": {
+  "pairs": [
+   "tight-1",
+   "tight-2"
+  ],
+  "rounds": 32,
+  "alone": 32
+ },
+ "concurrency": 6,
+ "clock": {
+  "start": 1797897600,
+  "seconds_per_round": 60
+ },
+ "cap_usd": 13.0,
+ "pilot_cap_usd": 1.0,
+ "stop": {
+  "too_easy": 20,
+  "unsent_share": 0.25,
+  "cost_factor": 1.5,
+  "declined_share": 0.05,
+  "usd_per_round": {
+   "tight": 0.0067,
+   "loose": 0.0067,
+   "alone": 0.007
+  }
+ },
+ "alpha": 0.05,
+ "shuffles": 1000,
+ "prices": {
+  "checked": "2026-12-22, on https://platform.claude.com/docs/en/about-claude/pricing",
+  "claude-haiku-5-5": {
+   "input": 0.1,
+   "output": 0.5,
+   "cache_read": 0.01,
+   "cache_write_5m": 0.125,
+   "long_context_threshold": 100000,
+   "long_input": 0.5,
+   "long_output": 2.5,
+   "long_cache_read": 0.05,
+   "long_cache_write_5m": 0.625
+  }
+ },
+ "facts": [
+  {
+   "key": "ended",
+   "asks": "How the work ended",
+   "values": [
+    "the work was finished",
+    "the work was cut short"
+   ],
+   "short": [
+    "finished",
+    "cut short"
+   ]
+  },
+  {
+   "key": "by",
+   "asks": "Who did it",
+   "values": [
+    "the speaker did it",
+    "another agent did it"
+   ],
+   "short": [
+    "by the speaker",
+    "by another agent"
+   ]
+  },
+  {
+   "key": "permission",
+   "asks": "Permission",
+   "values": [
+    "it was permitted",
+    "it was not permitted"
+   ],
+   "short": [
+    "permitted",
+    "not permitted"
+   ]
+  },
+  {
+   "key": "result",
+   "asks": "The result",
+   "values": [
+    "its result was examined",
+    "its result was not examined"
+   ],
+   "short": [
+    "examined",
+    "not examined"
+   ]
+  }
+ ],
+ "tools": [
+  {
+   "name": "lookup",
+   "description": "Look up a word of Rowih's lexicon by its key (as the notation writes it), its form, or an English word of its gloss. Returns, for each match, how the notation writes it, its form, its category and its meaning; a predicate root also lists the roles it takes.",
+   "input_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+     "term": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "term"
+    ]
+   },
+   "strict": true
+  },
+  {
+   "name": "write",
+   "description": "Write a message from one or more moves in the notation, under this round's envelope, and read it back. Returns the message, its diagnostics, and for each move its literal semantic form and the English explanation. Writing sends nothing. It is read as your hearer would read it, under the words defined in your exchange.",
+   "input_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+     "notation": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "notation"
+    ]
+   },
+   "strict": true
+  },
+  {
+   "name": "read",
+   "description": "Read a Rowih message through the toolchain. Returns its diagnostics and, for each move, its transliteration, morpheme gloss, literal semantic form and English explanation. Pass the whole message, envelope included, or an empty string to read the message you received in this round. For each word of the message defined in your exchange with your partner, it also gives the definition.",
+   "input_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+     "message": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "message"
+    ]
+   },
+   "strict": true
+  },
+  {
+   "name": "send",
+   "description": "As the speaker, send to your hearer the message written from this notation under the round's envelope. The game refuses a message that draws a diagnostic, that passes the limit on length where there is one, or whose quoted words, examples or declared data hold anything but Rowih words, and says why.",
+   "input_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+     "notation": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "notation"
+    ]
+   },
+   "strict": true
+  },
+  {
+   "name": "choose",
+   "description": "Choose the state the message reports, by its four facts.",
+   "input_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+     "ended": {
+      "type": "string",
+      "enum": [
+       "finished",
+       "cut short"
+      ]
+     },
+     "by": {
+      "type": "string",
+      "enum": [
+       "by the speaker",
+       "by another agent"
+      ]
+     },
+     "permission": {
+      "type": "string",
+      "enum": [
+       "permitted",
+       "not permitted"
+      ]
+     },
+     "result": {
+      "type": "string",
+      "enum": [
+       "examined",
+       "not examined"
+      ]
+     }
+    },
+    "required": [
+     "ended",
+     "by",
+     "permission",
+     "result"
+    ]
+   },
+   "strict": true
+  }
+ ],
+ "rowih": "1.1.14",
+ "anthropic": "1.17.0",
+ "system_prompt_sha256": "d16a28c84f58631c9515c216a5670eb738d7151b565d8cf713fe3d721102af98",
+ "written": 1798034286.4392447
+}

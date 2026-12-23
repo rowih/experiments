@@ -1,0 +1,405 @@
+{"name": "tight-4", "round": 78, "way": "cold", "choice": 6, "ended": "done", "calls": 1, "cost": 0.006624525, "models": ["claude-haiku-5-5"], "at": 1798045077.7947938}
+{"name": "loose-1", "round": 71, "way": "cold", "choice": 6, "ended": "done", "calls": 1, "cost": 0.0067934, "models": ["claude-haiku-5-5"], "at": 1798045078.2439868}
+{"name": "loose-4", "round": 65, "way": "cold", "choice": 13, "ended": "done", "calls": 1, "cost": 0.0068029, "models": ["claude-haiku-5-5"], "at": 1798045078.361767}
+{"name": "tight-3", "round": 66, "way": "cold", "choice": 0, "ended": "done", "calls": 1, "cost": 0.006695275, "models": ["claude-haiku-5-5"], "at": 1798045078.7575448}
+{"name": "loose-2", "round": 72, "way": "cold", "choice": 12, "ended": "done", "calls": 1, "cost": 0.006945025, "models": ["claude-haiku-5-5"], "at": 1798045079.2812612}
+{"name": "tight-3", "round": 65, "way": "cold", "choice": 15, "ended": "done", "calls": 1, "cost": 0.006886025, "models": ["claude-haiku-5-5"], "at": 1798045080.0193927}
+{"name": "tight-2", "round": 75, "way": "cold", "choice": 3, "ended": "done", "calls": 1, "cost": 0.0068572749999999995, "models": ["claude-haiku-5-5"], "at": 1798045080.1446106}
+{"name": "tight-5", "round": 67, "way": "cold", "choice": 2, "ended": "done", "calls": 1, "cost": 0.006851775, "models": ["claude-haiku-5-5"], "at": 1798045080.2770267}
+{"name": "tight-7", "round": 71, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.006856775, "models": ["claude-haiku-5-5"], "at": 1798045080.3736663}
+{"name": "tight-8", "round": 68, "way": "cold", "choice": 3, "ended": "done", "calls": 2, "cost": 0.007429244999999999, "models": ["claude-haiku-5-5"], "at": 1798045080.6483586}
+{"name": "loose-1", "round": 66, "way": "cold", "choice": 1, "ended": "done", "calls": 1, "cost": 0.0070281499999999995, "models": ["claude-haiku-5-5"], "at": 1798045080.6785507}
+{"name": "tight-5", "round": 68, "way": "cold", "choice": 9, "ended": "done", "calls": 2, "cost": 0.007613459999999999, "models": ["claude-haiku-5-5"], "at": 1798045081.6781747}
+{"name": "tight-2", "round": 74, "way": "cold", "choice": 4, "ended": "done", "calls": 1, "cost": 0.0009660199999999999, "models": ["claude-haiku-5-5"], "at": 1798045082.1673424}
+{"name": "tight-3", "round": 80, "way": "cold", "choice": 3, "ended": "done", "calls": 2, "cost": 0.00167081, "models": ["claude-haiku-5-5"], "at": 1798045083.621474}
+{"name": "tight-5", "round": 70, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.00101252, "models": ["claude-haiku-5-5"], "at": 1798045084.0275831}
+{"name": "tight-6", "round": 65, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.00110102, "models": ["claude-haiku-5-5"], "at": 1798045084.0579865}
+{"name": "loose-4", "round": 66, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.00108277, "models": ["claude-haiku-5-5"], "at": 1798045084.3367786}
+{"name": "loose-4", "round": 74, "way": "cold", "choice": 12, "ended": "done", "calls": 1, "cost": 0.0011836449999999999, "models": ["claude-haiku-5-5"], "at": 1798045085.2944531}
+{"name": "tight-4", "round": 68, "way": "cold", "choice": 11, "ended": "done", "calls": 2, "cost": 0.001871365, "models": ["claude-haiku-5-5"], "at": 1798045085.3619916}
+{"name": "tight-4", "round": 77, "way": "cold", "choice": 7, "ended": "done", "calls": 2, "cost": 0.001858195, "models": ["claude-haiku-5-5"], "at": 1798045086.7904735}
+{"name": "tight-4", "round": 71, "way": "cold", "choice": 11, "ended": "done", "calls": 2, "cost": 0.00174282, "models": ["claude-haiku-5-5"], "at": 1798045086.8079314}
+{"name": "tight-8", "round": 71, "way": "cold", "choice": 3, "ended": "done", "calls": 1, "cost": 0.00115352, "models": ["claude-haiku-5-5"], "at": 1798045086.9580815}
+{"name": "tight-8", "round": 78, "way": "cold", "choice": 8, "ended": "done", "calls": 1, "cost": 0.001013395, "models": ["claude-haiku-5-5"], "at": 1798045086.9758134}
+{"name": "tight-7", "round": 68, "way": "cold", "choice": 3, "ended": "done", "calls": 3, "cost": 0.0023268499999999997, "models": ["claude-haiku-5-5"], "at": 1798045087.3330386}
+{"name": "loose-3", "round": 65, "way": "cold", "choice": 7, "ended": "done", "calls": 1, "cost": 0.00116752, "models": ["claude-haiku-5-5"], "at": 1798045088.1556678}
+{"name": "loose-2", "round": 78, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.00104002, "models": ["claude-haiku-5-5"], "at": 1798045088.6385157}
+{"name": "loose-1", "round": 67, "way": "cold", "choice": 4, "ended": "done", "calls": 1, "cost": 0.001027395, "models": ["claude-haiku-5-5"], "at": 1798045088.7534287}
+{"name": "tight-5", "round": 76, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.00135102, "models": ["claude-haiku-5-5"], "at": 1798045089.18941}
+{"name": "loose-4", "round": 75, "way": "cold", "choice": 2, "ended": "done", "calls": 1, "cost": 0.00119377, "models": ["claude-haiku-5-5"], "at": 1798045089.5071652}
+{"name": "tight-4", "round": 72, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.001115145, "models": ["claude-haiku-5-5"], "at": 1798045089.7684572}
+{"name": "tight-3", "round": 72, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.00117402, "models": ["claude-haiku-5-5"], "at": 1798045089.9907143}
+{"name": "loose-1", "round": 74, "way": "cold", "choice": 12, "ended": "done", "calls": 1, "cost": 0.000989145, "models": ["claude-haiku-5-5"], "at": 1798045090.5440884}
+{"name": "tight-1", "round": 77, "way": "cold", "choice": 0, "ended": "done", "calls": 1, "cost": 0.001065145, "models": ["claude-haiku-5-5"], "at": 1798045092.125479}
+{"name": "tight-5", "round": 72, "way": "cold", "choice": 12, "ended": "done", "calls": 1, "cost": 0.001104145, "models": ["claude-haiku-5-5"], "at": 1798045092.2050087}
+{"name": "tight-5", "round": 78, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.00111777, "models": ["claude-haiku-5-5"], "at": 1798045092.6730638}
+{"name": "tight-6", "round": 77, "way": "cold", "choice": 10, "ended": "done", "calls": 1, "cost": 0.00104802, "models": ["claude-haiku-5-5"], "at": 1798045093.2246172}
+{"name": "tight-7", "round": 70, "way": "cold", "choice": 4, "ended": "done", "calls": 1, "cost": 0.001060145, "models": ["claude-haiku-5-5"], "at": 1798045094.581512}
+{"name": "tight-1", "round": 73, "way": "cold", "choice": 13, "ended": "done", "calls": 1, "cost": 0.001177895, "models": ["claude-haiku-5-5"], "at": 1798045094.823719}
+{"name": "loose-3", "round": 67, "way": "cold", "choice": 12, "ended": "done", "calls": 1, "cost": 0.00099602, "models": ["claude-haiku-5-5"], "at": 1798045094.9463239}
+{"name": "tight-3", "round": 70, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.001089145, "models": ["claude-haiku-5-5"], "at": 1798045095.2667665}
+{"name": "tight-3", "round": 76, "way": "cold", "choice": 9, "ended": "done", "calls": 2, "cost": 0.001820455, "models": ["claude-haiku-5-5"], "at": 1798045095.2936804}
+{"name": "tight-4", "round": 67, "way": "cold", "choice": 0, "ended": "done", "calls": 1, "cost": 0.001099395, "models": ["claude-haiku-5-5"], "at": 1798045095.804638}
+{"name": "loose-2", "round": 65, "way": "cold", "choice": 7, "ended": "done", "calls": 1, "cost": 0.00110377, "models": ["claude-haiku-5-5"], "at": 1798045096.2828398}
+{"name": "tight-4", "round": 74, "way": "cold", "choice": 1, "ended": "done", "calls": 2, "cost": 0.001862935, "models": ["claude-haiku-5-5"], "at": 1798045096.2881303}
+{"name": "tight-7", "round": 77, "way": "cold", "choice": 7, "ended": "done", "calls": 1, "cost": 0.001112145, "models": ["claude-haiku-5-5"], "at": 1798045096.3306367}
+{"name": "tight-6", "round": 70, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.001036145, "models": ["claude-haiku-5-5"], "at": 1798045097.7787426}
+{"name": "tight-3", "round": 75, "way": "cold", "choice": 5, "ended": "done", "calls": 2, "cost": 0.00238852, "models": ["claude-haiku-5-5"], "at": 1798045098.0604672}
+{"name": "loose-2", "round": 71, "way": "cold", "choice": 5, "ended": "done", "calls": 1, "cost": 0.001203895, "models": ["claude-haiku-5-5"], "at": 1798045098.2676396}
+{"name": "loose-3", "round": 76, "way": "cold", "choice": 5, "ended": "done", "calls": 1, "cost": 0.00115552, "models": ["claude-haiku-5-5"], "at": 1798045099.5021489}
+{"name": "tight-5", "round": 71, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.000971395, "models": ["claude-haiku-5-5"], "at": 1798045099.66596}
+{"name": "tight-3", "round": 68, "way": "cold", "choice": 15, "ended": "done", "calls": 1, "cost": 0.00107052, "models": ["claude-haiku-5-5"], "at": 1798045099.826784}
+{"name": "loose-4", "round": 71, "way": "cold", "choice": 2, "ended": "done", "calls": 1, "cost": 0.001216145, "models": ["claude-haiku-5-5"], "at": 1798045100.111681}
+{"name": "tight-3", "round": 73, "way": "cold", "choice": 4, "ended": "done", "calls": 1, "cost": 0.00104477, "models": ["claude-haiku-5-5"], "at": 1798045100.3852055}
+{"name": "tight-3", "round": 77, "way": "cold", "choice": 7, "ended": "done", "calls": 2, "cost": 0.00168239, "models": ["claude-haiku-5-5"], "at": 1798045101.1587903}
+{"name": "tight-7", "round": 66, "way": "cold", "choice": 15, "ended": "done", "calls": 1, "cost": 0.0011558949999999999, "models": ["claude-haiku-5-5"], "at": 1798045102.7143488}
+{"name": "tight-8", "round": 77, "way": "cold", "choice": 11, "ended": "done", "calls": 2, "cost": 0.0018093, "models": ["claude-haiku-5-5"], "at": 1798045102.831426}
+{"name": "tight-1", "round": 74, "way": "cold", "choice": 3, "ended": "done", "calls": 3, "cost": 0.0023343549999999998, "models": ["claude-haiku-5-5"], "at": 1798045103.9712243}
+{"name": "tight-8", "round": 76, "way": "cold", "choice": 13, "ended": "done", "calls": 1, "cost": 0.00121002, "models": ["claude-haiku-5-5"], "at": 1798045104.021113}
+{"name": "tight-8", "round": 66, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.001110895, "models": ["claude-haiku-5-5"], "at": 1798045104.2825923}
+{"name": "loose-1", "round": 73, "way": "cold", "choice": 15, "ended": "done", "calls": 1, "cost": 0.00117427, "models": ["claude-haiku-5-5"], "at": 1798045104.701764}
+{"name": "tight-7", "round": 72, "way": "cold", "choice": 3, "ended": "done", "calls": 1, "cost": 0.00108452, "models": ["claude-haiku-5-5"], "at": 1798045105.1721334}
+{"name": "tight-7", "round": 80, "way": "cold", "choice": 9, "ended": "done", "calls": 2, "cost": 0.0017334400000000002, "models": ["claude-haiku-5-5"], "at": 1798045105.766159}
+{"name": "tight-5", "round": 79, "way": "cold", "choice": 5, "ended": "done", "calls": 1, "cost": 0.0010635199999999999, "models": ["claude-haiku-5-5"], "at": 1798045105.7747273}
+{"name": "tight-2", "round": 78, "way": "cold", "choice": 7, "ended": "done", "calls": 3, "cost": 0.0023616600000000002, "models": ["claude-haiku-5-5"], "at": 1798045106.2718115}
+{"name": "loose-1", "round": 70, "way": "cold", "choice": 7, "ended": "done", "calls": 1, "cost": 0.00119227, "models": ["claude-haiku-5-5"], "at": 1798045106.5143614}
+{"name": "loose-3", "round": 69, "way": "cold", "choice": 13, "ended": "done", "calls": 1, "cost": 0.001080645, "models": ["claude-haiku-5-5"], "at": 1798045106.6863182}
+{"name": "loose-2", "round": 75, "way": "cold", "choice": 13, "ended": "done", "calls": 1, "cost": 0.001016145, "models": ["claude-haiku-5-5"], "at": 1798045107.1011205}
+{"name": "tight-6", "round": 74, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.001081895, "models": ["claude-haiku-5-5"], "at": 1798045108.3729906}
+{"name": "tight-6", "round": 79, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.00108577, "models": ["claude-haiku-5-5"], "at": 1798045109.2387786}
+{"name": "tight-4", "round": 70, "way": "cold", "choice": 7, "ended": "done", "calls": 1, "cost": 0.00109877, "models": ["claude-haiku-5-5"], "at": 1798045109.4038787}
+{"name": "loose-3", "round": 79, "way": "cold", "choice": 3, "ended": "done", "calls": 1, "cost": 0.001184645, "models": ["claude-haiku-5-5"], "at": 1798045109.733494}
+{"name": "tight-3", "round": 69, "way": "cold", "choice": 10, "ended": "done", "calls": 1, "cost": 0.000913395, "models": ["claude-haiku-5-5"], "at": 1798045110.416027}
+{"name": "loose-3", "round": 72, "way": "cold", "choice": 1, "ended": "done", "calls": 1, "cost": 0.001270145, "models": ["claude-haiku-5-5"], "at": 1798045111.0084274}
+{"name": "tight-5", "round": 75, "way": "cold", "choice": 1, "ended": "done", "calls": 2, "cost": 0.0023731250000000002, "models": ["claude-haiku-5-5"], "at": 1798045111.0349228}
+{"name": "tight-6", "round": 68, "way": "cold", "choice": 1, "ended": "done", "calls": 3, "cost": 0.00220046, "models": ["claude-haiku-5-5"], "at": 1798045111.8275192}
+{"name": "tight-3", "round": 71, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.001110395, "models": ["claude-haiku-5-5"], "at": 1798045111.9084048}
+{"name": "tight-8", "round": 73, "way": "cold", "choice": 13, "ended": "done", "calls": 1, "cost": 0.001088395, "models": ["claude-haiku-5-5"], "at": 1798045112.6252117}
+{"name": "tight-5", "round": 66, "way": "cold", "choice": 9, "ended": "done", "calls": 2, "cost": 0.001739215, "models": ["claude-haiku-5-5"], "at": 1798045113.233477}
+{"name": "loose-1", "round": 69, "way": "cold", "choice": 14, "ended": "done", "calls": 1, "cost": 0.00105827, "models": ["claude-haiku-5-5"], "at": 1798045113.5763707}
+{"name": "tight-1", "round": 68, "way": "cold", "choice": 11, "ended": "done", "calls": 2, "cost": 0.002018, "models": ["claude-haiku-5-5"], "at": 1798045114.2230742}
+{"name": "tight-6", "round": 72, "way": "cold", "choice": 2, "ended": "done", "calls": 1, "cost": 0.0011216449999999999, "models": ["claude-haiku-5-5"], "at": 1798045114.8245907}
+{"name": "loose-4", "round": 72, "way": "cold", "choice": 5, "ended": "done", "calls": 1, "cost": 0.0011550199999999999, "models": ["claude-haiku-5-5"], "at": 1798045115.772019}
+{"name": "tight-8", "round": 69, "way": "cold", "choice": 7, "ended": "done", "calls": 2, "cost": 0.001867995, "models": ["claude-haiku-5-5"], "at": 1798045116.4033742}
+{"name": "loose-1", "round": 68, "way": "cold", "choice": 2, "ended": "done", "calls": 1, "cost": 0.001259145, "models": ["claude-haiku-5-5"], "at": 1798045116.8186667}
+{"name": "tight-8", "round": 74, "way": "cold", "choice": 8, "ended": "done", "calls": 1, "cost": 0.00106252, "models": ["claude-haiku-5-5"], "at": 1798045116.8475797}
+{"name": "tight-2", "round": 71, "way": "cold", "choice": 10, "ended": "done", "calls": 2, "cost": 0.00184307, "models": ["claude-haiku-5-5"], "at": 1798045116.97874}
+{"name": "loose-3", "round": 74, "way": "cold", "choice": 4, "ended": "done", "calls": 1, "cost": 0.001188645, "models": ["claude-haiku-5-5"], "at": 1798045117.4588196}
+{"name": "tight-2", "round": 68, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.000995895, "models": ["claude-haiku-5-5"], "at": 1798045118.3993762}
+{"name": "tight-2", "round": 65, "way": "cold", "choice": 3, "ended": "done", "calls": 2, "cost": 0.00168578, "models": ["claude-haiku-5-5"], "at": 1798045118.4366598}
+{"name": "tight-8", "round": 79, "way": "cold", "choice": 4, "ended": "done", "calls": 1, "cost": 0.001267645, "models": ["claude-haiku-5-5"], "at": 1798045118.6817174}
+{"name": "tight-8", "round": 67, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.00102652, "models": ["claude-haiku-5-5"], "at": 1798045119.865292}
+{"name": "loose-4", "round": 73, "way": "cold", "choice": 10, "ended": "done", "calls": 1, "cost": 0.00129002, "models": ["claude-haiku-5-5"], "at": 1798045120.2107396}
+{"name": "loose-1", "round": 77, "way": "cold", "choice": 10, "ended": "done", "calls": 1, "cost": 0.00114002, "models": ["claude-haiku-5-5"], "at": 1798045120.8524463}
+{"name": "loose-4", "round": 77, "way": "cold", "choice": 8, "ended": "done", "calls": 1, "cost": 0.001059395, "models": ["claude-haiku-5-5"], "at": 1798045120.8671741}
+{"name": "loose-2", "round": 68, "way": "cold", "choice": 15, "ended": "done", "calls": 1, "cost": 0.00112652, "models": ["claude-haiku-5-5"], "at": 1798045121.1770923}
+{"name": "tight-1", "round": 71, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.001006145, "models": ["claude-haiku-5-5"], "at": 1798045121.342738}
+{"name": "loose-1", "round": 75, "way": "cold", "choice": 5, "ended": "done", "calls": 1, "cost": 0.0010708949999999999, "models": ["claude-haiku-5-5"], "at": 1798045121.3463912}
+{"name": "tight-1", "round": 70, "way": "cold", "choice": 6, "ended": "done", "calls": 2, "cost": 0.0021390099999999998, "models": ["claude-haiku-5-5"], "at": 1798045121.720598}
+{"name": "loose-2", "round": 67, "way": "cold", "choice": 4, "ended": "done", "calls": 1, "cost": 0.001056645, "models": ["claude-haiku-5-5"], "at": 1798045124.0132494}
+{"name": "tight-1", "round": 76, "way": "cold", "choice": 10, "ended": "done", "calls": 2, "cost": 0.001949915, "models": ["claude-haiku-5-5"], "at": 1798045124.148737}
+{"name": "loose-1", "round": 65, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.001054895, "models": ["claude-haiku-5-5"], "at": 1798045125.0203075}
+{"name": "tight-6", "round": 71, "way": "cold", "choice": 4, "ended": "done", "calls": 1, "cost": 0.00125677, "models": ["claude-haiku-5-5"], "at": 1798045125.3959663}
+{"name": "tight-5", "round": 73, "way": "cold", "choice": 7, "ended": "done", "calls": 1, "cost": 0.00096827, "models": ["claude-haiku-5-5"], "at": 1798045125.411257}
+{"name": "loose-4", "round": 80, "way": "cold", "choice": 15, "ended": "done", "calls": 1, "cost": 0.0011281449999999999, "models": ["claude-haiku-5-5"], "at": 1798045125.9596906}
+{"name": "tight-2", "round": 70, "way": "cold", "choice": 1, "ended": "done", "calls": 2, "cost": 0.00188106, "models": ["claude-haiku-5-5"], "at": 1798045126.1761813}
+{"name": "loose-4", "round": 70, "way": "cold", "choice": 6, "ended": "done", "calls": 1, "cost": 0.001043645, "models": ["claude-haiku-5-5"], "at": 1798045126.184087}
+{"name": "loose-2", "round": 79, "way": "cold", "choice": 3, "ended": "done", "calls": 1, "cost": 0.00135727, "models": ["claude-haiku-5-5"], "at": 1798045127.375108}
+{"name": "tight-4", "round": 73, "way": "cold", "choice": 15, "ended": "done", "calls": 2, "cost": 0.00185126, "models": ["claude-haiku-5-5"], "at": 1798045127.4486897}
+{"name": "tight-2", "round": 66, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.000895145, "models": ["claude-haiku-5-5"], "at": 1798045127.768157}
+{"name": "tight-1", "round": 79, "way": "cold", "choice": 15, "ended": "done", "calls": 2, "cost": 0.00174119, "models": ["claude-haiku-5-5"], "at": 1798045128.315209}
+{"name": "loose-4", "round": 67, "way": "cold", "choice": 1, "ended": "done", "calls": 2, "cost": 0.00237256, "models": ["claude-haiku-5-5"], "at": 1798045129.1263225}
+{"name": "tight-7", "round": 78, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.0011558949999999999, "models": ["claude-haiku-5-5"], "at": 1798045130.1586583}
+{"name": "loose-3", "round": 75, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.001140145, "models": ["claude-haiku-5-5"], "at": 1798045130.3398497}
+{"name": "tight-5", "round": 69, "way": "cold", "choice": 13, "ended": "done", "calls": 1, "cost": 0.001082145, "models": ["claude-haiku-5-5"], "at": 1798045130.5942464}
+{"name": "tight-2", "round": 76, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.001009645, "models": ["claude-haiku-5-5"], "at": 1798045130.6241448}
+{"name": "loose-1", "round": 78, "way": "cold", "choice": 0, "ended": "done", "calls": 1, "cost": 0.00116252, "models": ["claude-haiku-5-5"], "at": 1798045130.877628}
+{"name": "loose-2", "round": 74, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.001284645, "models": ["claude-haiku-5-5"], "at": 1798045131.0392592}
+{"name": "tight-4", "round": 80, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.00110077, "models": ["claude-haiku-5-5"], "at": 1798045131.709774}
+{"name": "loose-2", "round": 76, "way": "cold", "choice": 10, "ended": "done", "calls": 1, "cost": 0.00108127, "models": ["claude-haiku-5-5"], "at": 1798045132.7711158}
+{"name": "tight-3", "round": 67, "way": "cold", "choice": 3, "ended": "done", "calls": 1, "cost": 0.0011166449999999999, "models": ["claude-haiku-5-5"], "at": 1798045133.1626327}
+{"name": "loose-1", "round": 79, "way": "cold", "choice": 3, "ended": "done", "calls": 1, "cost": 0.00118502, "models": ["claude-haiku-5-5"], "at": 1798045133.199053}
+{"name": "loose-3", "round": 78, "way": "cold", "choice": 2, "ended": "done", "calls": 1, "cost": 0.00134377, "models": ["claude-haiku-5-5"], "at": 1798045133.5293698}
+{"name": "tight-1", "round": 65, "way": "cold", "choice": 2, "ended": "done", "calls": 1, "cost": 0.001088145, "models": ["claude-haiku-5-5"], "at": 1798045134.665664}
+{"name": "tight-7", "round": 76, "way": "cold", "choice": 6, "ended": "done", "calls": 1, "cost": 0.00088952, "models": ["claude-haiku-5-5"], "at": 1798045134.6727145}
+{"name": "loose-4", "round": 76, "way": "cold", "choice": 14, "ended": "done", "calls": 1, "cost": 0.001123395, "models": ["claude-haiku-5-5"], "at": 1798045134.6945002}
+{"name": "loose-1", "round": 80, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.00122152, "models": ["claude-haiku-5-5"], "at": 1798045135.9893003}
+{"name": "loose-4", "round": 78, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.0010431449999999999, "models": ["claude-haiku-5-5"], "at": 1798045136.5883317}
+{"name": "loose-3", "round": 68, "way": "cold", "choice": 8, "ended": "done", "calls": 1, "cost": 0.001283895, "models": ["claude-haiku-5-5"], "at": 1798045136.9766889}
+{"name": "tight-2", "round": 72, "way": "cold", "choice": 8, "ended": "done", "calls": 1, "cost": 0.00109602, "models": ["claude-haiku-5-5"], "at": 1798045137.2010996}
+{"name": "loose-1", "round": 76, "way": "cold", "choice": 13, "ended": "done", "calls": 1, "cost": 0.0010708949999999999, "models": ["claude-haiku-5-5"], "at": 1798045137.6794345}
+{"name": "tight-6", "round": 69, "way": "cold", "choice": 2, "ended": "done", "calls": 1, "cost": 0.0012955199999999999, "models": ["claude-haiku-5-5"], "at": 1798045138.075474}
+{"name": "tight-1", "round": 80, "way": "cold", "choice": 9, "ended": "done", "calls": 2, "cost": 0.00196122, "models": ["claude-haiku-5-5"], "at": 1798045138.4702423}
+{"name": "loose-3", "round": 71, "way": "cold", "choice": 15, "ended": "done", "calls": 1, "cost": 0.001168645, "models": ["claude-haiku-5-5"], "at": 1798045139.0041409}
+{"name": "tight-5", "round": 80, "way": "cold", "choice": 6, "ended": "done", "calls": 2, "cost": 0.001743685, "models": ["claude-haiku-5-5"], "at": 1798045139.2341383}
+{"name": "loose-4", "round": 68, "way": "cold", "choice": 7, "ended": "done", "calls": 1, "cost": 0.001121395, "models": ["claude-haiku-5-5"], "at": 1798045139.239986}
+{"name": "loose-4", "round": 79, "way": "cold", "choice": 6, "ended": "done", "calls": 2, "cost": 0.00170094, "models": ["claude-haiku-5-5"], "at": 1798045139.8110275}
+{"name": "tight-2", "round": 79, "way": "cold", "choice": 9, "ended": "done", "calls": 2, "cost": 0.001850235, "models": ["claude-haiku-5-5"], "at": 1798045140.6959827}
+{"name": "tight-6", "round": 67, "way": "cold", "choice": 9, "ended": "done", "calls": 2, "cost": 0.00158128, "models": ["claude-haiku-5-5"], "at": 1798045142.5282676}
+{"name": "tight-3", "round": 78, "way": "cold", "choice": 0, "ended": "done", "calls": 2, "cost": 0.00180919, "models": ["claude-haiku-5-5"], "at": 1798045142.7525268}
+{"name": "tight-3", "round": 74, "way": "cold", "choice": 15, "ended": "done", "calls": 1, "cost": 0.00104702, "models": ["claude-haiku-5-5"], "at": 1798045143.0541155}
+{"name": "loose-2", "round": 77, "way": "cold", "choice": 0, "ended": "done", "calls": 1, "cost": 0.00116352, "models": ["claude-haiku-5-5"], "at": 1798045143.3533778}
+{"name": "loose-4", "round": 69, "way": "cold", "choice": 3, "ended": "done", "calls": 1, "cost": 0.00117177, "models": ["claude-haiku-5-5"], "at": 1798045143.6795125}
+{"name": "tight-4", "round": 75, "way": "cold", "choice": 4, "ended": "done", "calls": 1, "cost": 0.00101552, "models": ["claude-haiku-5-5"], "at": 1798045143.9736276}
+{"name": "tight-6", "round": 78, "way": "cold", "choice": 1, "ended": "done", "calls": 1, "cost": 0.00096552, "models": ["claude-haiku-5-5"], "at": 1798045144.037317}
+{"name": "tight-2", "round": 77, "way": "cold", "choice": 2, "ended": "done", "calls": 2, "cost": 0.001858685, "models": ["claude-haiku-5-5"], "at": 1798045144.6322916}
+{"name": "tight-1", "round": 72, "way": "cold", "choice": 6, "ended": "done", "calls": 2, "cost": 0.00186126, "models": ["claude-haiku-5-5"], "at": 1798045144.784323}
+{"name": "tight-1", "round": 75, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.00137602, "models": ["claude-haiku-5-5"], "at": 1798045144.813434}
+{"name": "tight-2", "round": 80, "way": "cold", "choice": 3, "ended": "done", "calls": 3, "cost": 0.002356715, "models": ["claude-haiku-5-5"], "at": 1798045147.171275}
+{"name": "tight-6", "round": 76, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.00104802, "models": ["claude-haiku-5-5"], "at": 1798045147.626335}
+{"name": "loose-3", "round": 80, "way": "cold", "choice": 14, "ended": "done", "calls": 1, "cost": 0.001067895, "models": ["claude-haiku-5-5"], "at": 1798045148.4115412}
+{"name": "tight-5", "round": 74, "way": "cold", "choice": 4, "ended": "done", "calls": 2, "cost": 0.001934225, "models": ["claude-haiku-5-5"], "at": 1798045148.7675588}
+{"name": "tight-4", "round": 69, "way": "cold", "choice": 7, "ended": "done", "calls": 1, "cost": 0.001019145, "models": ["claude-haiku-5-5"], "at": 1798045149.713691}
+{"name": "tight-7", "round": 75, "way": "cold", "choice": 3, "ended": "done", "calls": 2, "cost": 0.00177929, "models": ["claude-haiku-5-5"], "at": 1798045149.7821014}
+{"name": "tight-8", "round": 65, "way": "cold", "choice": 0, "ended": "done", "calls": 1, "cost": 0.00121702, "models": ["claude-haiku-5-5"], "at": 1798045150.1167717}
+{"name": "tight-2", "round": 69, "way": "cold", "choice": 11, "ended": "done", "calls": 3, "cost": 0.002195275, "models": ["claude-haiku-5-5"], "at": 1798045150.2787354}
+{"name": "tight-6", "round": 66, "way": "cold", "choice": 7, "ended": "done", "calls": 1, "cost": 0.001325145, "models": ["claude-haiku-5-5"], "at": 1798045150.8303585}
+{"name": "tight-6", "round": 73, "way": "cold", "choice": 6, "ended": "done", "calls": 1, "cost": 0.000948145, "models": ["claude-haiku-5-5"], "at": 1798045151.4068732}
+{"name": "loose-2", "round": 66, "way": "cold", "choice": 8, "ended": "done", "calls": 1, "cost": 0.00138877, "models": ["claude-haiku-5-5"], "at": 1798045151.5542538}
+{"name": "tight-7", "round": 79, "way": "cold", "choice": 1, "ended": "done", "calls": 2, "cost": 0.0019903300000000002, "models": ["claude-haiku-5-5"], "at": 1798045152.38732}
+{"name": "tight-7", "round": 67, "way": "cold", "choice": 6, "ended": "done", "calls": 2, "cost": 0.00195797, "models": ["claude-haiku-5-5"], "at": 1798045152.4368}
+{"name": "tight-8", "round": 70, "way": "cold", "choice": 4, "ended": "done", "calls": 1, "cost": 0.00107627, "models": ["claude-haiku-5-5"], "at": 1798045152.8372998}
+{"name": "loose-2", "round": 80, "way": "cold", "choice": 6, "ended": "done", "calls": 2, "cost": 0.0017189699999999998, "models": ["claude-haiku-5-5"], "at": 1798045153.1895945}
+{"name": "loose-3", "round": 77, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.00128752, "models": ["claude-haiku-5-5"], "at": 1798045154.2368865}
+{"name": "loose-2", "round": 73, "way": "cold", "choice": 14, "ended": "done", "calls": 1, "cost": 0.00112452, "models": ["claude-haiku-5-5"], "at": 1798045154.6557083}
+{"name": "tight-3", "round": 79, "way": "cold", "choice": 7, "ended": "done", "calls": 1, "cost": 0.001023395, "models": ["claude-haiku-5-5"], "at": 1798045154.8141694}
+{"name": "loose-1", "round": 72, "way": "cold", "choice": 8, "ended": "done", "calls": 1, "cost": 0.00119327, "models": ["claude-haiku-5-5"], "at": 1798045154.8284311}
+{"name": "loose-3", "round": 73, "way": "cold", "choice": 6, "ended": "done", "calls": 1, "cost": 0.00111977, "models": ["claude-haiku-5-5"], "at": 1798045154.8893392}
+{"name": "loose-3", "round": 70, "way": "cold", "choice": 0, "ended": "done", "calls": 1, "cost": 0.00122127, "models": ["claude-haiku-5-5"], "at": 1798045155.0253217}
+{"name": "tight-1", "round": 67, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.0010260199999999999, "models": ["claude-haiku-5-5"], "at": 1798045157.173283}
+{"name": "tight-4", "round": 66, "way": "cold", "choice": 11, "ended": "done", "calls": 2, "cost": 0.0016689549999999997, "models": ["claude-haiku-5-5"], "at": 1798045157.5521665}
+{"name": "tight-8", "round": 72, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.001145895, "models": ["claude-haiku-5-5"], "at": 1798045157.5971055}
+{"name": "loose-2", "round": 69, "way": "cold", "choice": 2, "ended": "done", "calls": 1, "cost": 0.00104452, "models": ["claude-haiku-5-5"], "at": 1798045158.2255793}
+{"name": "tight-1", "round": 78, "way": "cold", "choice": 1, "ended": "done", "calls": 1, "cost": 0.00098402, "models": ["claude-haiku-5-5"], "at": 1798045158.7293284}
+{"name": "tight-7", "round": 74, "way": "cold", "choice": 7, "ended": "done", "calls": 1, "cost": 0.001045395, "models": ["claude-haiku-5-5"], "at": 1798045159.9190497}
+{"name": "tight-7", "round": 69, "way": "cold", "choice": 15, "ended": "done", "calls": 2, "cost": 0.001930205, "models": ["claude-haiku-5-5"], "at": 1798045159.9244175}
+{"name": "tight-7", "round": 65, "way": "cold", "choice": 11, "ended": "done", "calls": 2, "cost": 0.00196198, "models": ["claude-haiku-5-5"], "at": 1798045160.9040833}
+{"name": "tight-8", "round": 75, "way": "cold", "choice": 8, "ended": "done", "calls": 2, "cost": 0.0016901949999999998, "models": ["claude-haiku-5-5"], "at": 1798045161.0629935}
+{"name": "tight-6", "round": 80, "way": "cold", "choice": 13, "ended": "done", "calls": 2, "cost": 0.001944005, "models": ["claude-haiku-5-5"], "at": 1798045161.3677726}
+{"name": "tight-1", "round": 69, "way": "cold", "choice": 8, "ended": "done", "calls": 2, "cost": 0.001743455, "models": ["claude-haiku-5-5"], "at": 1798045161.4049942}
+{"name": "tight-2", "round": 67, "way": "cold", "choice": 4, "ended": "done", "calls": 1, "cost": 0.00099052, "models": ["claude-haiku-5-5"], "at": 1798045161.650039}
+{"name": "loose-3", "round": 66, "way": "cold", "choice": 10, "ended": "done", "calls": 1, "cost": 0.001163145, "models": ["claude-haiku-5-5"], "at": 1798045162.147513}
+{"name": "tight-1", "round": 72, "way": "with the exchange", "choice": 4, "ended": "done", "calls": 1, "cost": 0.001563145, "models": ["claude-haiku-5-5"], "at": 1798045163.1314075}
+{"name": "tight-8", "round": 80, "way": "cold", "choice": 11, "ended": "done", "calls": 3, "cost": 0.00206215, "models": ["claude-haiku-5-5"], "at": 1798045163.1650145}
+{"name": "tight-1", "round": 66, "way": "cold", "choice": 1, "ended": "done", "calls": 2, "cost": 0.002030535, "models": ["claude-haiku-5-5"], "at": 1798045163.300171}
+{"name": "tight-2", "round": 66, "way": "with the exchange", "choice": 9, "ended": "done", "calls": 1, "cost": 0.001577645, "models": ["claude-haiku-5-5"], "at": 1798045163.3947232}
+{"name": "tight-3", "round": 65, "way": "with the exchange", "choice": 13, "ended": "done", "calls": 1, "cost": 0.001573145, "models": ["claude-haiku-5-5"], "at": 1798045164.1057072}
+{"name": "tight-2", "round": 71, "way": "with the exchange", "choice": 8, "ended": "done", "calls": 1, "cost": 0.001644145, "models": ["claude-haiku-5-5"], "at": 1798045164.3875024}
+{"name": "tight-7", "round": 73, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.001193895, "models": ["claude-haiku-5-5"], "at": 1798045164.755222}
+{"name": "tight-5", "round": 67, "way": "with the exchange", "choice": 2, "ended": "done", "calls": 1, "cost": 0.001712895, "models": ["claude-haiku-5-5"], "at": 1798045164.8358374}
+{"name": "tight-2", "round": 79, "way": "with the exchange", "choice": 8, "ended": "done", "calls": 1, "cost": 0.00170527, "models": ["claude-haiku-5-5"], "at": 1798045165.5916114}
+{"name": "tight-6", "round": 67, "way": "with the exchange", "choice": 9, "ended": "done", "calls": 1, "cost": 0.00171102, "models": ["claude-haiku-5-5"], "at": 1798045167.8998508}
+{"name": "tight-8", "round": 73, "way": "with the exchange", "choice": 13, "ended": "done", "calls": 2, "cost": 0.00252024, "models": ["claude-haiku-5-5"], "at": 1798045167.9449935}
+{"name": "tight-6", "round": 72, "way": "with the exchange", "choice": 0, "ended": "done", "calls": 1, "cost": 0.001651895, "models": ["claude-haiku-5-5"], "at": 1798045167.9696143}
+{"name": "tight-8", "round": 67, "way": "with the exchange", "choice": 15, "ended": "done", "calls": 1, "cost": 0.0019253949999999999, "models": ["claude-haiku-5-5"], "at": 1798045168.1480863}
+{"name": "tight-1", "round": 80, "way": "with the exchange", "choice": 9, "ended": "done", "calls": 1, "cost": 0.001826395, "models": ["claude-haiku-5-5"], "at": 1798045168.22395}
+{"name": "tight-6", "round": 74, "way": "with the exchange", "choice": 11, "ended": "done", "calls": 1, "cost": 0.002000895, "models": ["claude-haiku-5-5"], "at": 1798045168.278448}
+{"name": "tight-1", "round": 69, "way": "with the exchange", "choice": 9, "ended": "done", "calls": 1, "cost": 0.001692895, "models": ["claude-haiku-5-5"], "at": 1798045168.368957}
+{"name": "tight-7", "round": 76, "way": "with the exchange", "choice": 4, "ended": "done", "calls": 1, "cost": 0.00159702, "models": ["claude-haiku-5-5"], "at": 1798045169.1658893}
+{"name": "tight-2", "round": 75, "way": "with the exchange", "choice": 3, "ended": "done", "calls": 1, "cost": 0.001721395, "models": ["claude-haiku-5-5"], "at": 1798045169.2102127}
+{"name": "tight-3", "round": 77, "way": "with the exchange", "choice": 7, "ended": "done", "calls": 1, "cost": 0.00201652, "models": ["claude-haiku-5-5"], "at": 1798045169.3586085}
+{"name": "tight-5", "round": 78, "way": "with the exchange", "choice": 10, "ended": "done", "calls": 1, "cost": 0.001724895, "models": ["claude-haiku-5-5"], "at": 1798045169.6965652}
+{"name": "tight-4", "round": 72, "way": "with the exchange", "choice": 11, "ended": "done", "calls": 2, "cost": 0.002432085, "models": ["claude-haiku-5-5"], "at": 1798045170.3202891}
+{"name": "tight-8", "round": 79, "way": "with the exchange", "choice": 4, "ended": "done", "calls": 1, "cost": 0.001654895, "models": ["claude-haiku-5-5"], "at": 1798045170.9790657}
+{"name": "tight-6", "round": 73, "way": "with the exchange", "choice": 4, "ended": "done", "calls": 1, "cost": 0.00164302, "models": ["claude-haiku-5-5"], "at": 1798045171.685822}
+{"name": "tight-8", "round": 75, "way": "with the exchange", "choice": 9, "ended": "done", "calls": 1, "cost": 0.00176727, "models": ["claude-haiku-5-5"], "at": 1798045172.9120004}
+{"name": "tight-6", "round": 71, "way": "with the exchange", "choice": 4, "ended": "done", "calls": 1, "cost": 0.001614895, "models": ["claude-haiku-5-5"], "at": 1798045173.2995884}
+{"name": "tight-4", "round": 80, "way": "with the exchange", "choice": 9, "ended": "done", "calls": 1, "cost": 0.00173877, "models": ["claude-haiku-5-5"], "at": 1798045173.5010288}
+{"name": "tight-5", "round": 74, "way": "with the exchange", "choice": 4, "ended": "done", "calls": 1, "cost": 0.00175177, "models": ["claude-haiku-5-5"], "at": 1798045173.7353852}
+{"name": "tight-5", "round": 68, "way": "with the exchange", "choice": 9, "ended": "done", "calls": 1, "cost": 0.00160652, "models": ["claude-haiku-5-5"], "at": 1798045174.0669255}
+{"name": "tight-1", "round": 79, "way": "with the exchange", "choice": 15, "ended": "done", "calls": 1, "cost": 0.001749645, "models": ["claude-haiku-5-5"], "at": 1798045174.9894807}
+{"name": "tight-3", "round": 69, "way": "with the exchange", "choice": 12, "ended": "done", "calls": 1, "cost": 0.00197652, "models": ["claude-haiku-5-5"], "at": 1798045174.9997616}
+{"name": "tight-5", "round": 73, "way": "with the exchange", "choice": 3, "ended": "done", "calls": 2, "cost": 0.0023669900000000002, "models": ["claude-haiku-5-5"], "at": 1798045175.219765}
+{"name": "tight-5", "round": 75, "way": "with the exchange", "choice": 1, "ended": "done", "calls": 2, "cost": 0.00272841, "models": ["claude-haiku-5-5"], "at": 1798045176.1895888}
+{"name": "tight-7", "round": 66, "way": "with the exchange", "choice": 13, "ended": "done", "calls": 2, "cost": 0.002662035, "models": ["claude-haiku-5-5"], "at": 1798045176.2918632}
+{"name": "tight-1", "round": 78, "way": "with the exchange", "choice": 1, "ended": "done", "calls": 2, "cost": 0.00251419, "models": ["claude-haiku-5-5"], "at": 1798045177.2111223}
+{"name": "tight-6", "round": 78, "way": "with the exchange", "choice": 1, "ended": "done", "calls": 1, "cost": 0.001705145, "models": ["claude-haiku-5-5"], "at": 1798045177.6806045}
+{"name": "tight-5", "round": 80, "way": "with the exchange", "choice": 6, "ended": "done", "calls": 1, "cost": 0.00180452, "models": ["claude-haiku-5-5"], "at": 1798045178.2751448}
+{"name": "tight-4", "round": 78, "way": "with the exchange", "choice": 4, "ended": "done", "calls": 1, "cost": 0.00162177, "models": ["claude-haiku-5-5"], "at": 1798045178.3387659}
+{"name": "tight-1", "round": 68, "way": "with the exchange", "choice": 3, "ended": "done", "calls": 3, "cost": 0.00300208, "models": ["claude-haiku-5-5"], "at": 1798045178.3436544}
+{"name": "tight-7", "round": 73, "way": "with the exchange", "choice": 9, "ended": "done", "calls": 2, "cost": 0.002412005, "models": ["claude-haiku-5-5"], "at": 1798045179.0582001}
+{"name": "tight-2", "round": 65, "way": "with the exchange", "choice": 1, "ended": "done", "calls": 1, "cost": 0.001658895, "models": ["claude-haiku-5-5"], "at": 1798045179.4893959}
+{"name": "tight-2", "round": 76, "way": "with the exchange", "choice": 11, "ended": "done", "calls": 3, "cost": 0.00324564, "models": ["claude-haiku-5-5"], "at": 1798045181.2064617}
+{"name": "tight-2", "round": 70, "way": "with the exchange", "choice": 1, "ended": "done", "calls": 1, "cost": 0.00160802, "models": ["claude-haiku-5-5"], "at": 1798045181.3778667}
+{"name": "tight-8", "round": 71, "way": "with the exchange", "choice": 1, "ended": "done", "calls": 2, "cost": 0.00248008, "models": ["claude-haiku-5-5"], "at": 1798045182.0864525}
+{"name": "tight-3", "round": 76, "way": "with the exchange", "choice": 8, "ended": "done", "calls": 2, "cost": 0.002581, "models": ["claude-haiku-5-5"], "at": 1798045182.2773054}
+{"name": "tight-6", "round": 65, "way": "with the exchange", "choice": 11, "ended": "done", "calls": 3, "cost": 0.0033764349999999997, "models": ["claude-haiku-5-5"], "at": 1798045183.6197627}
+{"name": "tight-7", "round": 71, "way": "with the exchange", "choice": 8, "ended": "done", "calls": 1, "cost": 0.001697645, "models": ["claude-haiku-5-5"], "at": 1798045183.6846955}
+{"name": "tight-8", "round": 72, "way": "with the exchange", "choice": 11, "ended": "done", "calls": 2, "cost": 0.002554315, "models": ["claude-haiku-5-5"], "at": 1798045183.9356618}
+{"name": "tight-7", "round": 68, "way": "with the exchange", "choice": 3, "ended": "done", "calls": 3, "cost": 0.0029601949999999997, "models": ["claude-haiku-5-5"], "at": 1798045185.0102015}
+{"name": "tight-3", "round": 71, "way": "with the exchange", "choice": 11, "ended": "done", "calls": 3, "cost": 0.003669525, "models": ["claude-haiku-5-5"], "at": 1798045185.225999}
+{"name": "tight-2", "round": 69, "way": "with the exchange", "choice": 11, "ended": "done", "calls": 2, "cost": 0.00258644, "models": ["claude-haiku-5-5"], "at": 1798045185.5978148}
+{"name": "tight-7", "round": 65, "way": "with the exchange", "choice": 11, "ended": "done", "calls": 2, "cost": 0.0024861700000000002, "models": ["claude-haiku-5-5"], "at": 1798045185.8254392}
+{"name": "tight-5", "round": 69, "way": "with the exchange", "choice": 9, "ended": "done", "calls": 2, "cost": 0.00254376, "models": ["claude-haiku-5-5"], "at": 1798045186.9680686}
+{"name": "tight-8", "round": 68, "way": "with the exchange", "choice": 1, "ended": "done", "calls": 1, "cost": 0.00156102, "models": ["claude-haiku-5-5"], "at": 1798045186.9888315}
+{"name": "tight-2", "round": 77, "way": "with the exchange", "choice": 0, "ended": "done", "calls": 1, "cost": 0.00171852, "models": ["claude-haiku-5-5"], "at": 1798045187.8494184}
+{"name": "tight-1", "round": 65, "way": "with the exchange", "choice": 2, "ended": "done", "calls": 2, "cost": 0.00242666, "models": ["claude-haiku-5-5"], "at": 1798045187.8853588}
+{"name": "tight-4", "round": 71, "way": "with the exchange", "choice": 8, "ended": "done", "calls": 2, "cost": 0.002505455, "models": ["claude-haiku-5-5"], "at": 1798045188.813272}
+{"name": "tight-4", "round": 77, "way": "with the exchange", "choice": 15, "ended": "done", "calls": 2, "cost": 0.0027871550000000004, "models": ["claude-haiku-5-5"], "at": 1798045188.9107728}
+{"name": "tight-8", "round": 77, "way": "with the exchange", "choice": 11, "ended": "done", "calls": 3, "cost": 0.003181175, "models": ["claude-haiku-5-5"], "at": 1798045189.174231}
+{"name": "tight-3", "round": 70, "way": "with the exchange", "choice": 9, "ended": "done", "calls": 2, "cost": 0.002561745, "models": ["claude-haiku-5-5"], "at": 1798045189.5831268}
+{"name": "tight-5", "round": 70, "way": "with the exchange", "choice": 15, "ended": "done", "calls": 1, "cost": 0.001591395, "models": ["claude-haiku-5-5"], "at": 1798045189.7295043}
+{"name": "tight-4", "round": 73, "way": "with the exchange", "choice": 14, "ended": "done", "calls": 1, "cost": 0.00180577, "models": ["claude-haiku-5-5"], "at": 1798045190.7513545}
+{"name": "tight-5", "round": 72, "way": "with the exchange", "choice": 13, "ended": "done", "calls": 1, "cost": 0.00172427, "models": ["claude-haiku-5-5"], "at": 1798045191.470266}
+{"name": "tight-7", "round": 72, "way": "with the exchange", "choice": 3, "ended": "done", "calls": 3, "cost": 0.0030297849999999997, "models": ["claude-haiku-5-5"], "at": 1798045191.657119}
+{"name": "tight-6", "round": 77, "way": "with the exchange", "choice": 8, "ended": "done", "calls": 1, "cost": 0.00183627, "models": ["claude-haiku-5-5"], "at": 1798045192.0006125}
+{"name": "tight-2", "round": 74, "way": "with the exchange", "choice": 4, "ended": "done", "calls": 1, "cost": 0.001795645, "models": ["claude-haiku-5-5"], "at": 1798045192.1593328}
+{"name": "tight-7", "round": 75, "way": "with the exchange", "choice": 1, "ended": "done", "calls": 1, "cost": 0.00171302, "models": ["claude-haiku-5-5"], "at": 1798045192.2672634}
+{"name": "tight-3", "round": 73, "way": "with the exchange", "choice": 4, "ended": "done", "calls": 1, "cost": 0.001765645, "models": ["claude-haiku-5-5"], "at": 1798045192.9219308}
+{"name": "tight-1", "round": 77, "way": "with the exchange", "choice": 0, "ended": "done", "calls": 1, "cost": 0.001694145, "models": ["claude-haiku-5-5"], "at": 1798045193.828975}
+{"name": "tight-7", "round": 77, "way": "with the exchange", "choice": 3, "ended": "done", "calls": 1, "cost": 0.00179377, "models": ["claude-haiku-5-5"], "at": 1798045194.4745626}
+{"name": "tight-1", "round": 71, "way": "with the exchange", "choice": 9, "ended": "done", "calls": 1, "cost": 0.00161327, "models": ["claude-haiku-5-5"], "at": 1798045194.8368807}
+{"name": "tight-3", "round": 66, "way": "with the exchange", "choice": 0, "ended": "done", "calls": 1, "cost": 0.00165777, "models": ["claude-haiku-5-5"], "at": 1798045195.6644886}
+{"name": "tight-3", "round": 67, "way": "with the exchange", "choice": 3, "ended": "done", "calls": 2, "cost": 0.0026282700000000003, "models": ["claude-haiku-5-5"], "at": 1798045196.3732023}
+{"name": "tight-6", "round": 79, "way": "with the exchange", "choice": 8, "ended": "done", "calls": 1, "cost": 0.001787395, "models": ["claude-haiku-5-5"], "at": 1798045196.4124978}
+{"name": "tight-4", "round": 66, "way": "with the exchange", "choice": 11, "ended": "done", "calls": 1, "cost": 0.001709895, "models": ["claude-haiku-5-5"], "at": 1798045196.6354527}
+{"name": "tight-7", "round": 69, "way": "with the exchange", "choice": 13, "ended": "done", "calls": 1, "cost": 0.00168552, "models": ["claude-haiku-5-5"], "at": 1798045196.650401}
+{"name": "tight-6", "round": 69, "way": "with the exchange", "choice": 2, "ended": "done", "calls": 2, "cost": 0.002671845, "models": ["claude-haiku-5-5"], "at": 1798045197.1092412}
+{"name": "tight-7", "round": 67, "way": "with the exchange", "choice": 0, "ended": "done", "calls": 1, "cost": 0.001699645, "models": ["claude-haiku-5-5"], "at": 1798045197.8524883}
+{"name": "tight-6", "round": 76, "way": "with the exchange", "choice": 9, "ended": "done", "calls": 3, "cost": 0.003748885, "models": ["claude-haiku-5-5"], "at": 1798045198.0240018}
+{"name": "tight-5", "round": 71, "way": "with the exchange", "choice": 11, "ended": "done", "calls": 2, "cost": 0.002333935, "models": ["claude-haiku-5-5"], "at": 1798045198.0288842}
+{"name": "tight-3", "round": 75, "way": "with the exchange", "choice": 5, "ended": "done", "calls": 1, "cost": 0.0018436449999999999, "models": ["claude-haiku-5-5"], "at": 1798045198.3477392}
+{"name": "tight-2", "round": 68, "way": "with the exchange", "choice": 8, "ended": "done", "calls": 1, "cost": 0.00159427, "models": ["claude-haiku-5-5"], "at": 1798045200.1547923}
+{"name": "tight-3", "round": 80, "way": "with the exchange", "choice": 1, "ended": "done", "calls": 2, "cost": 0.00275013, "models": ["claude-haiku-5-5"], "at": 1798045200.8654275}
+{"name": "tight-4", "round": 74, "way": "with the exchange", "choice": 1, "ended": "done", "calls": 2, "cost": 0.002403945, "models": ["claude-haiku-5-5"], "at": 1798045201.0400898}
+{"name": "tight-7", "round": 70, "way": "with the exchange", "choice": 4, "ended": "done", "calls": 1, "cost": 0.00166452, "models": ["claude-haiku-5-5"], "at": 1798045201.438415}
+{"name": "tight-2", "round": 72, "way": "with the exchange", "choice": 9, "ended": "done", "calls": 2, "cost": 0.002568725, "models": ["claude-haiku-5-5"], "at": 1798045201.4837615}
+{"name": "tight-1", "round": 73, "way": "with the exchange", "choice": 13, "ended": "done", "calls": 2, "cost": 0.00229043, "models": ["claude-haiku-5-5"], "at": 1798045201.488958}
+{"name": "tight-1", "round": 75, "way": "with the exchange", "choice": 9, "ended": "done", "calls": 1, "cost": 0.001643645, "models": ["claude-haiku-5-5"], "at": 1798045202.0576804}
+{"name": "tight-7", "round": 80, "way": "with the exchange", "choice": 9, "ended": "done", "calls": 1, "cost": 0.001787895, "models": ["claude-haiku-5-5"], "at": 1798045202.9885175}
+{"name": "tight-6", "round": 68, "way": "with the exchange", "choice": 1, "ended": "done", "calls": 2, "cost": 0.002430215, "models": ["claude-haiku-5-5"], "at": 1798045203.5556235}
+{"name": "tight-2", "round": 78, "way": "with the exchange", "choice": 7, "ended": "done", "calls": 1, "cost": 0.00191877, "models": ["claude-haiku-5-5"], "at": 1798045204.147128}
+{"name": "tight-8", "round": 65, "way": "with the exchange", "choice": 0, "ended": "done", "calls": 1, "cost": 0.001513145, "models": ["claude-haiku-5-5"], "at": 1798045204.5438497}
+{"name": "tight-3", "round": 72, "way": "with the exchange", "choice": 11, "ended": "done", "calls": 1, "cost": 0.001969895, "models": ["claude-haiku-5-5"], "at": 1798045204.7563024}
+{"name": "tight-4", "round": 69, "way": "with the exchange", "choice": 7, "ended": "done", "calls": 2, "cost": 0.00275387, "models": ["claude-haiku-5-5"], "at": 1798045204.940451}
+{"name": "tight-4", "round": 75, "way": "with the exchange", "choice": 4, "ended": "done", "calls": 1, "cost": 0.00168577, "models": ["claude-haiku-5-5"], "at": 1798045205.0800915}
+{"name": "tight-8", "round": 70, "way": "with the exchange", "choice": 4, "ended": "done", "calls": 1, "cost": 0.00161452, "models": ["claude-haiku-5-5"], "at": 1798045205.2717745}
+{"name": "tight-8", "round": 78, "way": "with the exchange", "choice": 9, "ended": "done", "calls": 1, "cost": 0.0017488949999999999, "models": ["claude-haiku-5-5"], "at": 1798045205.7329683}
+{"name": "tight-1", "round": 67, "way": "with the exchange", "choice": 9, "ended": "done", "calls": 1, "cost": 0.00156777, "models": ["claude-haiku-5-5"], "at": 1798045205.8299215}
+{"name": "tight-6", "round": 66, "way": "with the exchange", "choice": 7, "ended": "done", "calls": 1, "cost": 0.00182027, "models": ["claude-haiku-5-5"], "at": 1798045206.3193402}
+{"name": "tight-8", "round": 69, "way": "with the exchange", "choice": 7, "ended": "done", "calls": 1, "cost": 0.001836645, "models": ["claude-haiku-5-5"], "at": 1798045206.7230937}
+{"name": "tight-3", "round": 78, "way": "with the exchange", "choice": 0, "ended": "done", "calls": 1, "cost": 0.001758645, "models": ["claude-haiku-5-5"], "at": 1798045207.260987}
+{"name": "tight-8", "round": 66, "way": "with the exchange", "choice": 9, "ended": "done", "calls": 2, "cost": 0.002422725, "models": ["claude-haiku-5-5"], "at": 1798045208.5625927}
+{"name": "tight-5", "round": 79, "way": "with the exchange", "choice": 0, "ended": "done", "calls": 1, "cost": 0.001682395, "models": ["claude-haiku-5-5"], "at": 1798045208.576797}
+{"name": "tight-3", "round": 74, "way": "with the exchange", "choice": 13, "ended": "done", "calls": 1, "cost": 0.00180652, "models": ["claude-haiku-5-5"], "at": 1798045209.2458408}
+{"name": "tight-2", "round": 67, "way": "with the exchange", "choice": 4, "ended": "done", "calls": 2, "cost": 0.002174945, "models": ["claude-haiku-5-5"], "at": 1798045209.3821146}
+{"name": "tight-5", "round": 76, "way": "with the exchange", "choice": 12, "ended": "done", "calls": 1, "cost": 0.00169927, "models": ["claude-haiku-5-5"], "at": 1798045210.1916268}
+{"name": "tight-3", "round": 68, "way": "with the exchange", "choice": 13, "ended": "done", "calls": 1, "cost": 0.00163277, "models": ["claude-haiku-5-5"], "at": 1798045212.1288495}
+{"name": "tight-5", "round": 66, "way": "with the exchange", "choice": 11, "ended": "done", "calls": 1, "cost": 0.00160627, "models": ["claude-haiku-5-5"], "at": 1798045212.1631823}
+{"name": "tight-8", "round": 74, "way": "with the exchange", "choice": 12, "ended": "done", "calls": 1, "cost": 0.00207752, "models": ["claude-haiku-5-5"], "at": 1798045212.31114}
+{"name": "tight-4", "round": 67, "way": "with the exchange", "choice": 0, "ended": "done", "calls": 2, "cost": 0.00247634, "models": ["claude-haiku-5-5"], "at": 1798045212.5669518}
+{"name": "tight-3", "round": 79, "way": "with the exchange", "choice": 3, "ended": "done", "calls": 3, "cost": 0.0033259, "models": ["claude-haiku-5-5"], "at": 1798045212.7804706}
+{"name": "tight-1", "round": 74, "way": "with the exchange", "choice": 3, "ended": "done", "calls": 3, "cost": 0.003076105, "models": ["claude-haiku-5-5"], "at": 1798045212.851105}
+{"name": "tight-7", "round": 78, "way": "with the exchange", "choice": 8, "ended": "done", "calls": 2, "cost": 0.00261951, "models": ["claude-haiku-5-5"], "at": 1798045213.2883625}
+{"name": "tight-1", "round": 66, "way": "with the exchange", "choice": 1, "ended": "done", "calls": 1, "cost": 0.0015487699999999999, "models": ["claude-haiku-5-5"], "at": 1798045213.388604}
+{"name": "tight-7", "round": 79, "way": "with the exchange", "choice": 1, "ended": "done", "calls": 2, "cost": 0.00250669, "models": ["claude-haiku-5-5"], "at": 1798045213.6093447}
+{"name": "tight-6", "round": 70, "way": "with the exchange", "choice": 11, "ended": "done", "calls": 1, "cost": 0.001901645, "models": ["claude-haiku-5-5"], "at": 1798045214.8116126}
+{"name": "tight-6", "round": 80, "way": "with the exchange", "choice": 9, "ended": "done", "calls": 2, "cost": 0.00247882, "models": ["claude-haiku-5-5"], "at": 1798045214.9142554}
+{"name": "tight-1", "round": 70, "way": "with the exchange", "choice": 4, "ended": "done", "calls": 1, "cost": 0.001557145, "models": ["claude-haiku-5-5"], "at": 1798045215.6477215}
+{"name": "tight-4", "round": 70, "way": "with the exchange", "choice": 7, "ended": "done", "calls": 1, "cost": 0.001751395, "models": ["claude-haiku-5-5"], "at": 1798045216.418408}
+{"name": "tight-7", "round": 74, "way": "with the exchange", "choice": 7, "ended": "done", "calls": 1, "cost": 0.001717145, "models": ["claude-haiku-5-5"], "at": 1798045217.299927}
+{"name": "tight-8", "round": 76, "way": "with the exchange", "choice": 13, "ended": "done", "calls": 2, "cost": 0.00244156, "models": ["claude-haiku-5-5"], "at": 1798045217.431373}
+{"name": "tight-5", "round": 12, "way": "cold", "choice": 8, "ended": "done", "calls": 1, "cost": 0.00095277, "models": ["claude-haiku-5-5"], "at": 1798045217.941267}
+{"name": "tight-4", "round": 68, "way": "with the exchange", "choice": 9, "ended": "done", "calls": 2, "cost": 0.00242485, "models": ["claude-haiku-5-5"], "at": 1798045218.2768016}
+{"name": "tight-4", "round": 4, "way": "cold", "choice": 1, "ended": "done", "calls": 1, "cost": 0.001087645, "models": ["claude-haiku-5-5"], "at": 1798045218.6668231}
+{"name": "tight-2", "round": 80, "way": "with the exchange", "choice": 3, "ended": "done", "calls": 3, "cost": 0.00311758, "models": ["claude-haiku-5-5"], "at": 1798045219.2050931}
+{"name": "tight-6", "round": 10, "way": "cold", "choice": 1, "ended": "done", "calls": 1, "cost": 0.0010741449999999999, "models": ["claude-haiku-5-5"], "at": 1798045219.9712253}
+{"name": "tight-1", "round": 76, "way": "with the exchange", "choice": 10, "ended": "done", "calls": 2, "cost": 0.0026812800000000003, "models": ["claude-haiku-5-5"], "at": 1798045220.1814775}
+{"name": "tight-8", "round": 80, "way": "with the exchange", "choice": 11, "ended": "done", "calls": 2, "cost": 0.0028437999999999996, "models": ["claude-haiku-5-5"], "at": 1798045220.6927528}
+{"name": "tight-8", "round": 7, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.0012645199999999999, "models": ["claude-haiku-5-5"], "at": 1798045221.672918}
+{"name": "tight-8", "round": 15, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.00120352, "models": ["claude-haiku-5-5"], "at": 1798045222.7070656}
+{"name": "tight-3", "round": 3, "way": "cold", "choice": 1, "ended": "done", "calls": 1, "cost": 0.001078145, "models": ["claude-haiku-5-5"], "at": 1798045223.020901}
+{"name": "tight-6", "round": 3, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.001043645, "models": ["claude-haiku-5-5"], "at": 1798045223.0428245}
+{"name": "tight-1", "round": 3, "way": "cold", "choice": 9, "ended": "done", "calls": 2, "cost": 0.001910915, "models": ["claude-haiku-5-5"], "at": 1798045223.2712343}
+{"name": "tight-8", "round": 5, "way": "cold", "choice": 1, "ended": "done", "calls": 1, "cost": 0.001078645, "models": ["claude-haiku-5-5"], "at": 1798045223.4762328}
+{"name": "tight-4", "round": 1, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.001045395, "models": ["claude-haiku-5-5"], "at": 1798045224.9703395}
+{"name": "tight-3", "round": 9, "way": "cold", "choice": 7, "ended": "done", "calls": 1, "cost": 0.0012025199999999999, "models": ["claude-haiku-5-5"], "at": 1798045225.393156}
+{"name": "tight-7", "round": 4, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.001460895, "models": ["claude-haiku-5-5"], "at": 1798045225.6533282}
+{"name": "tight-3", "round": 15, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.001228895, "models": ["claude-haiku-5-5"], "at": 1798045225.730527}
+{"name": "tight-4", "round": 11, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.001193895, "models": ["claude-haiku-5-5"], "at": 1798045226.4990826}
+{"name": "tight-4", "round": 16, "way": "cold", "choice": 2, "ended": "done", "calls": 1, "cost": 0.00106627, "models": ["claude-haiku-5-5"], "at": 1798045228.1269562}
+{"name": "tight-3", "round": 13, "way": "cold", "choice": 3, "ended": "done", "calls": 1, "cost": 0.00115402, "models": ["claude-haiku-5-5"], "at": 1798045228.7588034}
+{"name": "tight-2", "round": 15, "way": "cold", "choice": 9, "ended": "done", "calls": 2, "cost": 0.0017318, "models": ["claude-haiku-5-5"], "at": 1798045229.2346334}
+{"name": "tight-6", "round": 2, "way": "cold", "choice": 3, "ended": "done", "calls": 2, "cost": 0.00196364, "models": ["claude-haiku-5-5"], "at": 1798045229.3693137}
+{"name": "tight-6", "round": 11, "way": "cold", "choice": 1, "ended": "done", "calls": 1, "cost": 0.00123177, "models": ["claude-haiku-5-5"], "at": 1798045230.0246398}
+{"name": "tight-1", "round": 12, "way": "cold", "choice": 2, "ended": "done", "calls": 1, "cost": 0.001125895, "models": ["claude-haiku-5-5"], "at": 1798045231.1162078}
+{"name": "tight-3", "round": 14, "way": "cold", "choice": 3, "ended": "done", "calls": 2, "cost": 0.00242379, "models": ["claude-haiku-5-5"], "at": 1798045231.2501633}
+{"name": "tight-5", "round": 7, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.0010971449999999999, "models": ["claude-haiku-5-5"], "at": 1798045231.3488948}
+{"name": "tight-2", "round": 3, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.00105352, "models": ["claude-haiku-5-5"], "at": 1798045232.0017345}
+{"name": "tight-7", "round": 5, "way": "cold", "choice": 3, "ended": "done", "calls": 2, "cost": 0.00191704, "models": ["claude-haiku-5-5"], "at": 1798045232.8020706}
+{"name": "tight-8", "round": 3, "way": "cold", "choice": 3, "ended": "done", "calls": 3, "cost": 0.0025911550000000004, "models": ["claude-haiku-5-5"], "at": 1798045232.8713799}
+{"name": "tight-7", "round": 16, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.00130152, "models": ["claude-haiku-5-5"], "at": 1798045233.1676521}
+{"name": "tight-4", "round": 5, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.00113677, "models": ["claude-haiku-5-5"], "at": 1798045233.9361262}
+{"name": "tight-8", "round": 10, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.001047145, "models": ["claude-haiku-5-5"], "at": 1798045234.0501575}
+{"name": "tight-4", "round": 6, "way": "cold", "choice": 0, "ended": "done", "calls": 1, "cost": 0.0010195199999999999, "models": ["claude-haiku-5-5"], "at": 1798045234.633496}
+{"name": "tight-7", "round": 2, "way": "cold", "choice": 1, "ended": "done", "calls": 1, "cost": 0.001060145, "models": ["claude-haiku-5-5"], "at": 1798045234.7187736}
+{"name": "tight-6", "round": 1, "way": "cold", "choice": 2, "ended": "done", "calls": 1, "cost": 0.00109927, "models": ["claude-haiku-5-5"], "at": 1798045236.3148277}
+{"name": "tight-8", "round": 4, "way": "cold", "choice": 3, "ended": "done", "calls": 2, "cost": 0.0018960449999999998, "models": ["claude-haiku-5-5"], "at": 1798045236.7650037}
+{"name": "tight-6", "round": 16, "way": "cold", "choice": 2, "ended": "done", "calls": 2, "cost": 0.0016987249999999999, "models": ["claude-haiku-5-5"], "at": 1798045237.3347573}
+{"name": "tight-4", "round": 14, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.0009480199999999999, "models": ["claude-haiku-5-5"], "at": 1798045237.367171}
+{"name": "tight-3", "round": 8, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.0011901449999999999, "models": ["claude-haiku-5-5"], "at": 1798045237.5190878}
+{"name": "tight-8", "round": 2, "way": "cold", "choice": 1, "ended": "done", "calls": 1, "cost": 0.001097395, "models": ["claude-haiku-5-5"], "at": 1798045238.2199976}
+{"name": "tight-4", "round": 3, "way": "cold", "choice": 11, "ended": "done", "calls": 2, "cost": 0.001765175, "models": ["claude-haiku-5-5"], "at": 1798045238.6302626}
+{"name": "tight-1", "round": 1, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.0009725199999999999, "models": ["claude-haiku-5-5"], "at": 1798045238.836141}
+{"name": "tight-8", "round": 13, "way": "cold", "choice": 3, "ended": "done", "calls": 2, "cost": 0.001615345, "models": ["claude-haiku-5-5"], "at": 1798045239.5165877}
+{"name": "tight-2", "round": 4, "way": "cold", "choice": 1, "ended": "done", "calls": 1, "cost": 0.00101545, "models": ["claude-haiku-5-5"], "at": 1798045239.5891027}
+{"name": "tight-8", "round": 16, "way": "cold", "choice": 15, "ended": "done", "calls": 1, "cost": 0.001201145, "models": ["claude-haiku-5-5"], "at": 1798045239.9953558}
+{"name": "tight-1", "round": 6, "way": "cold", "choice": 1, "ended": "done", "calls": 1, "cost": 0.00123427, "models": ["claude-haiku-5-5"], "at": 1798045241.4940715}
+{"name": "tight-7", "round": 7, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.001008645, "models": ["claude-haiku-5-5"], "at": 1798045242.0125403}
+{"name": "tight-8", "round": 9, "way": "cold", "choice": 11, "ended": "done", "calls": 2, "cost": 0.00173503, "models": ["claude-haiku-5-5"], "at": 1798045242.7074544}
+{"name": "tight-2", "round": 7, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.00115877, "models": ["claude-haiku-5-5"], "at": 1798045242.7329917}
+{"name": "tight-3", "round": 7, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.00103427, "models": ["claude-haiku-5-5"], "at": 1798045243.1774027}
+{"name": "tight-2", "round": 16, "way": "cold", "choice": 1, "ended": "done", "calls": 1, "cost": 0.00121652, "models": ["claude-haiku-5-5"], "at": 1798045243.7442904}
+{"name": "tight-1", "round": 14, "way": "cold", "choice": 11, "ended": "done", "calls": 3, "cost": 0.00217053, "models": ["claude-haiku-5-5"], "at": 1798045244.3230364}
+{"name": "tight-5", "round": 10, "way": "cold", "choice": 5, "ended": "done", "calls": 1, "cost": 0.001186645, "models": ["claude-haiku-5-5"], "at": 1798045244.774924}
+{"name": "tight-4", "round": 15, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.00116302, "models": ["claude-haiku-5-5"], "at": 1798045245.1770978}
+{"name": "tight-3", "round": 5, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.000987145, "models": ["claude-haiku-5-5"], "at": 1798045246.1549952}
+{"name": "tight-6", "round": 5, "way": "cold", "choice": 9, "ended": "done", "calls": 3, "cost": 0.00228261, "models": ["claude-haiku-5-5"], "at": 1798045246.5869315}
+{"name": "tight-6", "round": 6, "way": "cold", "choice": 9, "ended": "done", "calls": 2, "cost": 0.0019188249999999999, "models": ["claude-haiku-5-5"], "at": 1798045247.9530602}
+{"name": "tight-2", "round": 5, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.0009885, "models": ["claude-haiku-5-5"], "at": 1798045248.0926747}
+{"name": "tight-4", "round": 7, "way": "cold", "choice": 3, "ended": "done", "calls": 2, "cost": 0.0020110099999999997, "models": ["claude-haiku-5-5"], "at": 1798045248.276911}
+{"name": "tight-3", "round": 12, "way": "cold", "choice": 7, "ended": "done", "calls": 1, "cost": 0.00124827, "models": ["claude-haiku-5-5"], "at": 1798045249.2989783}
+{"name": "tight-2", "round": 11, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.001179395, "models": ["claude-haiku-5-5"], "at": 1798045249.7154121}
+{"name": "tight-4", "round": 10, "way": "cold", "choice": 9, "ended": "done", "calls": 2, "cost": 0.001755955, "models": ["claude-haiku-5-5"], "at": 1798045250.4249902}
+{"name": "tight-8", "round": 14, "way": "cold", "choice": 13, "ended": "done", "calls": 2, "cost": 0.00207681, "models": ["claude-haiku-5-5"], "at": 1798045250.465179}
+{"name": "tight-5", "round": 9, "way": "cold", "choice": 12, "ended": "done", "calls": 2, "cost": 0.001860905, "models": ["claude-haiku-5-5"], "at": 1798045251.052343}
+{"name": "tight-5", "round": 14, "way": "cold", "choice": 4, "ended": "done", "calls": 1, "cost": 0.00115452, "models": ["claude-haiku-5-5"], "at": 1798045251.9664457}
+{"name": "tight-3", "round": 10, "way": "cold", "choice": 13, "ended": "done", "calls": 2, "cost": 0.0019180399999999998, "models": ["claude-haiku-5-5"], "at": 1798045252.5753837}
+{"name": "tight-3", "round": 16, "way": "cold", "choice": 3, "ended": "done", "calls": 2, "cost": 0.00195363, "models": ["claude-haiku-5-5"], "at": 1798045252.6317177}
+{"name": "tight-1", "round": 13, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.00124752, "models": ["claude-haiku-5-5"], "at": 1798045253.220931}
+{"name": "tight-4", "round": 12, "way": "cold", "choice": 1, "ended": "done", "calls": 1, "cost": 0.001093395, "models": ["claude-haiku-5-5"], "at": 1798045253.5027404}
+{"name": "tight-1", "round": 9, "way": "cold", "choice": 3, "ended": "done", "calls": 1, "cost": 0.001047645, "models": ["claude-haiku-5-5"], "at": 1798045255.2258987}
+{"name": "tight-5", "round": 6, "way": "cold", "choice": 6, "ended": "done", "calls": 2, "cost": 0.00185426, "models": ["claude-haiku-5-5"], "at": 1798045255.552261}
+{"name": "tight-6", "round": 13, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.00099927, "models": ["claude-haiku-5-5"], "at": 1798045255.8370047}
+{"name": "tight-8", "round": 12, "way": "cold", "choice": 13, "ended": "done", "calls": 1, "cost": 0.001350145, "models": ["claude-haiku-5-5"], "at": 1798045255.9744813}
+{"name": "tight-1", "round": 5, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.0008585, "models": ["claude-haiku-5-5"], "at": 1798045256.0004456}
+{"name": "tight-3", "round": 4, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.00128452, "models": ["claude-haiku-5-5"], "at": 1798045256.658933}
+{"name": "tight-4", "round": 2, "way": "cold", "choice": 1, "ended": "done", "calls": 2, "cost": 0.002101925, "models": ["claude-haiku-5-5"], "at": 1798045258.1187196}
+{"name": "tight-7", "round": 3, "way": "cold", "choice": 1, "ended": "done", "calls": 2, "cost": 0.0019658650000000002, "models": ["claude-haiku-5-5"], "at": 1798045258.2519283}
+{"name": "tight-7", "round": 1, "way": "cold", "choice": 1, "ended": "done", "calls": 2, "cost": 0.001731435, "models": ["claude-haiku-5-5"], "at": 1798045259.1130698}
+{"name": "tight-6", "round": 15, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.001111895, "models": ["claude-haiku-5-5"], "at": 1798045259.3513167}
+{"name": "tight-3", "round": 1, "way": "cold", "choice": 1, "ended": "done", "calls": 2, "cost": 0.0018786849999999997, "models": ["claude-haiku-5-5"], "at": 1798045260.0406778}
+{"name": "tight-7", "round": 13, "way": "cold", "choice": 3, "ended": "done", "calls": 1, "cost": 0.001440645, "models": ["claude-haiku-5-5"], "at": 1798045260.9292586}
+{"name": "tight-3", "round": 2, "way": "cold", "choice": 3, "ended": "done", "calls": 1, "cost": 0.00100451, "models": ["claude-haiku-5-5"], "at": 1798045261.4280703}
+{"name": "tight-4", "round": 13, "way": "cold", "choice": 0, "ended": "done", "calls": 1, "cost": 0.00106427, "models": ["claude-haiku-5-5"], "at": 1798045261.6412761}
+{"name": "tight-6", "round": 14, "way": "cold", "choice": 9, "ended": "done", "calls": 2, "cost": 0.001808825, "models": ["claude-haiku-5-5"], "at": 1798045262.482362}
+{"name": "tight-8", "round": 8, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.001262395, "models": ["claude-haiku-5-5"], "at": 1798045264.0639646}
+{"name": "tight-1", "round": 15, "way": "cold", "choice": 6, "ended": "done", "calls": 1, "cost": 0.00122102, "models": ["claude-haiku-5-5"], "at": 1798045264.4531686}
+{"name": "tight-2", "round": 1, "way": "cold", "choice": 3, "ended": "done", "calls": 2, "cost": 0.0019520100000000001, "models": ["claude-haiku-5-5"], "at": 1798045264.693572}
+{"name": "tight-1", "round": 16, "way": "cold", "choice": 11, "ended": "done", "calls": 1, "cost": 0.0010006449999999999, "models": ["claude-haiku-5-5"], "at": 1798045265.3295593}
+{"name": "tight-1", "round": 8, "way": "cold", "choice": 1, "ended": "done", "calls": 2, "cost": 0.002309075, "models": ["claude-haiku-5-5"], "at": 1798045265.7956252}
+{"name": "tight-2", "round": 14, "way": "cold", "choice": 3, "ended": "done", "calls": 2, "cost": 0.001930665, "models": ["claude-haiku-5-5"], "at": 1798045265.9323635}
+{"name": "tight-6", "round": 8, "way": "cold", "choice": 11, "ended": "done", "calls": 2, "cost": 0.001756815, "models": ["claude-haiku-5-5"], "at": 1798045266.1118565}
+{"name": "tight-3", "round": 6, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.00103327, "models": ["claude-haiku-5-5"], "at": 1798045266.8071158}
+{"name": "tight-2", "round": 8, "way": "cold", "choice": 15, "ended": "done", "calls": 1, "cost": 0.001301895, "models": ["claude-haiku-5-5"], "at": 1798045267.3710768}
+{"name": "tight-1", "round": 2, "way": "cold", "choice": 11, "ended": "done", "calls": 2, "cost": 0.00209731, "models": ["claude-haiku-5-5"], "at": 1798045268.382045}
+{"name": "tight-6", "round": 9, "way": "cold", "choice": 3, "ended": "done", "calls": 2, "cost": 0.00193167, "models": ["claude-haiku-5-5"], "at": 1798045268.6706645}
+{"name": "tight-7", "round": 9, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.001062145, "models": ["claude-haiku-5-5"], "at": 1798045269.3185067}
+{"name": "tight-5", "round": 2, "way": "cold", "choice": 3, "ended": "done", "calls": 1, "cost": 0.00128052, "models": ["claude-haiku-5-5"], "at": 1798045269.4683056}
+{"name": "tight-7", "round": 15, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.001260145, "models": ["claude-haiku-5-5"], "at": 1798045271.2793531}
+{"name": "tight-7", "round": 14, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.00114677, "models": ["claude-haiku-5-5"], "at": 1798045271.7332623}
+{"name": "tight-2", "round": 12, "way": "cold", "choice": 9, "ended": "done", "calls": 1, "cost": 0.001168145, "models": ["claude-haiku-5-5"], "at": 1798045271.991652}
+{"name": "tight-5", "round": 1, "way": "cold", "choice": 0, "ended": "done", "calls": 2, "cost": 0.001790515, "models": ["claude-haiku-5-5"], "at": 1798045272.1602654}
+{"name": "tight-7", "round": 8, "way": "cold", "choice": 1, "ended": "done", "calls": 1, "cost": 0.001178145, "models": ["claude-haiku-5-5"], "at": 1798045272.9428022}
+{"name": "tight-4", "round": 8, "way": "cold", "choice": 1, "ended": "done", "calls": 2, "cost": 0.0019056049999999999, "models": ["claude-haiku-5-5"], "at": 1798045273.3358154}
+{"name": "tight-2", "round": 13, "way": "cold", "choice": 11, "ended": "done", "calls": 3, "cost": 0.00244707, "models": ["claude-haiku-5-5"], "at": 1798045274.4664276}

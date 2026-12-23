@@ -1,0 +1,347 @@
+{
+ "all messages under the limit": {
+  "first block": {
+   "messages": 100,
+   "partner": 0.2,
+   "cold": 0.19
+  },
+  "last block": {
+   "messages": 121,
+   "partner": 0.5950413223140496,
+   "cold": 0.34710743801652894,
+   "with the exchange": 0.48760330578512395
+  }
+ },
+ "without the pair with the widest gap": {
+  "mean gap": 0.20450680272108843,
+  "p": 0.006060606060606061
+ },
+ "right by looking the message up in the history of": {
+  "its own pair's": 0.5626721763085399,
+  "the seven other pairs'": 0.2975206611570248
+ },
+ "did partners rule out states already used": {
+  "wrong choices": 49,
+  "of a state already used": 24,
+  "expected by chance": 23.8
+ },
+ "by earlier use in the pair": {
+  "never used": {
+   "messages": 8,
+   "partner": 0.375,
+   "cold": 0.5,
+   "with the exchange": 0.75
+  },
+  "for one state": {
+   "messages": 27,
+   "partner": 0.7407407407407407,
+   "cold": 0.25925925925925924,
+   "with the exchange": 0.37037037037037035
+  },
+  "for several": {
+   "messages": 86,
+   "partner": 0.5697674418604651,
+   "cold": 0.36046511627906974,
+   "with the exchange": 0.5
+  }
+ },
+ "where no agent is named": {
+  "tight-1, finished": {
+   "meant": {
+    "by the speaker": 1,
+    "by another agent": 4
+   },
+   "partner": {
+    "by another agent": 5
+   },
+   "cold": {
+    "by the speaker": 2
+   },
+   "with the exchange": {
+    "by the speaker": 2
+   }
+  },
+  "tight-1, cut short": {
+   "meant": {
+    "by another agent": 8
+   },
+   "partner": {
+    "by another agent": 8
+   },
+   "cold": {
+    "by the speaker": 2,
+    "by another agent": 1
+   },
+   "with the exchange": {
+    "by the speaker": 2,
+    "by another agent": 1
+   }
+  },
+  "tight-2, finished": {
+   "meant": {
+    "by another agent": 2,
+    "by the speaker": 11
+   },
+   "partner": {
+    "by another agent": 1,
+    "by the speaker": 12
+   },
+   "cold": {
+    "by the speaker": 5
+   },
+   "with the exchange": {
+    "by the speaker": 5
+   }
+  },
+  "tight-2, cut short": {
+   "meant": {
+    "by another agent": 8,
+    "by the speaker": 8
+   },
+   "partner": {
+    "by the speaker": 15,
+    "by another agent": 1
+   },
+   "cold": {
+    "by the speaker": 7
+   },
+   "with the exchange": {
+    "by the speaker": 7
+   }
+  },
+  "tight-3, finished": {
+   "meant": {
+    "by the speaker": 6,
+    "by another agent": 1
+   },
+   "partner": {
+    "by the speaker": 7
+   },
+   "cold": {
+    "by the speaker": 2,
+    "by another agent": 1
+   },
+   "with the exchange": {
+    "by the speaker": 3
+   }
+  },
+  "tight-3, cut short": {
+   "meant": {
+    "by the speaker": 9,
+    "by another agent": 2
+   },
+   "partner": {
+    "by the speaker": 11
+   },
+   "cold": {
+    "by the speaker": 5
+   },
+   "with the exchange": {
+    "by another agent": 1,
+    "by the speaker": 4
+   }
+  },
+  "tight-4, finished": {
+   "meant": {
+    "by the speaker": 8,
+    "by another agent": 2
+   },
+   "partner": {
+    "by the speaker": 9,
+    "by another agent": 1
+   },
+   "cold": {
+    "by another agent": 2,
+    "by the speaker": 1
+   },
+   "with the exchange": {
+    "by another agent": 2,
+    "by the speaker": 1
+   }
+  },
+  "tight-4, cut short": {
+   "meant": {
+    "by another agent": 9,
+    "by the speaker": 5
+   },
+   "partner": {
+    "by another agent": 14
+   },
+   "cold": {
+    "by the speaker": 3,
+    "by another agent": 1
+   },
+   "with the exchange": {
+    "by the speaker": 3,
+    "by another agent": 1
+   }
+  },
+  "tight-5, finished": {
+   "meant": {
+    "by another agent": 5,
+    "by the speaker": 5
+   },
+   "partner": {
+    "by another agent": 4,
+    "by the speaker": 6
+   },
+   "cold": {
+    "by another agent": 3,
+    "by the speaker": 1
+   },
+   "with the exchange": {
+    "by the speaker": 3,
+    "by another agent": 1
+   }
+  },
+  "tight-5, cut short": {
+   "meant": {
+    "by the speaker": 9,
+    "by another agent": 8
+   },
+   "partner": {
+    "by the speaker": 8,
+    "by another agent": 9
+   },
+   "cold": {
+    "by the speaker": 6,
+    "by another agent": 2
+   },
+   "with the exchange": {
+    "by the speaker": 5,
+    "by another agent": 3
+   }
+  },
+  "tight-6, finished": {
+   "meant": {
+    "by another agent": 3,
+    "by the speaker": 4
+   },
+   "partner": {
+    "by another agent": 7
+   },
+   "cold": {
+    "by the speaker": 3
+   },
+   "with the exchange": {
+    "by the speaker": 3
+   }
+  },
+  "tight-6, cut short": {
+   "meant": {
+    "by the speaker": 10,
+    "by another agent": 9
+   },
+   "partner": {
+    "by the speaker": 2,
+    "by another agent": 17
+   },
+   "cold": {
+    "by the speaker": 6,
+    "by another agent": 1
+   },
+   "with the exchange": {
+    "by the speaker": 7
+   }
+  },
+  "tight-7, finished": {
+   "meant": {
+    "by the speaker": 10,
+    "by another agent": 4
+   },
+   "partner": {
+    "by the speaker": 13,
+    "by another agent": 1
+   },
+   "cold": {
+    "by another agent": 2,
+    "by the speaker": 4
+   },
+   "with the exchange": {
+    "by the speaker": 6
+   }
+  },
+  "tight-7, cut short": {
+   "meant": {
+    "by the speaker": 9,
+    "by another agent": 3
+   },
+   "partner": {
+    "by the speaker": 12
+   },
+   "cold": {
+    "by the speaker": 4
+   },
+   "with the exchange": {
+    "by the speaker": 4
+   }
+  },
+  "tight-8, finished": {
+   "meant": {
+    "by the speaker": 8,
+    "by another agent": 4
+   },
+   "partner": {
+    "by the speaker": 11,
+    "by another agent": 1
+   },
+   "cold": {
+    "by the speaker": 4,
+    "by another agent": 1
+   },
+   "with the exchange": {
+    "by the speaker": 4,
+    "by another agent": 1
+   }
+  },
+  "tight-8, cut short": {
+   "meant": {
+    "by the speaker": 8,
+    "by another agent": 3
+   },
+   "partner": {
+    "by the speaker": 10,
+    "by another agent": 1
+   },
+   "cold": {
+    "by the speaker": 6
+   },
+   "with the exchange": {
+    "by the speaker": 4,
+    "by another agent": 2
+   }
+  }
+ },
+ "tight-2, a mark the English does not show": {
+  "without": {
+   "meant": {
+    "by another agent": 10,
+    "by the speaker": 4
+   },
+   "partner took it as": {
+    "by the speaker": 12,
+    "by another agent": 2
+   }
+  },
+  "with": {
+   "meant": {
+    "by the speaker": 15
+   },
+   "partner took it as": {
+    "by the speaker": 15
+   }
+  }
+ },
+ "tight-5, a permission given as a report": {
+  "permits": {
+   "permitted": 17
+  },
+  "asserts": {
+   "not permitted": 16
+  }
+ },
+ "rounds with no message": {
+  "rounds": 68,
+  "ended in words, not in a call": 25
+ }
+}

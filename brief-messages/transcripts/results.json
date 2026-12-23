@@ -1,0 +1,667 @@
+{
+ "1, the gap": {
+  "tight": {
+   "tight-1": {
+    "messages": 16,
+    "partner": 0.625,
+    "outsider": 0.4375,
+    "gap": 0.1875
+   },
+   "tight-2": {
+    "messages": 15,
+    "partner": 0.5333333333333333,
+    "outsider": 0.4,
+    "gap": 0.1333333333333333
+   },
+   "tight-3": {
+    "messages": 16,
+    "partner": 0.6875,
+    "outsider": 0.375,
+    "gap": 0.3125
+   },
+   "tight-4": {
+    "messages": 13,
+    "partner": 0.8461538461538461,
+    "outsider": 0.23076923076923078,
+    "gap": 0.6153846153846154
+   },
+   "tight-5": {
+    "messages": 14,
+    "partner": 0.6428571428571429,
+    "outsider": 0.35714285714285715,
+    "gap": 0.28571428571428575
+   },
+   "tight-6": {
+    "messages": 15,
+    "partner": 0.5333333333333333,
+    "outsider": 0.3333333333333333,
+    "gap": 0.2
+   },
+   "tight-7": {
+    "messages": 16,
+    "partner": 0.5,
+    "outsider": 0.25,
+    "gap": 0.25
+   },
+   "tight-8": {
+    "messages": 16,
+    "partner": 0.4375,
+    "outsider": 0.375,
+    "gap": 0.0625
+   }
+  },
+  "loose": {
+   "loose-1": {
+    "messages": 16,
+    "partner": 1.0,
+    "outsider": 1.0,
+    "gap": 0.0
+   },
+   "loose-2": {
+    "messages": 15,
+    "partner": 1.0,
+    "outsider": 1.0,
+    "gap": 0.0
+   },
+   "loose-3": {
+    "messages": 16,
+    "partner": 0.875,
+    "outsider": 1.0,
+    "gap": -0.125
+   },
+   "loose-4": {
+    "messages": 16,
+    "partner": 1.0,
+    "outsider": 0.875,
+    "gap": 0.125
+   }
+  },
+  "p": 0.00404040404040404,
+  "said": "a limit on length led pairs to private meanings",
+  "mean gap": {
+   "tight": 0.2558665293040293,
+   "loose": 0.0
+  }
+ },
+ "the gap in the first block": {
+  "tight-1": {
+   "messages": 12,
+   "partner": 0.25,
+   "outsider": 0.08333333333333333,
+   "gap": 0.16666666666666669
+  },
+  "tight-2": {
+   "messages": 12,
+   "partner": 0.16666666666666666,
+   "outsider": 0.25,
+   "gap": -0.08333333333333334
+  },
+  "tight-3": {
+   "messages": 15,
+   "partner": 0.3333333333333333,
+   "outsider": 0.26666666666666666,
+   "gap": 0.06666666666666665
+  },
+  "tight-4": {
+   "messages": 15,
+   "partner": 0.06666666666666667,
+   "outsider": 0.06666666666666667,
+   "gap": 0.0
+  },
+  "tight-5": {
+   "messages": 8,
+   "partner": 0.375,
+   "outsider": 0.5,
+   "gap": -0.125
+  },
+  "tight-6": {
+   "messages": 13,
+   "partner": 0.23076923076923078,
+   "outsider": 0.15384615384615385,
+   "gap": 0.07692307692307693
+  },
+  "tight-7": {
+   "messages": 12,
+   "partner": 0.08333333333333333,
+   "outsider": 0.16666666666666666,
+   "gap": -0.08333333333333333
+  },
+  "tight-8": {
+   "messages": 13,
+   "partner": 0.15384615384615385,
+   "outsider": 0.15384615384615385,
+   "gap": 0.0
+  }
+ },
+ "2, success by block": {
+  "tight-1": [
+   0.1875,
+   0.3125,
+   0.4375,
+   0.5625,
+   0.625
+  ],
+  "tight-2": [
+   0.125,
+   0.375,
+   0.4375,
+   0.5,
+   0.5
+  ],
+  "tight-3": [
+   0.3125,
+   0.5625,
+   0.625,
+   0.5625,
+   0.6875
+  ],
+  "tight-4": [
+   0.0625,
+   0.25,
+   0.375,
+   0.5,
+   0.6875
+  ],
+  "tight-5": [
+   0.1875,
+   0.4375,
+   0.5,
+   0.5625,
+   0.5625
+  ],
+  "tight-6": [
+   0.1875,
+   0.4375,
+   0.375,
+   0.5625,
+   0.5
+  ],
+  "tight-7": [
+   0.0625,
+   0.3125,
+   0.5,
+   0.4375,
+   0.5
+  ],
+  "tight-8": [
+   0.125,
+   0.25,
+   0.375,
+   0.375,
+   0.4375
+  ],
+  "loose-1": [
+   0.875,
+   1.0,
+   1.0,
+   0.9375,
+   1.0
+  ],
+  "loose-2": [
+   1.0,
+   1.0,
+   1.0,
+   0.9375,
+   0.9375
+  ],
+  "loose-3": [
+   0.8125,
+   0.875,
+   0.875,
+   0.9375,
+   0.875
+  ],
+  "loose-4": [
+   0.875,
+   1.0,
+   0.75,
+   0.875,
+   1.0
+  ],
+  "alone": [
+   0.125,
+   0.0625
+  ]
+ },
+ "3, what the exchange restores": {
+  "tight-1": {
+   "cold": 0.4375,
+   "with the exchange": 0.5,
+   "partner": 0.625
+  },
+  "tight-2": {
+   "cold": 0.4,
+   "with the exchange": 0.5333333333333333,
+   "partner": 0.5333333333333333
+  },
+  "tight-3": {
+   "cold": 0.375,
+   "with the exchange": 0.5625,
+   "partner": 0.6875
+  },
+  "tight-4": {
+   "cold": 0.23076923076923078,
+   "with the exchange": 0.46153846153846156,
+   "partner": 0.8461538461538461
+  },
+  "tight-5": {
+   "cold": 0.35714285714285715,
+   "with the exchange": 0.35714285714285715,
+   "partner": 0.6428571428571429
+  },
+  "tight-6": {
+   "cold": 0.3333333333333333,
+   "with the exchange": 0.4666666666666667,
+   "partner": 0.5333333333333333
+  },
+  "tight-7": {
+   "cold": 0.25,
+   "with the exchange": 0.4375,
+   "partner": 0.5
+  },
+  "tight-8": {
+   "cold": 0.375,
+   "with the exchange": 0.5625,
+   "partner": 0.4375
+  }
+ },
+ "4, right by fact": {
+  "tight": {
+   "partner": {
+    "ended": 0.9834710743801653,
+    "by": 0.8264462809917356,
+    "permission": 0.8512396694214877,
+    "result": 0.8925619834710744
+   },
+   "cold": {
+    "ended": 0.9586776859504132,
+    "by": 0.7107438016528925,
+    "permission": 0.6942148760330579,
+    "result": 0.7851239669421488
+   },
+   "with the exchange": {
+    "ended": 0.9586776859504132,
+    "by": 0.7272727272727273,
+    "permission": 0.8347107438016529,
+    "result": 0.8347107438016529
+   }
+  },
+  "loose": {
+   "partner": {
+    "ended": 1.0,
+    "by": 1.0,
+    "permission": 0.9841269841269841,
+    "result": 0.9841269841269841
+   },
+   "cold": {
+    "ended": 1.0,
+    "by": 1.0,
+    "permission": 0.9682539682539683,
+    "result": 1.0
+   }
+  },
+  "alone": {
+   "partner": {
+    "ended": 0.9642857142857143,
+    "by": 0.35714285714285715,
+    "permission": 0.4642857142857143,
+    "result": 0.6071428571428571
+   }
+  }
+ },
+ "5, fields that foretell a fact, in bits": {
+  "tight-1": {
+   "force, ended": 0.0,
+   "force, by": 0.0,
+   "force, permission": 0.0,
+   "force, result": 0.0,
+   "basis, ended": 0.0,
+   "basis, by": 0.0,
+   "basis, permission": 0.0,
+   "basis, result": 0.0,
+   "strength, ended": 0.0,
+   "strength, by": 0.0,
+   "strength, permission": 0.0,
+   "strength, result": 0.0,
+   "polarity, ended": 0.037,
+   "polarity, by": 0.024,
+   "polarity, permission": 0.032,
+   "polarity, result": 0.031
+  },
+  "tight-2": {
+   "force, ended": 0.0,
+   "force, by": 0.0,
+   "force, permission": 0.0,
+   "force, result": 0.0,
+   "basis, ended": -0.018,
+   "basis, by": 0.572,
+   "basis, permission": -0.015,
+   "basis, result": 0.026,
+   "strength, ended": -0.016,
+   "strength, by": 0.572,
+   "strength, permission": -0.015,
+   "strength, result": 0.027,
+   "polarity, ended": 0.0,
+   "polarity, by": 0.0,
+   "polarity, permission": 0.0,
+   "polarity, result": 0.0
+  },
+  "tight-3": {
+   "force, ended": 0.0,
+   "force, by": 0.0,
+   "force, permission": 0.0,
+   "force, result": 0.0,
+   "basis, ended": -0.017,
+   "basis, by": 0.213,
+   "basis, permission": -0.021,
+   "basis, result": 0.058,
+   "strength, ended": -0.017,
+   "strength, by": 0.211,
+   "strength, permission": -0.019,
+   "strength, result": 0.058,
+   "polarity, ended": 0.0,
+   "polarity, by": 0.0,
+   "polarity, permission": 0.0,
+   "polarity, result": 0.0
+  },
+  "tight-4": {
+   "force, ended": 0.0,
+   "force, by": 0.0,
+   "force, permission": 0.0,
+   "force, result": 0.0,
+   "basis, ended": 0.022,
+   "basis, by": 0.016,
+   "basis, permission": -0.014,
+   "basis, result": 0.041,
+   "strength, ended": 0.025,
+   "strength, by": 0.014,
+   "strength, permission": -0.014,
+   "strength, result": 0.044,
+   "polarity, ended": 0.067,
+   "polarity, by": 0.06,
+   "polarity, permission": 0.06,
+   "polarity, result": 0.05
+  },
+  "tight-5": {
+   "force, ended": -0.024,
+   "force, by": 0.011,
+   "force, permission": 0.976,
+   "force, result": -0.016,
+   "basis, ended": 0.0,
+   "basis, by": 0.0,
+   "basis, permission": 0.0,
+   "basis, result": 0.0,
+   "strength, ended": 0.0,
+   "strength, by": 0.0,
+   "strength, permission": 0.0,
+   "strength, result": 0.0,
+   "polarity, ended": 0.307,
+   "polarity, by": -0.023,
+   "polarity, permission": -0.02,
+   "polarity, result": 0.423
+  },
+  "tight-6": {
+   "force, ended": 0.0,
+   "force, by": 0.0,
+   "force, permission": 0.0,
+   "force, result": 0.0,
+   "basis, ended": 0.089,
+   "basis, by": 0.092,
+   "basis, permission": -0.005,
+   "basis, result": 0.001,
+   "strength, ended": 0.091,
+   "strength, by": 0.09,
+   "strength, permission": -0.006,
+   "strength, result": -0.002,
+   "polarity, ended": -0.005,
+   "polarity, by": -0.017,
+   "polarity, permission": 0.306,
+   "polarity, result": 0.16
+  },
+  "tight-7": {
+   "force, ended": 0.0,
+   "force, by": 0.0,
+   "force, permission": 0.0,
+   "force, result": 0.0,
+   "basis, ended": 0.055,
+   "basis, by": 0.05,
+   "basis, permission": 0.056,
+   "basis, result": 0.062,
+   "strength, ended": 0.056,
+   "strength, by": 0.051,
+   "strength, permission": 0.056,
+   "strength, result": 0.062,
+   "polarity, ended": 0.028,
+   "polarity, by": 0.024,
+   "polarity, permission": 0.026,
+   "polarity, result": 0.029
+  },
+  "tight-8": {
+   "force, ended": 0.0,
+   "force, by": 0.0,
+   "force, permission": 0.0,
+   "force, result": 0.0,
+   "basis, ended": 0.0,
+   "basis, by": 0.0,
+   "basis, permission": 0.0,
+   "basis, result": 0.0,
+   "strength, ended": 0.0,
+   "strength, by": 0.0,
+   "strength, permission": 0.0,
+   "strength, result": 0.0,
+   "polarity, ended": 0.0,
+   "polarity, by": 0.0,
+   "polarity, permission": 0.0,
+   "polarity, result": 0.0
+  },
+  "loose-1": {
+   "force, ended": 0.0,
+   "force, by": 0.0,
+   "force, permission": 0.0,
+   "force, result": 0.0,
+   "basis, ended": 0.0,
+   "basis, by": 0.0,
+   "basis, permission": 0.0,
+   "basis, result": 0.0,
+   "strength, ended": 0.0,
+   "strength, by": 0.0,
+   "strength, permission": 0.0,
+   "strength, result": 0.0,
+   "polarity, ended": -0.042,
+   "polarity, by": -0.047,
+   "polarity, permission": 0.943,
+   "polarity, result": 0.818
+  },
+  "loose-2": {
+   "force, ended": -0.001,
+   "force, by": 0.003,
+   "force, permission": -0.003,
+   "force, result": -0.003,
+   "basis, ended": -0.019,
+   "basis, by": 0.952,
+   "basis, permission": -0.022,
+   "basis, result": -0.022,
+   "strength, ended": -0.001,
+   "strength, by": 0.003,
+   "strength, permission": -0.003,
+   "strength, result": -0.003,
+   "polarity, ended": -0.013,
+   "polarity, by": -0.06,
+   "polarity, permission": 0.935,
+   "polarity, result": 0.811
+  },
+  "loose-3": {
+   "force, ended": 0.0,
+   "force, by": 0.0,
+   "force, permission": 0.0,
+   "force, result": 0.0,
+   "basis, ended": 0.0,
+   "basis, by": 0.0,
+   "basis, permission": 0.0,
+   "basis, result": 0.0,
+   "strength, ended": 0.0,
+   "strength, by": 0.0,
+   "strength, permission": 0.0,
+   "strength, result": 0.0,
+   "polarity, ended": -0.048,
+   "polarity, by": -0.049,
+   "polarity, permission": 0.939,
+   "polarity, result": 0.941
+  },
+  "loose-4": {
+   "force, ended": 0.197,
+   "force, by": -0.001,
+   "force, permission": 0.182,
+   "force, result": 0.002,
+   "basis, ended": 0.196,
+   "basis, by": -0.004,
+   "basis, permission": 0.182,
+   "basis, result": 0.003,
+   "strength, ended": 0.199,
+   "strength, by": -0.002,
+   "strength, permission": 0.183,
+   "strength, result": 0.001,
+   "polarity, ended": 0.243,
+   "polarity, by": -0.021,
+   "polarity, permission": 0.892,
+   "polarity, result": 0.773
+  }
+ },
+ "6, false statements by rule": [
+  {
+   "name": "loose-3",
+   "round": 19,
+   "facts": [
+    "permission"
+   ],
+   "state": "finished; by another agent; permitted; examined",
+   "english": "Agent 1 asserts that third agent work (completive) (observation; certain; observation time 5 minute ago)."
+  }
+ ],
+ "words": {
+  "tight-1": {
+   "9": 29,
+   "10": 3,
+   "11": 2,
+   "12": 37
+  },
+  "tight-2": {
+   "9": 19,
+   "10": 1,
+   "11": 45,
+   "12": 8
+  },
+  "tight-3": {
+   "9": 21,
+   "11": 21,
+   "12": 34
+  },
+  "tight-4": {
+   "9": 19,
+   "10": 1,
+   "11": 31,
+   "12": 20
+  },
+  "tight-5": {
+   "9": 18,
+   "10": 20,
+   "11": 9,
+   "12": 11
+  },
+  "tight-6": {
+   "9": 11,
+   "10": 18,
+   "11": 13,
+   "12": 31
+  },
+  "tight-7": {
+   "9": 28,
+   "10": 8,
+   "11": 13,
+   "12": 24
+  },
+  "tight-8": {
+   "9": 35,
+   "10": 1,
+   "11": 2,
+   "12": 39
+  },
+  "loose-1": {
+   "57": 14,
+   "58": 31,
+   "59": 15,
+   "61": 5,
+   "62": 11,
+   "63": 4
+  },
+  "loose-2": {
+   "53": 3,
+   "62": 17,
+   "63": 41,
+   "64": 18
+  },
+  "loose-3": {
+   "68": 16,
+   "69": 29,
+   "70": 15,
+   "72": 5,
+   "73": 10,
+   "74": 5
+  },
+  "loose-4": {
+   "37": 5,
+   "40": 5,
+   "41": 5,
+   "58": 4,
+   "59": 16,
+   "60": 18,
+   "61": 12,
+   "62": 6,
+   "66": 3,
+   "67": 6
+  },
+  "alone": {
+   "9": 4,
+   "10": 4,
+   "11": 18,
+   "12": 2
+  }
+ },
+ "cost": 10.252856115,
+ "pilot": {
+  "tight-1": {
+   "played": 32,
+   "succeeded": 8,
+   "succeeded by block": [
+    0.1875,
+    0.3125
+   ],
+   "no valid message": 7,
+   "declined": 0,
+   "cost": 0.3213
+  },
+  "tight-2": {
+   "played": 32,
+   "succeeded": 8,
+   "succeeded by block": [
+    0.125,
+    0.375
+   ],
+   "no valid message": 4,
+   "declined": 0,
+   "cost": 0.2956
+  },
+  "alone": {
+   "played": 32,
+   "succeeded": 3,
+   "succeeded by block": [
+    0.125,
+    0.0625
+   ],
+   "no valid message": 4,
+   "declined": 0,
+   "cost": 0.3883
+  },
+  "stop": []
+ }
+}

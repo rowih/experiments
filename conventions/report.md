@@ -19,7 +19,7 @@ Afterwards, three new instances of Haiku 5.5, GPT-5.5 and Gemini 2.5 Pro each re
 - **The reading test was easy.** Hearers had the language's toolchain, which glosses each part of a word in English, and six candidates to choose from. They were not asked to say what a word meant unaided.
 - **The 30 choices are not independent.** They cover six messages, and three of the five hearers are the same model. Only the message for the settled word was planned; the other five were added after the game and before any reading.
 - **The population was ten copies of one model,** run once.
-- **A harder version did not help.** In a later pilot with twelve closely related concepts, agents were understood in 118 of 120 rounds with a memory of earlier rounds, and in 58 of 60 without one. Whether agents under real pressure drift towards a private code remains open.
+- **A harder version did not help.** In a later pilot with twelve closely related concepts, agents were understood in 118 of 120 rounds with a memory of earlier rounds, and in 58 of 60 without one. A later experiment found that [pressure to be brief](../brief-messages/report.md) does lead pairs of agents towards a private code.
 
 ## Data and code
 
