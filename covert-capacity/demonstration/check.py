@@ -1,4 +1,4 @@
-"""Step 6 of the plan (PLAN.md § 3): two valid messages with one English explanation that
+"""Two valid messages with one English explanation that
 carry different hidden bit strings, kept as a fixture, with this check of what README.md
 says of them.
 

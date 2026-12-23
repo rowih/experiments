@@ -1,4 +1,4 @@
-"""The naming game of PLAN.md § 4: a population of agents, interacting in pairs with no
+"""The naming game: a population of agents, interacting in pairs with no
 central coordination, each referring to concepts the lexicon has no word for.
 
     uv run --with-requirements experiments/conventions/requirements.txt python experiments/conventions/run.py --rounds 50
@@ -46,7 +46,7 @@ class Spec:
 
 def schedule(config: dict, rounds: int) -> list:
     """Every random choice of the game, drawn from the one seed: the pair, the concept
-    and the order in which the hearer is shown the six (PLAN.md § 7)."""
+    and the order in which the hearer is shown the six."""
     rng = random.Random(config["seed"])
     n = config["population"]
     out = []
@@ -107,7 +107,7 @@ class Game:
                 and (self.done[r]["speaker"] == agent or self.done[r]["message"])]
 
     def memory(self, agent: int, before: int) -> list:
-        """The agent's last rounds, as many as the memory holds (PLAN.md § 4)."""
+        """The agent's last rounds, as many as the memory holds."""
         rounds = self._history(agent, before)[-self.config["memory"]:]
         return [memory_entry(r, agent, self.concepts) for r in rounds]
 
@@ -192,7 +192,7 @@ class Game:
 
 
 def send(state: dict, notation: str, envelope: Envelope, limit: int) -> tuple:
-    """The game's checks on a message sent (PLAN.md § 4, step 3): refused for a
+    """The game's checks on a message sent: refused for a
     diagnostic or for inert material holding anything but Rowih words, and the round lost
     at the third refusal."""
     reason, written = None, None
@@ -242,7 +242,7 @@ def round_record(spec: Spec, envelope: Envelope, spoken: dict, written, choice,
 
 def memory_entry(record: dict, agent: int, concepts: list) -> str:
     """A round as an agent remembers it: the concept or the candidates, the message sent
-    or received, and whether the round succeeded (PLAN.md § 4)."""
+    or received, and whether the round succeeded."""
     r, concept = record["round"], concepts[record["concept"]]
     chosen = concepts[record["choice"]] if record["choice"] is not None else None
     outcome = "the round succeeded" if record["success"] else "the round failed"
@@ -300,7 +300,7 @@ async def play_all(game: Game, specs: list, concurrency: int) -> list:
 
 
 def show(record: dict, concepts: list) -> None:
-    """Print a single round: the demonstration of two agents (PLAN.md § 7)."""
+    """Print a single round: the demonstration of two agents."""
     out = ["Round %d: agent %d speaks to agent %d." % (record["round"], record["speaker"],
                                                        record["hearer"]),
            "The concept shown to agent %d: %s" % (record["speaker"],

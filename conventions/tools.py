@@ -1,4 +1,4 @@
-"""The agents' tools over the Python package, called in process (PLAN.md § 4), and the
+"""The agents' tools over the Python package, called in process, and the
 game's checks on a message a speaker sends.
 
 Every tool returns text for the model. Nothing here calls a model.
@@ -216,7 +216,7 @@ def is_rowih_word(token: str) -> bool:
 
 def inert_refusal(notation: str) -> str | None:
     """Why the game refuses the notation's inert material, or None: quoted words,
-    examples and declared data may carry only Rowih words (PLAN.md § 4, step 3)."""
+    examples and declared data may carry only Rowih words."""
     for wall in _walls(sexp(notation), []):
         texts = wall[2:3] if wall[0] == "data" else wall[1:2]
         if wall[0] == "data" and wall[1] != ROWIH_TYPE:

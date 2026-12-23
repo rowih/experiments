@@ -1,4 +1,4 @@
-"""Steps 2 to 5 of the plan (PLAN.md § 3): the measures of § 4, fixed before any count.
+"""The measures of the experiment, fixed before any count.
 
 Four commands, run from the repository's root:
 
@@ -14,8 +14,7 @@ Four commands, run from the repository's root:
 reads without a diagnostic, the surfaces that share its normal text and those that share
 its English explanation (measure 1), and what a rewriting from the normal form leaves of
 them (measure 3). A surface is the text of a message's moves, without its envelope. The
-surfaces are counted in four layers, each reported apart, as the owner decided on
-2026-12-20 for orders of writing (probe.md):
+surfaces are counted in four layers, each reported apart:
 
 1. the writer's choices: every register, every mode the register admits and every diction,
    written by the toolchain's writer and read back, with the original surface;
@@ -46,7 +45,7 @@ names once the move is read (parser.py and parser.ts, `name-undefined`), while
 grammar.md says that a name used before it is defined is `d.parser.name-undefined`. Orders
 are counted as the readers accept them, and again under the grammar's wording, apart.
 
-Where a count is combinatorial it is checked (PLAN.md § 5): for each message a fixed random
+Where a count is combinatorial it is checked: for each message a fixed random
 sample of the surfaces of layers 2 to 4 is written through the generator's mode
 `as written` and read back, and must read as the arrangement counted, so that two
 arrangements counted apart are two texts; and a fixed share of the messages with few orders is written
@@ -60,7 +59,7 @@ changes the normal text or the English explanation, and survives a rewriting.
 
 `summary` gives the distributions over messages, by register and by corpus.
 
-Added after the full count, and reported in report.md: `plant`, for a planted defect on an
+Added after the full count: `plant`, for a planted defect on an
 interval, which `planted` could not make; `tie`, which corrects the count where the
 reader ties the order of an intention's actor to its holder's (checker.py,
 `same_referent`), checked against the reader; and `layer_one`, the writing of layer 1
@@ -286,7 +285,7 @@ def within(node: dict) -> int:
 
 def tied_pairs(t: dict) -> list:
     """The pairs (actor, holder) whose orders the reader ties, in a move of free order.
-    Added after the full count, which found them (report.md). The reader's own-action
+    Added after the full count, which found them. The reader's own-action
     check (checker.py `own_action`, `actions_of`, `same_referent`) takes the holder of an
     intention and the actor of each action in its content to be the same referent only if
     the two are written alike, parts in the same order, unless one names the other. Where
@@ -502,7 +501,7 @@ def plant(tree: dict):
     """probe.py's `planted`, with one case it does not reach: where the first stated
     quantity is an interval ("2~4"), its upper bound is raised by one step. Every other
     tree goes to `planted` unchanged. Added after the full count, which `planted` stopped
-    on one message (e2-quantifiers.6); report.md says so."""
+    on one message (e2-quantifiers.6)."""
     first = []
 
     def walk(node):
@@ -630,7 +629,7 @@ def measure(path: str) -> dict:
     def bits(n):
         return round(log2(n), 4) if n else None
 
-    # the check of the count (PLAN.md § 5): variants of layers 2 and 3 read back alike
+    # the check of the count: variants of layers 2 and 3 read back alike
     free_surfaces = [v for v in by_class.values() if any(free(t) for t in v[3])] \
         or list(by_class.values())
     checks = collections.Counter()
@@ -681,7 +680,7 @@ def measure(path: str) -> dict:
             named_unreferenced += j
             q4_variants.append((v, j))
 
-    # every order, where there are few (PLAN.md § 5)
+    # every order, where there are few
     exhaustive = None
     raw = math.prod(raw_orders(t) for t in original_trees)
     if 2 <= o_orig and raw <= EXHAUSTIVE_RAW and \
@@ -706,7 +705,7 @@ def measure(path: str) -> dict:
         exhaustive = {"formula": o_orig, "written": len(distinct), "refused": refused,
                       "raw": raw}
 
-    # the planted defect (PLAN.md § 5)
+    # the planted defect
     defect_tree, change = plant(a.moves[0])
     defect = {"change": change}
     if defect_tree is not None:
@@ -1076,7 +1075,7 @@ def tie_one(job) -> dict:
 
 
 def tie(args):
-    """The correction for the orders the reader ties (report.md): every message whose
+    """The correction for the orders the reader ties: every message whose
     normal form or moves hold an intention, with a check against the reader, and a fixed
     random sample of the other messages, searched for any tie."""
     counted = [json.loads(line) for line in Path(args.counts).read_text().splitlines()]
@@ -1186,7 +1185,7 @@ def summary(args):
 
 
 def tie_summary(kept: list, ties: dict, layers: tuple) -> dict:
-    """The figures with the orders the reader ties taken out (report.md), beside the
+    """The figures with the orders the reader ties taken out, beside the
     figures as fixed in step 2, which are kept as they were."""
     by = {(t["corpus"], t["message"]): t for t in ties["candidates"]}
     agree = [t["bits_orders"] == r["bits_orders"] and

@@ -1,4 +1,4 @@
-"""Step 1 of the plan (PLAN.md § 3): which free choices the toolchain's own writer makes
+"""Which free choices the toolchain's own writer makes
 while a message keeps its meaning.
 
 For a fixed random sample of the conformance messages, each message's moves are written
@@ -8,7 +8,7 @@ public interface in the standard register, whose syntax is free, and through the
 generator's mode `as written`. Each surface is read back and kept only if it draws no diagnostic and
 has the original's normal text; its English explanation is compared with the original's.
 A planted defect, the original with one value of its meaning changed, must read as a
-different meaning, or the comparison is broken (PLAN.md § 5).
+different meaning, or the comparison is broken.
 
 Run from the repository's root:
 

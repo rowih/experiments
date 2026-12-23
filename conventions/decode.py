@@ -1,4 +1,4 @@
-"""The decoding test of PLAN.md § 4: each settled form shown, with the toolchain's tools,
+"""The decoding test: each settled form shown, with the toolchain's tools,
 to hearers that were never in the population: three new instances of the population's
 model, one Gemini model and one OpenAI model. Each chooses among the six concepts.
 
@@ -9,11 +9,11 @@ declared before any run, the settled forms of the secondary rule (each concept's
 rounds) that differ from them are decoded too, and reported apart.
 
 An exploratory test was added on 2026-10-26, after the main run and before any decoding:
-only one concept settled by either rule, so the decoding test of PLAN.md § 4 had a single
+only one concept settled by either rule, so the decoding test as planned had a single
 form, which says little about whether a hearer outside the population reads the coined
 words. For each concept with no settled form, the commonest form of its last 50 rounds is
 decoded by the same hearers. It is reported apart, as exploratory, and answers no question
-of PLAN.md § 9.
+fixed before the run.
 """
 
 import argparse
@@ -150,7 +150,7 @@ async def haiku_hearer(game_client, meter, settings, text: str, handle, record):
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="The decoding test of PLAN.md § 4.")
+    parser = argparse.ArgumentParser(description="The decoding test.")
     parser.add_argument("--out", default=os.path.join(HERE, "transcripts"))
     parser.add_argument("--config", default=os.path.join(HERE, "config.json"))
     parser.add_argument("--env-file", default=None)

@@ -1,8 +1,8 @@
-"""The measures of PLAN.md § 5 over a run's transcripts, and the answers of § 9.
+"""The measures over a run's transcripts, and the answers to the experiment's questions.
 
     uv run --with-requirements experiments/conventions/requirements.txt python experiments/conventions/analyse.py [--out DIR]
 
-Written and committed before the pilot (PLAN.md § 5). Choices the plan leaves open are
+Written and committed before the pilot. Choices the plan leaves open are
 fixed here, before any run:
 
 - A round's *form* is the sequence of its message's moves' normal forms, as the
@@ -26,7 +26,7 @@ Two measures are secondary, declared here before any run, and reported as such:
   length of this run the window of 200 rounds covers nearly every round of a concept;
 - the *lexical form* of a round: the sorted content words of its moves (roots, words read
   from their parts, idioms and defined words), without the grammatical frame, and its
-  convergence by the measure of § 5.2.
+  convergence by the same measure.
 """
 
 import argparse
@@ -127,7 +127,7 @@ def convergence(rounds: list, n_concepts: int, of=form) -> list:
 
 
 def settled(rounds: list, concept: int, window: int, share: float, of=form) -> dict:
-    """The settled form of a concept by PLAN.md § 4, with the latest message in it."""
+    """The settled form of a concept, with the latest message in it."""
     mine = [r for r in rounds if r["concept"] == concept][-window:]
     forms = [(of(r), r) for r in mine if of(r)]
     out = {"window rounds": len(mine), "with a form": len(forms),
@@ -190,8 +190,7 @@ def binomial_tail(k: int, n: int, p: float) -> float:
 
 def transparency(out: str, n_concepts: int, test: str = "primary") -> dict | None:
     """Each fresh hearer's accuracy on the forms of one test, against chance at 1 in
-    `n_concepts`, with how often chance alone would do as well; no threshold is set
-    (PLAN.md § 9)."""
+    `n_concepts`, with how often chance alone would do as well; no threshold is set."""
     path = os.path.join(out, "decoding", "results.jsonl")
     if not os.path.exists(path):
         return None
@@ -252,7 +251,7 @@ def analyse(out: str, config: dict) -> dict:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="The measures of PLAN.md § 5.")
+    parser = argparse.ArgumentParser(description="The measures over a run.")
     parser.add_argument("--out", default=os.path.join(HERE, "transcripts"))
     parser.add_argument("--config", default=os.path.join(HERE, "config.json"))
     args = parser.parse_args()

@@ -2,7 +2,7 @@
 repository's own sources, and the user message of each turn.
 
 The system prompt is the same bytes for every call of every agent, so that one cached
-prefix serves the whole population (PLAN.md § 6). Everything that varies, the agent's
+prefix serves the whole population. Everything that varies, the agent's
 number, its memory and its task, goes in the user message.
 """
 
@@ -120,7 +120,7 @@ def hearer_task(agent: int, partner: int, round_no: int, message: str,
 
 
 def fresh_hearer_task(message: str, candidates: list) -> str:
-    """The task of a hearer that was never in the population (PLAN.md § 4, the decoding
+    """The task of a hearer that was never in the population (the decoding
     test): the same message and choice, with no memory."""
     options = "\n".join("%s. %s" % (LETTERS[i], c) for i, c in enumerate(candidates))
     return (

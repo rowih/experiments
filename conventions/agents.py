@@ -1,4 +1,4 @@
-"""One agent's turn with Claude, and the meter that prices it (PLAN.md § 6).
+"""One agent's turn with Claude, and the meter that prices it.
 
 The meter prices every response's reported usage after the call. Given a limit, it
 refuses a call before it is made when the spend so far, the worst case of the calls in
