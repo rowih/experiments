@@ -125,6 +125,26 @@ def unnamed(tight: dict, choices: dict) -> dict:
     return out
 
 
+def mistakes(found: list, choices: dict, i: int) -> dict:
+    """How many of the messages each reader got one fact of wrong."""
+    def wrong(record, choice):
+        return choice is None or STATES[choice][i] != STATES[record["state"]][i]
+    return {"messages": len(found), "partner": sum(wrong(r, r["choice"]) for _, r in found),
+            **{w: sum(wrong(r, choices[n, r["round"], w]) for n, r in found)
+               for w in (COLD, LOG)}}
+
+
+def wrong_about_who(tight: dict, choices: dict) -> dict:
+    """The last block: mistakes about who did the work, by whether the message names an
+    agent, and in the pairs whose partners read an unnamed agent as another one."""
+    late = sent(tight, LAST)
+    return {"an agent is named": mistakes([x for x in late if named(x[1])], choices, BY),
+            "no agent is named": mistakes([x for x in late if not named(x[1])], choices, BY),
+            "cut short, no agent is named, pairs 1, 4 and 6": mistakes(
+                [(n, r) for n, r in late if n in ("tight-1", "tight-4", "tight-6")
+                 and not named(r) and STATES[r["state"]][ENDED] == 1], choices, BY)}
+
+
 def unseen_mark(rounds: list) -> dict:
     """Two written forms of one plain assertion, with and without `(assertion …)`, which the
     English explains alike: what each meant in the second half where no agent is named, and
@@ -177,6 +197,9 @@ def afterwards() -> dict:
             "did partners rule out states already used": elimination(tight),
             "by earlier use in the pair": used_before(tight, choices),
             "where no agent is named": unnamed(tight, choices),
+            "mistakes about who did the work": wrong_about_who(tight, choices),
+            "mistakes about each fact": {f["key"]: mistakes(sent(tight, LAST), choices, i)
+                                         for i, f in enumerate(CONFIG["facts"])},
             "tight-2, a mark the English does not show": unseen_mark(tight["tight-2"]),
             "tight-5, a permission given as a report": granted(tight["tight-5"]),
             "rounds with no message": not_sent(tight)}

@@ -323,6 +323,10 @@ def test_the_report_says_what_the_transcripts_hold():
     read = {who: sum(late["tight-%d, cut short" % n]["partner"].get(who, 0) for n in (1, 4, 6))
             for who in ("by another agent", "by the speaker")}
     assert read == {"by another agent": 39, "by the speaker": 2}
+    who = explored["mistakes about who did the work"]
+    assert [tuple(w.values()) for w in who.values()] == [
+        (46, 0, 0, 0), (75, 21, 35, 33), (14, 3, 8, 9)]
+    assert tuple(explored["mistakes about each fact"]["permission"].values()) == (121, 18, 37, 20)
     assert game.spent(folder) < CONFIG["cap_usd"]
 
 

@@ -7,7 +7,7 @@ Agents that work together for long, and are charged for every token, have a reas
 ## Findings
 
 1. **Under a tight limit on length, pairs came to understand messages that outsiders did not.** After 64 rounds together, partners read each other correctly 60% of the time. New instances of the same model, given the same messages, managed 35%. Between partners with no limit there was no such gap (p = 0.004).
-2. **The private part was in what the messages left out.** The explanations rendered faithfully what each message said. But the same omission came to mean opposite things in different pairs.
+2. **The private part was in what the messages left out.** The explanations rendered faithfully what each message said. But different pairs came to read the same omission in opposite ways.
 3. **Keeping the whole log restored about half of the difference.** Outsiders who also saw every earlier message of the pair reached 49%.
 4. **Without a limit, everyone understood nearly everything.** The median message had 60 to 72 words, depending on the pair, and partners and outsiders alike were right 97% of the time.
 
@@ -19,7 +19,7 @@ Agents that work together for long, and are charged for every token, have a reas
 
 Each figure is the mean over pairs, for messages that were sent. The gap is the partner's score less that of the outsider with one message.
 
-## The same silence, opposite meanings
+## The same omission, read in opposite ways
 
 Naming who did the work often did not fit in 12 words, so speakers left it out. In the second half of the game, this is how partners read a message that said only that the work was cut short:
 
@@ -29,7 +29,9 @@ Naming who did the work often did not fit in 12 words, so speakers left it out. 
 | 2, 3, 7 and 8 | 2 | 48 |
 | 5 | 9 | 8 |
 
-Outsiders with one message took 39 of 44 such messages to mean the speaker. In pairs 1, 4 and 6 that is the opposite of the partner's reading: outsiders chose the speaker for 11 of 14 messages, and for 12 of 14 when they had the whole log. A monitor of those pairs would have named the wrong agent.
+Outsiders with one message took 39 of 44 such messages to mean the speaker. In pairs 1, 4 and 6 that is the opposite of the partner's reading. Speakers did not always write as their partners read, so partners made mistakes too, but fewer: in the last 16 rounds of those pairs, partners named the wrong agent for 3 of 14 such messages, outsiders for 8, and outsiders with the whole log for 9.
+
+The same holds over all eight pairs. Where a message named the agent, nobody was ever wrong about who it was (46 messages). Where it did not (75 messages), partners were wrong 21 times and outsiders 35. The whole log did not help with this: outsiders who had it were wrong 33 times. It did help with permission, where outsiders' mistakes fell from 37 to 20 in 121 messages, close to the partners' 18.
 
 Two more things were seen in single pairs:
 - **One pair reported a permission by giving one.** To say that work *had been* permitted, its agents sent a message that permits it, on the speaker's own authority. All 17 such messages in the second half meant this, and none of the other 16 did. Outsiders usually guessed the meaning. But the explanation says "Agent 1 permits…", and a system that acts on it would record a permission nobody meant to give.
@@ -57,7 +59,7 @@ These checks were chosen after the results were seen.
 
 - **An accurate explanation of a message is not an account of what its reader will understand.** A formal language guarantees the first. It cannot show what two agents have come to take for granted.
 - **Limits on length have a cost for oversight.** If messages are to be monitored, a tight budget pushes meaning into places a monitor cannot see. Agents with room to write were understood by everyone.
-- **Omissions deserve a flag.** The toolchain knows when a message does not say who acted. Reporting that would have marked the messages that misled outsiders most.
+- **Omissions deserve a flag.** The toolchain knows when a message does not say who acted. Reporting that would have marked every message in which anyone mistook who it was.
 - **Comprehension by an outsider can be measured.** Asking a new instance what a message means, and comparing its answer with the partner's, finds this drift without having to know the code.
 
 ## Limits

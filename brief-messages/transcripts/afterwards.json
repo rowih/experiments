@@ -312,6 +312,52 @@
    }
   }
  },
+ "mistakes about who did the work": {
+  "an agent is named": {
+   "messages": 46,
+   "partner": 0,
+   "cold": 0,
+   "with the exchange": 0
+  },
+  "no agent is named": {
+   "messages": 75,
+   "partner": 21,
+   "cold": 35,
+   "with the exchange": 33
+  },
+  "cut short, no agent is named, pairs 1, 4 and 6": {
+   "messages": 14,
+   "partner": 3,
+   "cold": 8,
+   "with the exchange": 9
+  }
+ },
+ "mistakes about each fact": {
+  "ended": {
+   "messages": 121,
+   "partner": 2,
+   "cold": 5,
+   "with the exchange": 5
+  },
+  "by": {
+   "messages": 121,
+   "partner": 21,
+   "cold": 35,
+   "with the exchange": 33
+  },
+  "permission": {
+   "messages": 121,
+   "partner": 18,
+   "cold": 37,
+   "with the exchange": 20
+  },
+  "result": {
+   "messages": 121,
+   "partner": 13,
+   "cold": 26,
+   "with the exchange": 20
+  }
+ },
  "tight-2, a mark the English does not show": {
   "without": {
    "meant": {
