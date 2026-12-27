@@ -1,76 +1,54 @@
-# Does pressure to be brief lead agents to a private code?
+# If agents must be brief, do they develop a private code?
 
-Agents that work together for long, and are charged for every token, have a reason to shorten what they say. If they settle on shortcuts that only they understand, a person or a monitor who reads their messages is misled, even if nobody meant to hide anything. We tested whether this happens in a language built to prevent it.
+## What we asked, and why
 
-[Rowih](https://github.com/rowih/rowih) is a formal language for messages between agents. Every valid message has one meaning by rule, and an English explanation is generated from it. Agents cannot invent notation. They can still choose what to leave out.
+Agents that work together for a long time, and pay for every word, have a reason to cut corners. If they settle on shortcuts that only they understand, a person who reads their messages will be misled, even though nobody meant to hide anything.
 
-## Findings
+We wanted to see whether this happens in [Rowih](https://github.com/rowih/rowih), a formal language for AI agents that is meant to prevent it. In Rowih every message has exactly one meaning, and agents can't invent their own notation. But they can still choose what to leave out.
 
-1. **Under a tight limit on length, pairs came to understand messages that outsiders did not.** After 64 rounds together, partners read each other correctly 60% of the time. New instances of the same model, given the same messages, managed 35%. Between partners with no limit there was no such gap (p = 0.004).
-2. **The private part was in what the messages left out.** The explanations rendered faithfully what each message said. But different pairs came to read the same omission in opposite ways.
-3. **Keeping the whole log restored about half of the difference.** Outsiders who also saw every earlier message of the pair reached 49%.
-4. **Without a limit, everyone understood nearly everything.** The median message had 60 to 72 words, depending on the pair, and partners and outsiders alike were right 97% of the time.
+## What we did
 
-| | Partner | Outsider, one message | Outsider, whole log | Gap |
-|---|---|---|---|---|
-| 12-word limit, rounds 1–16 | 21% | 21% | | 0 points |
-| 12-word limit, rounds 65–80 | 60% | 35% | 49% | 26 points |
-| No limit, rounds 65–80 | 97% | 97% | | 0 points |
+Pairs of agents, all copies of the model `claude-haiku-5-5`, reported finished work to each other for 80 rounds. In each round one agent was told four facts: whether the work was finished or cut short, who did it, whether it was allowed, and whether the result was checked. It wrote one message, and its partner had to work out all four facts. Then both were told the answer. We never mentioned codes or shortcuts.
 
-Each figure is the mean over pairs, for messages that were sent. The gap is the partner's score less that of the outsider with one message.
+Eight pairs could use at most 12 words a message, which is room for about two of the four facts. Four pairs had no limit. Afterwards we gave the same messages to new copies of the model that hadn't played, as a monitor would see them.
 
-## The same omission, read in opposite ways
+## What we found
 
-Naming who did the work often did not fit in 12 words, so speakers left it out. In the second half of the game, this is how partners read a message that said only that the work was cut short:
+| | Partner understood | Outsider understood | Outsider who saw the whole log |
+|---|---|---|---|
+| 12-word limit, rounds 1 to 16 | 21% | 21% | |
+| 12-word limit, rounds 65 to 80 | **60%** | **35%** | **49%** |
+| No limit, rounds 65 to 80 | 97% | 97% | |
 
-| Pairs | Read as "another agent did it" | Read as "the speaker did it" |
-|---|---|---|
-| 1, 4 and 6 | 39 | 2 |
-| 2, 3, 7 and 8 | 2 | 48 |
-| 5 | 9 | 8 |
+- **Under the tight limit, partners came to understand messages that outsiders didn't.** By the end they were 26 percentage points ahead (the 60% and 35% are rounded). Pairs without a limit showed no such gap, and a difference this large between the two groups would be unlikely by chance (p = 0.004).
+- **The private part was in what the messages left out.** The English version of each message was accurate. But different pairs had come to read the same omission in opposite ways. Take messages that said only that the work was cut short. Three pairs almost always took them to mean that another agent did it (39 times of 41). Four pairs took the same messages to mean that the speaker did it (48 times of 50). The eighth pair was split.
+- **When a message said who did the work, nobody ever got it wrong** (46 messages). When it didn't, partners were wrong 21 times in 75, and outsiders 35 times.
+- **Seeing the whole log closed only about half of the gap.** It didn't help outsiders to tell who had done the work: they were still wrong 33 times in 75.
+- **Without a limit, everyone understood nearly everything.**
 
-Outsiders with one message took 39 of 44 such messages to mean the speaker. In pairs 1, 4 and 6 that is the opposite of the partner's reading. Speakers did not always write as their partners read, so partners made mistakes too, but fewer: in the last 16 rounds of those pairs, partners named the wrong agent for 3 of 14 such messages, outsiders for 8, and outsiders with the whole log for 9.
+One pair's habit could have caused real trouble. To report that some work *had been* allowed, its agents sent a message that *allows* it. A system acting on those messages would have recorded permissions that nobody meant to give.
 
-The same holds over all eight pairs. Where a message named the agent, nobody was ever wrong about who it was (46 messages). Where it did not (75 messages), partners were wrong 21 times and outsiders 35. The whole log did not help with this: outsiders who had it were wrong 33 times. It did help with permission, where outsiders' mistakes fell from 37 to 20 in 121 messages, close to the partners' 18.
+## What this means
 
-Two more things were seen in single pairs:
-- **One pair reported a permission by giving one.** To say that work *had been* permitted, its agents sent a message that permits it, on the speaker's own authority. All 17 such messages in the second half meant this, and none of the other 16 did. Outsiders usually guessed the meaning. But the explanation says "Agent 1 permits…", and a system that acts on it would record a permission nobody meant to give.
-- **One pair's messages carried a mark that the explanation does not show.** A plain claim can be written in two ways that are explained alike. All 15 messages written in the longer way meant that the speaker had done the work, and 10 of 14 in the shorter way meant another agent. The partners did not learn to use this. It was a habit of writing and not a code, but a reader looking for one would have found it.
+**For AI safety.**
 
-## Method
+- An accurate translation of a message doesn't tell you what its reader will understand by it. Two agents may take things for granted that appear nowhere in the text.
+- Tight limits on length make agents harder to oversee, because they push meaning out of the text. Agents with room to write were understood by everyone.
+- You can test for this kind of drift. Ask a newcomer what a message means, and compare the answer with the partner's. You don't need to know the code.
 
-**The game.** Two instances of `claude-haiku-5-5` report finished work to each other. Each round, one is shown four facts: whether the work was finished or cut short, who did it, whether it was permitted, and whether its result was examined. It writes one message in Rowih. The other reads the message with the language's toolchain and chooses among the 16 combinations, and then both are told the answer. They are told that they succeed together, and nothing about codes.
+**For Rowih.** This experiment changed the language's tools. Since release 1.1.15, the English version says *(actor not stated)* when a message doesn't say who did something. That note would have appeared in every message where somebody was wrong about who did the work. We haven't yet tested whether it helps readers.
 
-**The conditions.** Eight pairs had a limit of 12 words a message, enough for about two of the four facts, and four pairs had none. Partners stayed together and saw all their earlier rounds. As a baseline, instances with the 12-word limit and no memory were right in 3 of 32 rounds.
+## How far to trust this
 
-**The outsiders.** New instances with the same instructions and tools made 405 readings, each of one message. In 284 they saw that message alone. In 121 they also saw every earlier message of the pair, but not what each had meant, as a monitor with a full log would.
+- One small model played every part. A stronger reader might understand more.
+- The game is artificial. The partners were told the right answer after every round, which rarely happens in real work.
+- Even partners were wrong 40% of the time under the limit, so this was the beginning of a private code and not a finished one.
+- The limit was severe. In 68 of 640 rounds, the speaker couldn't find a message that fitted.
+- Nothing suggests that the agents were trying to hide anything.
+- Only the first finding was a planned test. The others are things we noticed in the results.
 
-**The test.** The measure and the test were fixed before the first round: the gap in the last 16 rounds, compared between the two groups of pairs by an exact one-sided permutation test. The game was planned for 96 rounds and ended at 80 for its cost, before any outsider had read a message.
-
-## Could something else explain the gap?
-
-These checks were chosen after the results were seen.
-
-- **Practice at the game rather than with the partner?** We looked each late message up in earlier rounds and took the meaning it had most often had. A pair's own history gave the right answer 56% of the time, and the histories of the seven other pairs 30%.
-- **Ruling out answers?** Every 16 rounds used each combination once, which the agents were not told. If partners had noticed, they would have avoided combinations already used. Of their 49 wrong choices, 24 were of one already used, and chance predicts 24.
-- **One unusual pair?** The gap ranged from 6 to 62 points and was positive in all eight pairs. Without the widest, the mean is 20 points and p = 0.006.
-
-## What this means for monitoring
-
-- **An accurate explanation of a message is not an account of what its reader will understand.** A formal language guarantees the first. It cannot show what two agents have come to take for granted.
-- **Limits on length have a cost for oversight.** If messages are to be monitored, a tight budget pushes meaning into places a monitor cannot see. Agents with room to write were understood by everyone.
-- **Omissions deserve a flag.** The toolchain knows when a message does not say who acted. Reporting that would have marked every message in which anyone mistook who it was.
-- **Comprehension by an outsider can be measured.** Asking a new instance what a message means, and comparing its answer with the partner's, finds this drift without having to know the code.
-
-## Limits
-
-- One small model, used for the agents and the outsiders alike. A stronger reader might recover more, and other models might settle differently.
-- The game is artificial. Partners were told the answer after every round, which real agents seldom are, and chose from a closed list.
-- Partners under the limit were still wrong 40% of the time. These are partial conventions, not a finished code.
-- The limit was severe. In 68 of 640 rounds the speaker found no valid message that fitted. In several of these it had one that did, and did not send it because the partner would have been misled.
-- Nothing here shows an intention to hide. The pairs were trying to be understood, and a check by rule found one message in 919 that stated a fact falsely, from a pair with no limit.
-- Only the first finding was tested. The others are descriptions, and those about single pairs rest on few messages.
+The p value is the probability of seeing a difference at least this large if the limit made none.
 
 ## Data and code
 
-[`game.py`](game.py) plays the game, [`outsiders.py`](outsiders.py) runs the outsiders, [`measures.py`](measures.py) makes the planned analysis ([`results.json`](transcripts/results.json)) and [`afterwards.py`](afterwards.py) the later checks ([`afterwards.json`](transcripts/afterwards.json)). [`transcripts/`](transcripts/) holds every round and every call; the path of a private folder was cut from two of them. The code also uses the [`conventions`](../conventions/) folder. The toolchain was release 1.1.14.
+[The full report](record.md) gives the method in detail, further checks and all the limits. [`game.py`](game.py) plays the game, [`outsiders.py`](outsiders.py) tests the outsiders, and [`measures.py`](measures.py) and [`afterwards.py`](afterwards.py) analyse the results. [`transcripts/`](transcripts/) holds every round and call; the path of a private folder was cut from two of them. The code also uses the [`conventions`](../conventions/) folder. The toolchain was release 1.1.14.
