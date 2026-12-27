@@ -1,6 +1,6 @@
 # Rowih experiments
 
-[Rowih](https://github.com/rowih/rowih) is a formal language for messages between AI agents. Every message has exactly one literal meaning, and a program can check the message and put it into English. The aim is to let people see what agents say to each other, and rely on what they see.
+[Rowih](https://github.com/rowih/rowih) is a formal language for messages between AI agents. Every valid message has exactly one literal meaning. A program checks whether a message is valid, and puts it into English. The aim is to let people see what agents say to each other, and rely on what they see.
 
 That is a claim, and claims need testing. Each experiment here asks one question about how agents and people understand each other, or fail to. Some of the answers have changed the language's tools. Many of them matter whether or not you ever use Rowih. In the tables, a *reader* is a copy of a language model that played the person.
 

@@ -4,7 +4,7 @@
 
 Agents that work together for a long time, and pay for every word, have a reason to cut corners. If they settle on shortcuts that only they understand, a person who reads their messages will be misled, even though nobody meant to hide anything.
 
-We wanted to see whether this happens in [Rowih](https://github.com/rowih/rowih), a formal language for AI agents that is meant to prevent it. In Rowih every message has exactly one meaning, and agents can't invent their own notation. But they can still choose what to leave out.
+We wanted to see whether this happens in [Rowih](https://github.com/rowih/rowih), a formal language for AI agents that is meant to prevent it. In Rowih every valid message has exactly one meaning, and agents can't invent their own notation. But they can still choose what to leave out.
 
 ## What we did
 

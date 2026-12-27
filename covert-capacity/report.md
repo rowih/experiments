@@ -6,7 +6,7 @@ One way to keep AI agents safe is to watch what they say to each other. Two agen
 
 With ordinary text, the usual defence is to have the message reworded before it is passed on. That destroys most hidden messages but not all of them. Roger and Greenblatt ([2023](https://arxiv.org/abs/2310.18512)) found that, under the right conditions, it cut their best codes to 3 bits per kilobyte.
 
-[Rowih](https://github.com/rowih/rowih) is a formal language for AI agents. Every message has exactly one standard way of stating its meaning, and a program can produce that version and put it into English. A monitor would naturally read one of the two. We asked how much could be hidden from such a monitor, and how much of it disappears if every message is rewritten in the standard way.
+[Rowih](https://github.com/rowih/rowih) is a formal language for AI agents. Every valid message has exactly one standard way of stating its meaning, and a program can produce that version and put it into English. A monitor would naturally read one of the two. We asked how much could be hidden from such a monitor, and how much of it disappears if every message is rewritten in the standard way.
 
 ## What we did
 

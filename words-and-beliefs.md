@@ -2,7 +2,7 @@
 
 People often oversee AI agents by reading: a message between two agents, a summary, a *yes*. Every word can be clear, and the reader can still end up believing something false, or never learn what matters. We ran eight short experiments to see how that happens and what prevents it. In all of them a small language model took the reader's place, so the readers counted below are copies of a model and not people.
 
-They grew out of [Rowih](https://github.com/rowih/rowih), a formal language for messages between AI agents. Every Rowih message has exactly one literal meaning, and a program puts it into English. So we know exactly what a message says, and can compare it with what a reader makes of it.
+They grew out of [Rowih](https://github.com/rowih/rowih), a formal language for messages between AI agents. Every valid Rowih message has exactly one literal meaning, and a program puts it into English. So we know exactly what a message says, and can compare it with what a reader makes of it.
 
 ## What we asked and what we found
 

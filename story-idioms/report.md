@@ -10,7 +10,7 @@ One way to keep AI agents safe is to read what they say to each other. That work
 
 We wanted to know what a monitor comes to believe in these cases, and whether it helps to say openly that a message is a figure of speech.
 
-The messages were written in [Rowih](https://github.com/rowih/rowih), a formal language for AI agents. Each message has exactly one literal meaning, and a program puts that meaning into English. The program is our translating machine.
+The messages were written in [Rowih](https://github.com/rowih/rowih), a formal language for AI agents. Each valid message has exactly one literal meaning, and a program puts that meaning into English. The program is our translating machine.
 
 ## What we did
 
